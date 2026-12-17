@@ -1,0 +1,30 @@
+#+ summary: The Figure 2 path on the light graph, taking cell type biomarkers from the HRA collection's own graph (run this at the HRA KG SPARQL endpoint once the light graph is loaded there)
+#+ graph: light-hra
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+PREFIX MONDO: <http://purl.obolibrary.org/obo/MONDO_>
+PREFIX HGNC: <http://identifiers.org/hgnc/>
+PREFIX NCBIGene: <http://identifiers.org/ncbigene/>
+PREFIX ccf: <http://purl.org/ccf/>
+
+SELECT DISTINCT ?disease ?phenotype ?cell_type ?hgnc ?gene
+WHERE {
+  GRAPH <https://purl.humanatlas.io/graph/hra-hpo-kg> {
+    ?disease biolink:has_phenotype ?phenotype .
+    ?phenotype biolink:related_to ?cell_type .
+    ?gene biolink:same_as ?hgnc ;
+          biolink:causes|biolink:contributes_to|biolink:gene_associated_with_condition ?disease .
+  }
+  GRAPH <https://purl.humanatlas.io/collection/hra> {
+    [] a ccf:CellMarkerDescriptor ;
+       ccf:primary_cell_type ?cell_type ;
+       ccf:biomarker ?hgnc .
+  }
+}
+ORDER BY ?hgnc ?disease ?phenotype

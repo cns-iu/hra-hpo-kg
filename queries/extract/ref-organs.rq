@@ -1,0 +1,20 @@
+# 3D reference organs of the HRA: the organ's spatial entity, the UBERON term it represents, donor sex, side
+# and the GLB model.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?ref_organ ?representation_of ?label ?pref_label ?sex ?side ?glb
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  ?ref_organ ccf:has_reference_organ ?ref_organ ;
+             ccf:representation_of ?representation_of ;
+             ccf:organ_owner_sex ?sex .
+  OPTIONAL { ?ref_organ rdfs:label ?label }
+  OPTIONAL { ?ref_organ skos:prefLabel ?pref_label }
+  OPTIONAL { ?ref_organ ccf:organ_side ?side }
+  OPTIONAL { ?ref_organ ccf:has_object_reference/ccf:file_url ?glb }
+}

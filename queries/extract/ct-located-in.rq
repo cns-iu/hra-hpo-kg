@@ -1,0 +1,24 @@
+# CT located_in AS. ASCT+B links a cell type to every AS in its table rows; `primary` marks the most specific
+# AS of a row (from the row's CellMarkerDescriptor).
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT ?subject ?object (MAX(?is_primary) AS ?primary)
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  {
+    ?subject ccf:ccf_located_in ?object .
+    ?subject ccf:ccf_asctb_type "CT" .
+    BIND(false AS ?is_primary)
+  } UNION {
+    [] a ccf:CellMarkerDescriptor ;
+       ccf:primary_cell_type ?subject ;
+       ccf:primary_anatomical_structure ?object .
+    BIND(true AS ?is_primary)
+  }
+}
+GROUP BY ?subject ?object

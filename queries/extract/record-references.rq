@@ -1,0 +1,15 @@
+# Literature references (DOIs) of ASCT+B table rows.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?record ?doi
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  ?record a ccf:AsctbRecord ;
+          ccf:reference/ccf:doi ?doi .
+  FILTER(STRLEN(STR(?doi)) > 0)
+}

@@ -1,0 +1,28 @@
+ftu	label	phenotypes	organ_level	inside_ftu	linking_terms
+HRA:2d-ftu/kidney-ascending-thin-loop-of-henle#primary	An illustration of kidney ascending thin loop of henle	100	100	0	1
+HRA:2d-ftu/kidney-cortical-collecting-duct#primary	An illustration of kidney cortical collecting duct	100	100	0	1
+HRA:2d-ftu/kidney-descending-thin-loop-of-henle#primary	An illustration of kidney descending thin loop of henle	100	100	0	1
+HRA:2d-ftu/kidney-inner-medullary-collecting-duct#primary	An illustration of kidney inner medullary collecting duct	100	100	0	1
+HRA:2d-ftu/kidney-nephron#primary	An illustration of kidney nephron	102	100	2	2
+HRA:2d-ftu/kidney-outer-medullary-collecting-duct#primary	An illustration of kidney outer medullary collecting duct	100	100	0	1
+HRA:2d-ftu/kidney-renal-corpuscle#primary	An illustration of kidney renal corpuscle	100	100	0	1
+HRA:2d-ftu/kidney-thick-ascending-loop-of-henle#primary	An illustration of kidney thick ascending loop of henle	100	100	0	1
+HRA:2d-ftu/large-intestine-crypt-lieberkuhn#primary	An illustration of large intestine crypt lieberkuhn	5	5	0	1
+HRA:2d-ftu/liver-liver-lobule#primary	An illustration of liver liver lobule	96	94	2	2
+HRA:2d-ftu/lung-bronchial-submucosal-gland#primary	An illustration of lung bronchial submucosal gland	89	89	0	1
+HRA:2d-ftu/lung-pulmonary-alveolus#primary	An illustration of lung pulmonary alveolus	90	89	1	2
+HRA:2d-ftu/mouth-gingival-attachment#primary	An illustration of mouth gingival attachment	181	32	149	8
+HRA:2d-ftu/mouth-parotid-gland#primary	An illustration of mouth parotid gland	36	32	4	3
+HRA:2d-ftu/mouth-sublingual-gland#primary	An illustration of mouth sublingual gland	36	32	4	3
+HRA:2d-ftu/mouth-submandibular-gland#primary	An illustration of mouth submandibular gland	36	32	4	3
+HRA:2d-ftu/pancreas-endocrine-pancreas#primary	An illustration of pancreas endocrine pancreas	39	34	5	4
+HRA:2d-ftu/pancreas-exocrine-pancreas#primary	An illustration of pancreas exocrine pancreas	36	34	2	2
+HRA:2d-ftu/placenta-chorionic-terminal-villus#primary	An illustration of placenta chorionic terminal villus	15	15	0	1
+HRA:2d-ftu/prostate-prostate-glandular-acinus#primary	An illustration of prostate prostate glandular acinus	9	9	0	1
+HRA:2d-ftu/skin-dermal-papilla#primary	An illustration of skin dermal papilla	30	30	0	1
+HRA:2d-ftu/skin-epidermal-ridge#primary	An illustration of skin epidermal ridge	30	30	0	1
+HRA:2d-ftu/skin-hair-follicle#primary	An illustration of skin hair follicle	30	30	0	1
+HRA:2d-ftu/small-intestine-villus#primary	An illustration of small intestine villus	103	11	92	9
+HRA:2d-ftu/spleen-red-pulp#primary	An illustration of spleen red pulp	95	26	69	4
+HRA:2d-ftu/spleen-white-pulp#primary	An illustration of spleen white pulp	64	26	38	3
+HRA:2d-ftu/thymus-thymus-lobule#primary	An illustration of thymus thymus lobule	90	10	80	4

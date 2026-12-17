@@ -1,0 +1,28 @@
+#+ summary: Genes whose HPO phenotypes are mapped to a cell type in which the HRA lists the same gene as a biomarker (gene -> phenotype -> cell type -> marker = the gene)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+PREFIX MONDO: <http://purl.obolibrary.org/obo/MONDO_>
+PREFIX HGNC: <http://identifiers.org/hgnc/>
+PREFIX NCBIGene: <http://identifiers.org/ncbigene/>
+
+SELECT ?symbol ?cell_type_label (COUNT(DISTINCT ?phenotype) AS ?phenotypes)
+  (GROUP_CONCAT(DISTINCT ?phenotype_label; separator="|") AS ?phenotype_labels)
+WHERE {
+  ?gene biolink:has_phenotype ?phenotype ;
+        biolink:same_as ?hgnc .
+  ?phenotype biolink:related_to ?cell_type ;
+             rdfs:label ?phenotype_label .
+  ?cell_type biolink:expresses ?hgnc ;
+             biolink:category biolink:Cell ;
+             rdfs:label ?cell_type_label .
+  ?hgnc rdfs:label ?symbol .
+}
+GROUP BY ?symbol ?cell_type_label
+ORDER BY DESC(?phenotypes) ?symbol

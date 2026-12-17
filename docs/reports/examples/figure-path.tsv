@@ -1,0 +1,106 @@
+disease	disease_label	phenotype	phenotype_label	cell_type	cell_type_label	gene	symbol
+MONDO:0004976	amyotrophic lateral sclerosis	HP:0007373	Motor neuron atrophy	CL:0000100	motor neuron	NCBIGene:5630	PRPH
+MONDO:0007103	amyotrophic lateral sclerosis type 1	HP:0002398	Degeneration of anterior horn cells	CL:0000100	motor neuron	NCBIGene:5630	PRPH
+MONDO:0007915	systemic lupus erythematosus	HP:0012085	Pyuria	CL:0000775	neutrophil	NCBIGene:2215	FCGR3B
+MONDO:0007915	systemic lupus erythematosus	HP:0012085	Pyuria	CL:0000775	neutrophil	NCBIGene:3684	ITGAM
+MONDO:0007930	Bernard-Soulier syndrome, type A2, autosomal dominant	HP:0001873	Thrombocytopenia	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0007930	Bernard-Soulier syndrome, type A2, autosomal dominant	HP:0004866	Impaired ADP-induced platelet aggregation	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0007930	Bernard-Soulier syndrome, type A2, autosomal dominant	HP:0011871	Impaired ristocetin-induced platelet aggregation	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0007930	Bernard-Soulier syndrome, type A2, autosomal dominant	HP:0011877	Increased mean platelet volume	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0007930	Bernard-Soulier syndrome, type A2, autosomal dominant	HP:0031128	Impaired collagen-related peptide-induced platelet aggregation	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0008090	cyclic neutropenia	HP:0040289	Cyclically decreased total neutrophil count	CL:0000775	neutrophil	NCBIGene:1991	ELANE
+MONDO:0008092	hereditary neutrophilia	HP:0011897	Increased total neutrophil count	CL:0000775	neutrophil	NCBIGene:1441	CSF3R
+MONDO:0008552	platelet-type bleeding disorder 16	HP:0001873	Thrombocytopenia	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0008552	platelet-type bleeding disorder 16	HP:0001902	Giant platelets	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0008552	platelet-type bleeding disorder 16	HP:0003540	Impaired platelet aggregation	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0008552	platelet-type bleeding disorder 16	HP:0032438	Platelet anisocytosis	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0008742	autosomal dominant severe congenital neutropenia	HP:0001875	Decreased total neutrophil count	CL:0000775	neutrophil	NCBIGene:1991	ELANE
+MONDO:0009276	Bernard-Soulier syndrome	HP:0001873	Thrombocytopenia	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0009276	Bernard-Soulier syndrome	HP:0001873	Thrombocytopenia	CL:0000233	platelet	NCBIGene:2815	GP9
+MONDO:0009276	Bernard-Soulier syndrome	HP:0001902	Giant platelets	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0009276	Bernard-Soulier syndrome	HP:0001902	Giant platelets	CL:0000233	platelet	NCBIGene:2815	GP9
+MONDO:0009276	Bernard-Soulier syndrome	HP:0011871	Impaired ristocetin-induced platelet aggregation	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0009276	Bernard-Soulier syndrome	HP:0011871	Impaired ristocetin-induced platelet aggregation	CL:0000233	platelet	NCBIGene:2815	GP9
+MONDO:0009276	Bernard-Soulier syndrome	HP:0011879	Decreased platelet glycoprotein Ib-IX-V	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0009276	Bernard-Soulier syndrome	HP:0011879	Decreased platelet glycoprotein Ib-IX-V	CL:0000233	platelet	NCBIGene:2815	GP9
+MONDO:0009276	Bernard-Soulier syndrome	HP:0012143	Abnormal megakaryocyte morphology	CL:0000556	megakaryocyte	NCBIGene:2811	GP1BA
+MONDO:0009276	Bernard-Soulier syndrome	HP:0012143	Abnormal megakaryocyte morphology	CL:0000556	megakaryocyte	NCBIGene:2815	GP9
+MONDO:0009694	myeloperoxidase deficiency	HP:6000513	Diminished neutrophil myeloperoxidase activity	CL:0000775	neutrophil	NCBIGene:4353	MPO
+MONDO:0010580	immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome	HP:0031401	Decreased double-negative T cell number	CL:0000084	T cell	NCBIGene:50943	FOXP3
+MONDO:0010626	hyper-IgM syndrome type 1	HP:0005419	Decreased T cell activation	CL:0000084	T cell	NCBIGene:959	CD40LG
+MONDO:0010626	hyper-IgM syndrome type 1	HP:0040218	Reduced total natural killer cell count	CL:0000623	natural killer cell	NCBIGene:959	CD40LG
+MONDO:0011337	familial hemophagocytic lymphohistiocytosis 2	HP:0012177	Abnormal natural killer cell physiology	CL:0000623	natural killer cell	NCBIGene:5551	PRF1
+MONDO:0011338	Omenn syndrome	HP:0005415	Decreased total CD8+ T cell proportion	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0011839	Abnormal total T cell number	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0025805	Absent circulating T cells	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0025834	Impaired phytohemagglutinin-induced T lymphocyte transformation	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0031382	Decreased anti-CD3/28-induced T-cell proliferation	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0031430	Oligoclonal T cell expansion	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0040089	Abnormal total natural killer cell count	CL:0000623	natural killer cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0040219	Absent natural killer cells	CL:0000623	natural killer cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0410378	Decreased naive CD4+ T cell proportion	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0011338	Omenn syndrome	HP:0410378	Decreased naive CD4+ T cell proportion	CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	NCBIGene:3575	IL7R
+MONDO:0012161	susceptibility to respiratory infections associated with CD8alpha chain mutation	HP:0005422	Absence of CD8+ T cells	CL:0000625	CD8-positive, alpha-beta T cell	NCBIGene:925	CD8A
+MONDO:0012163	immunodeficiency 104	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0012426	immunodeficiency 25	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:919	CD247
+MONDO:0012449	spinocerebellar ataxia type 23	HP:0002529	Neuronal loss in central nervous system	CL:0000540	neuron	NCBIGene:5173	PDYN
+MONDO:0013283	immunodeficiency, common variable, 3	HP:0010975	Abnormal total B cell count	CL:0000236	B cell	NCBIGene:930	CD19
+MONDO:0013283	immunodeficiency, common variable, 3	HP:0030388	Decreased class-switched memory B cell proportion	CL:0000236	B cell	NCBIGene:930	CD19
+MONDO:0013283	immunodeficiency, common variable, 3	HP:0030388	Decreased class-switched memory B cell proportion	CL:0000972	class switched memory B cell	NCBIGene:930	CD19
+MONDO:0013285	immunodeficiency, common variable, 5	HP:0010975	Abnormal total B cell count	CL:0000236	B cell	NCBIGene:931	MS4A1
+MONDO:0013288	agammaglobulinemia 3, autosomal recessive	HP:0030252	Absent circulating B cells	CL:0000236	B cell	NCBIGene:973	CD79A
+MONDO:0013497	Okt4 epitope deficiency	HP:0002843	Abnormal T cell morphology	CL:0000084	T cell	NCBIGene:920	CD4
+MONDO:0014054	lymphoproliferative syndrome 2	HP:0031381	Decreased mitogen-induced T-cell proliferation	CL:0000084	T cell	NCBIGene:939	CD27
+MONDO:0014276	combined immunodeficiency due to CD3gamma deficiency	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:917	CD3G
+MONDO:0014276	combined immunodeficiency due to CD3gamma deficiency	HP:0005415	Decreased total CD8+ T cell proportion	CL:0000084	T cell	NCBIGene:917	CD3G
+MONDO:0014278	immunodeficiency 18	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:916	CD3E
+MONDO:0014278	immunodeficiency 18	HP:0031379	Abnormal T cell proliferation	CL:0000084	T cell	NCBIGene:916	CD3E
+MONDO:0014278	immunodeficiency 18	HP:0032218	Decreased total CD4+ T cell proportion	CL:0000084	T cell	NCBIGene:916	CD3E
+MONDO:0014278	immunodeficiency 18	HP:0032218	Decreased total CD4+ T cell proportion	CL:0000624	CD4-positive, alpha-beta T cell	NCBIGene:916	CD3E
+MONDO:0014278	immunodeficiency 18	HP:0040218	Reduced total natural killer cell count	CL:0000623	natural killer cell	NCBIGene:916	CD3E
+MONDO:0014280	immunodeficiency 19	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:915	CD3D
+MONDO:0014280	immunodeficiency 19	HP:0012176	Abnormal natural killer cell morphology	CL:0000623	natural killer cell	NCBIGene:915	CD3D
+MONDO:0014313	autosomal recessive primary immunodeficiency with defective spontaneous natural killer cell cytotoxicity	HP:0012177	Abnormal natural killer cell physiology	CL:0000623	natural killer cell	NCBIGene:2214	FCGR3A
+MONDO:0014313	autosomal recessive primary immunodeficiency with defective spontaneous natural killer cell cytotoxicity	HP:0040218	Reduced total natural killer cell count	CL:0000623	natural killer cell	NCBIGene:2214	FCGR3A
+MONDO:0014778	Lamb-Shaffer syndrome	HP:0002493	Upper motor neuron dysfunction	CL:0000540	neuron	NCBIGene:6660	SOX5
+MONDO:0014865	autosomal recessive severe congenital neutropenia due to CSF3R deficiency	HP:0001875	Decreased total neutrophil count	CL:0000775	neutrophil	NCBIGene:1441	CSF3R
+MONDO:0015372	autosomal dominant macrothrombocytopenia	HP:0001873	Thrombocytopenia	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0015372	autosomal dominant macrothrombocytopenia	HP:0001873	Thrombocytopenia	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0015372	autosomal dominant macrothrombocytopenia	HP:0011877	Increased mean platelet volume	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0015372	autosomal dominant macrothrombocytopenia	HP:0011877	Increased mean platelet volume	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0015372	autosomal dominant macrothrombocytopenia	HP:0032438	Platelet anisocytosis	CL:0000233	platelet	NCBIGene:2811	GP1BA
+MONDO:0015372	autosomal dominant macrothrombocytopenia	HP:0032438	Platelet anisocytosis	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0015541	hereditary hemophagocytic lymphohistiocytosis	HP:0012177	Abnormal natural killer cell physiology	CL:0000623	natural killer cell	NCBIGene:5551	PRF1
+MONDO:0015701	T-B+ severe combined immunodeficiency due to IL-7Ralpha deficiency	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0015701	T-B+ severe combined immunodeficiency due to IL-7Ralpha deficiency	HP:0005415	Decreased total CD8+ T cell proportion	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0015701	T-B+ severe combined immunodeficiency due to IL-7Ralpha deficiency	HP:0031381	Decreased mitogen-induced T-cell proliferation	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0015701	T-B+ severe combined immunodeficiency due to IL-7Ralpha deficiency	HP:0032218	Decreased total CD4+ T cell proportion	CL:0000084	T cell	NCBIGene:3575	IL7R
+MONDO:0015703	T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:915	CD3D
+MONDO:0015703	T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:916	CD3E
+MONDO:0015703	T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:919	CD247
+MONDO:0015703	T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta	HP:0031381	Decreased mitogen-induced T-cell proliferation	CL:0000084	T cell	NCBIGene:915	CD3D
+MONDO:0015703	T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta	HP:0031381	Decreased mitogen-induced T-cell proliferation	CL:0000084	T cell	NCBIGene:916	CD3E
+MONDO:0015703	T-B+ severe combined immunodeficiency due to CD3delta/CD3epsilon/CD3zeta	HP:0031381	Decreased mitogen-induced T-cell proliferation	CL:0000084	T cell	NCBIGene:919	CD247
+MONDO:0020332	systemic mastocytosis with an associated clonal hematologic non-mast cell lineage disease	HP:0100494	Abnormal mast cell morphology	CL:0000097	mast cell	NCBIGene:3815	KIT
+MONDO:0020729	autosomal recessive agammaglobulinemia 1	HP:0010976	Decreased total B cell count	CL:0000236	B cell	NCBIGene:3507	IGHM
+MONDO:0030981	immunodeficiency 79	HP:0032218	Decreased total CD4+ T cell proportion	CL:0000084	T cell	NCBIGene:920	CD4
+MONDO:0030981	immunodeficiency 79	HP:0032218	Decreased total CD4+ T cell proportion	CL:0000624	CD4-positive, alpha-beta T cell	NCBIGene:920	CD4
+MONDO:0031332	Glanzmann thrombasthenia 1	HP:0001975	Decreased platelet glycoprotein IIb-IIIa	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0031332	Glanzmann thrombasthenia 1	HP:0003540	Impaired platelet aggregation	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0031332	Glanzmann thrombasthenia 1	HP:0004866	Impaired ADP-induced platelet aggregation	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0031332	Glanzmann thrombasthenia 1	HP:0008148	Impaired epinephrine-induced platelet aggregation	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0031332	Glanzmann thrombasthenia 1	HP:0008320	Impaired collagen-induced platelet aggregation	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0031332	Glanzmann thrombasthenia 1	HP:0011871	Impaired ristocetin-induced platelet aggregation	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0031332	Glanzmann thrombasthenia 1	HP:0011873	Abnormal platelet count	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0042490	neutropenia, severe congenital, 1, autosomal dominant	HP:0001875	Decreased total neutrophil count	CL:0000775	neutrophil	NCBIGene:1991	ELANE
+MONDO:0044721	severe combined immunodeficiency due to LAT deficiency	HP:0500270	Increased gamma-delta T cell proportion	CL:0000798	gamma-delta T cell	NCBIGene:27040	LAT
+MONDO:0100164	permanent neonatal diabetes mellitus	HP:0006274	Reduced pancreatic beta cells	CL:0000169	type B pancreatic cell	NCBIGene:3630	INS
+MONDO:0100164	permanent neonatal diabetes mellitus	HP:0006274	Reduced pancreatic beta cells	CL:0000169	type B pancreatic cell	NCBIGene:3651	PDX1
+MONDO:0100326	Glanzmann thrombasthenia	HP:0011871	Impaired ristocetin-induced platelet aggregation	CL:0000233	platelet	NCBIGene:3674	ITGA2B
+MONDO:0800104	immunodeficiency 105	HP:0001876	Pancytopenia	CL:0000738	leukocyte	NCBIGene:5788	PTPRC
+MONDO:0800104	immunodeficiency 105	HP:0001888	Decreased total lymphocyte count	CL:0000542	lymphocyte	NCBIGene:5788	PTPRC
+MONDO:0800104	immunodeficiency 105	HP:0005403	Decreased total T cell count	CL:0000084	T cell	NCBIGene:5788	PTPRC
+MONDO:0800104	immunodeficiency 105	HP:0005404	Increased total B cell count	CL:0000236	B cell	NCBIGene:5788	PTPRC
+MONDO:0800104	immunodeficiency 105	HP:0010976	Decreased total B cell count	CL:0000236	B cell	NCBIGene:5788	PTPRC
+MONDO:0800104	immunodeficiency 105	HP:0025834	Impaired phytohemagglutinin-induced T lymphocyte transformation	CL:0000084	T cell	NCBIGene:5788	PTPRC
+MONDO:0800104	immunodeficiency 105	HP:0040218	Reduced total natural killer cell count	CL:0000623	natural killer cell	NCBIGene:5788	PTPRC

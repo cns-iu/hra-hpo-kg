@@ -1,0 +1,30 @@
+#+ summary: How many mappings, HPO terms and UBERON/CL targets reach the HRA (target is an ASCT+B term or shown in a 2D FTU / 3D organ), by link type
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?ontology ?link (COUNT(?edge) AS ?mappings) (COUNT(DISTINCT ?phenotype) AS ?hpo_terms)
+  (COUNT(DISTINCT ?target) AS ?targets) (COUNT(DISTINCT ?target_in_hra) AS ?targets_in_hra)
+  (COUNT(DISTINCT ?phenotype_in_hra) AS ?hpo_terms_reaching_hra)
+WHERE {
+  ?edge biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ;
+        rdf:subject ?phenotype ;
+        rdf:object ?target ;
+        hpokg:in_hra ?in_hra ;
+        hpokg:link ?link_type .
+  VALUES ?split { true false }
+  BIND(IF(?split, ?link_type, "all") AS ?link)
+  BIND(IF(STRSTARTS(STR(?target), STR(UBERON:)), "UBERON", "CL") AS ?ontology)
+  BIND(IF(?in_hra, ?target, ?unbound) AS ?target_in_hra)
+  BIND(IF(?in_hra, ?phenotype, ?unbound) AS ?phenotype_in_hra)
+}
+GROUP BY ?ontology ?link
+ORDER BY ?ontology ?link

@@ -1,0 +1,416 @@
+structure	structure_label	phenotypes
+UBERON:0000002	uterine cervix	14
+UBERON:0000006	islet of Langerhans	4
+UBERON:0000010	peripheral nervous system	9
+UBERON:0000016	endocrine pancreas	1
+UBERON:0000017	exocrine pancreas	2
+UBERON:0000029	lymph node	12
+UBERON:0000045	ganglion	1
+UBERON:0000054	macula	2
+UBERON:0000056	ureter	22
+UBERON:0000057	urethra	17
+UBERON:0000059	large intestine	5
+UBERON:0000074	renal glomerulus	4
+UBERON:0000079	male reproductive system	2
+UBERON:0000159	anal canal	1
+UBERON:0000165	mouth	32
+UBERON:0000170	pair of lungs	3
+UBERON:0000178	blood	600
+UBERON:0000209	tetrapod frontal bone	3
+UBERON:0000210	tetrapod parietal bone	2
+UBERON:0000303	adductor longus	1
+UBERON:0000362	renal medulla	1
+UBERON:0000423	eccrine sweat gland	3
+UBERON:0000474	female reproductive system	2
+UBERON:0000935	anterior commissure	3
+UBERON:0000941	cranial nerve II	10
+UBERON:0000945	stomach	11
+UBERON:0000946	cardiac valve	4
+UBERON:0000947	aorta	25
+UBERON:0000948	heart	33
+UBERON:0000955	brain	22
+UBERON:0000956	cerebral cortex	8
+UBERON:0000964	cornea	57
+UBERON:0000965	lens of camera-type eye	11
+UBERON:0000966	retina	74
+UBERON:0000975	sternum	18
+UBERON:0000976	humerus	35
+UBERON:0000978	leg	6
+UBERON:0000979	tibia	14
+UBERON:0000981	femur	24
+UBERON:0000988	pons	2
+UBERON:0000990	reproductive system	6
+UBERON:0000992	ovary	32
+UBERON:0000995	uterus	22
+UBERON:0001003	skin epidermis	17
+UBERON:0001004	respiratory system	6
+UBERON:0001007	digestive system	4
+UBERON:0001008	renal system	4
+UBERON:0001013	adipose tissue	23
+UBERON:0001016	nervous system	5
+UBERON:0001017	central nervous system	26
+UBERON:0001021	nerve	10
+UBERON:0001043	esophagus	31
+UBERON:0001044	saliva-secreting gland	4
+UBERON:0001052	rectum	9
+UBERON:0001062	anatomical entity	2
+UBERON:0001070	external carotid artery	2
+UBERON:0001072	inferior vena cava	3
+UBERON:0001092	vertebral bone 1	2
+UBERON:0001093	vertebral bone 2	2
+UBERON:0001094	sacral vertebra	1
+UBERON:0001095	caudal vertebra	1
+UBERON:0001100	pectoralis minor	1
+UBERON:0001103	diaphragm	7
+UBERON:0001105	clavicle bone	20
+UBERON:0001112	latissimus dorsi muscle	1
+UBERON:0001125	serratus ventralis	1
+UBERON:0001130	vertebral column	20
+UBERON:0001174	common bile duct	1
+UBERON:0001182	superior mesenteric artery	1
+UBERON:0001183	inferior mesenteric artery	1
+UBERON:0001184	renal artery	5
+UBERON:0001213	intestinal villus	2
+UBERON:0001224	renal pelvis	4
+UBERON:0001225	cortex of kidney	4
+UBERON:0001228	renal papilla	1
+UBERON:0001231	nephron tubule	4
+UBERON:0001245	anus	12
+UBERON:0001255	urinary bladder	14
+UBERON:0001264	pancreas	34
+UBERON:0001269	acetabular part of hip bone	6
+UBERON:0001272	innominate bone	1
+UBERON:0001285	nephron	2
+UBERON:0001295	endometrium	3
+UBERON:0001333	male urethra	1
+UBERON:0001334	female urethra	1
+UBERON:0001350	coccyx	7
+UBERON:0001377	quadriceps femoris	4
+UBERON:0001378	rectus femoris	1
+UBERON:0001383	muscle of leg	1
+UBERON:0001384	primary motor cortex	1
+UBERON:0001385	tibialis anterior	1
+UBERON:0001423	radius bone	19
+UBERON:0001424	ulna	19
+UBERON:0001427	radiale	8
+UBERON:0001428	intermedium	5
+UBERON:0001430	distal carpal bone 1	6
+UBERON:0001431	distal carpal bone 2	5
+UBERON:0001432	distal carpal bone 3	3
+UBERON:0001433	distal carpal bone 4	4
+UBERON:0001434	skeletal system	3
+UBERON:0001446	fibula	17
+UBERON:0001450	calcaneus	9
+UBERON:0001451	navicular bone of pes	2
+UBERON:0001453	distal tarsal bone 2	1
+UBERON:0001454	distal tarsal bone 3	1
+UBERON:0001455	cuboid bone	1
+UBERON:0001465	knee	17
+UBERON:0001473	lymphatic vessel	6
+UBERON:0001476	deltoid	1
+UBERON:0001485	knee joint	3
+UBERON:0001495	pectoral muscle	2
+UBERON:0001496	ascending aorta	2
+UBERON:0001499	muscle of arm	1
+UBERON:0001508	arch of aorta	6
+UBERON:0001509	triceps brachii	3
+UBERON:0001516	abdominal aorta	6
+UBERON:0001530	common carotid artery plus branches	4
+UBERON:0001532	internal carotid artery	3
+UBERON:0001535	vertebral artery	7
+UBERON:0001555	digestive tract	3
+UBERON:0001556	lower urinary tract	2
+UBERON:0001557	upper respiratory tract	5
+UBERON:0001564	mylohyoid muscle	1
+UBERON:0001565	geniohyoid muscle	1
+UBERON:0001571	genioglossus muscle	1
+UBERON:0001572	hyoglossus muscle	1
+UBERON:0001574	palatoglossus muscle	1
+UBERON:0001575	extrinsic muscle of tongue	1
+UBERON:0001576	intrinsic muscle of tongue	1
+UBERON:0001577	facial muscle	5
+UBERON:0001578	orbicularis oculi muscle	1
+UBERON:0001582	buccinator muscle	1
+UBERON:0001585	anterior vena cava	6
+UBERON:0001586	internal jugular vein	1
+UBERON:0001597	masseter muscle	2
+UBERON:0001598	temporalis muscle	1
+UBERON:0001601	extra-ocular muscle	6
+UBERON:0001603	lateral rectus extra-ocular muscle	1
+UBERON:0001605	ciliary muscle	1
+UBERON:0001610	lingual artery	1
+UBERON:0001612	facial artery	1
+UBERON:0001619	ophthalmic artery	1
+UBERON:0001620	central retinal artery	2
+UBERON:0001622	lacrimal artery	1
+UBERON:0001623	dorsal nasal artery	1
+UBERON:0001627	middle cerebral artery	1
+UBERON:0001631	thoracic duct	1
+UBERON:0001633	basilar artery	1
+UBERON:0001639	hepatic portal vein	1
+UBERON:0001640	celiac artery	4
+UBERON:0001644	trochlear nerve	1
+UBERON:0001645	trigeminal nerve	1
+UBERON:0001646	abducens nerve	3
+UBERON:0001647	facial nerve	1
+UBERON:0001648	vestibulocochlear nerve	2
+UBERON:0001649	glossopharyngeal nerve	1
+UBERON:0001650	hypoglossal nerve	1
+UBERON:0001653	facial vein	1
+UBERON:0001676	occipital bone	5
+UBERON:0001678	temporal bone	1
+UBERON:0001679	ethmoid bone	1
+UBERON:0001680	lacrimal bone	1
+UBERON:0001681	nasal bone	7
+UBERON:0001682	palatine bone	3
+UBERON:0001683	jugal bone	3
+UBERON:0001684	mandible	23
+UBERON:0001685	hyoid bone	1
+UBERON:0001687	stapes bone	2
+UBERON:0001688	incus bone	2
+UBERON:0001689	malleus bone	3
+UBERON:0001714	cranial ganglion	1
+UBERON:0001723	tongue	35
+UBERON:0001724	sphenoidal sinus	1
+UBERON:0001728	nasopharynx	2
+UBERON:0001736	submandibular gland	1
+UBERON:0001760	frontal sinus	5
+UBERON:0001764	maxillary sinus	1
+UBERON:0001769	iris	20
+UBERON:0001772	corneal epithelium	1
+UBERON:0001773	sclera	10
+UBERON:0001775	ciliary body	4
+UBERON:0001776	optic choroid	23
+UBERON:0001782	pigmented layer of retina	4
+UBERON:0001783	optic disc	8
+UBERON:0001785	cranial nerve	6
+UBERON:0001811	conjunctiva	26
+UBERON:0001813	spinal nerve plexus	1
+UBERON:0001814	brachial nerve plexus	2
+UBERON:0001820	sweat gland	5
+UBERON:0001821	sebaceous gland	1
+UBERON:0001828	gingiva	11
+UBERON:0001831	parotid gland	5
+UBERON:0001832	sublingual gland	1
+UBERON:0001870	frontal cortex	3
+UBERON:0001871	temporal lobe	3
+UBERON:0001873	caudate nucleus	3
+UBERON:0001874	putamen	2
+UBERON:0001887	internal capsule of telencephalon	1
+UBERON:0001890	forebrain	1
+UBERON:0001891	midbrain	4
+UBERON:0001893	telencephalon	25
+UBERON:0001894	diencephalon	1
+UBERON:0001896	medulla oblongata	2
+UBERON:0001898	hypothalamus	9
+UBERON:0001905	pineal body	9
+UBERON:0001908	optic tract	3
+UBERON:0001956	cartilage of bronchus	1
+UBERON:0001981	blood vessel	5
+UBERON:0001985	corneal endothelium	2
+UBERON:0001987	placenta	15
+UBERON:0002000	gluteal muscle	2
+UBERON:0002012	pulmonary artery	19
+UBERON:0002016	pulmonary vein	6
+UBERON:0002027	stratum corneum of epidermis	1
+UBERON:0002028	hindbrain	1
+UBERON:0002037	cerebellum	20
+UBERON:0002038	substantia nigra	6
+UBERON:0002048	lung	89
+UBERON:0002058	main ciliary ganglion	1
+UBERON:0002078	right cardiac atrium	3
+UBERON:0002079	left cardiac atrium	3
+UBERON:0002080	heart right ventricle	4
+UBERON:0002084	heart left ventricle	4
+UBERON:0002091	appendicular skeleton	4
+UBERON:0002094	interventricular septum	2
+UBERON:0002097	skin of body	30
+UBERON:0002106	spleen	26
+UBERON:0002107	liver	94
+UBERON:0002108	small intestine	11
+UBERON:0002113	kidney	100
+UBERON:0002114	duodenum	8
+UBERON:0002115	jejunum	5
+UBERON:0002116	ileum	5
+UBERON:0002129	cerebellar cortex	1
+UBERON:0002134	tricuspid valve	12
+UBERON:0002135	mitral valve	13
+UBERON:0002137	aortic valve	17
+UBERON:0002146	pulmonary valve	10
+UBERON:0002185	bronchus	16
+UBERON:0002190	subcutaneous adipose tissue	6
+UBERON:0002199	integument	1
+UBERON:0002203	vasculature of eye	1
+UBERON:0002240	spinal cord	14
+UBERON:0002264	olfactory bulb	3
+UBERON:0002265	olfactory tract	2
+UBERON:0002270	hyaloid artery	1
+UBERON:0002285	telencephalic ventricle	3
+UBERON:0002286	third ventricle	4
+UBERON:0002289	midbrain cerebral aqueduct	1
+UBERON:0002291	central canal of spinal cord	1
+UBERON:0002299	alveolus of lung	1
+UBERON:0002319	mesangium	13
+UBERON:0002324	muscle of back	1
+UBERON:0002331	umbilical cord	13
+UBERON:0002336	corpus callosum	15
+UBERON:0002345	descending thoracic aorta	3
+UBERON:0002347	thoracic vertebra	5
+UBERON:0002349	myocardium	18
+UBERON:0002352	atrioventricular node	1
+UBERON:0002367	prostate gland	9
+UBERON:0002369	adrenal gland	13
+UBERON:0002370	thymus	10
+UBERON:0002371	bone marrow	1
+UBERON:0002372	tonsil	5
+UBERON:0002377	muscle of neck	3
+UBERON:0002378	muscle of abdomen	1
+UBERON:0002381	pectoralis major	5
+UBERON:0002382	rectus abdominis muscle	1
+UBERON:0002384	connective tissue	4
+UBERON:0002390	hematopoietic system	1
+UBERON:0002395	talus	6
+UBERON:0002396	vomer	1
+UBERON:0002397	maxilla	11
+UBERON:0002405	immune system	4
+UBERON:0002407	pericardium	17
+UBERON:0002413	cervical vertebra	13
+UBERON:0002414	lumbar vertebra	7
+UBERON:0002420	basal ganglion	10
+UBERON:0002421	hippocampal formation	4
+UBERON:0002422	fourth ventricle	2
+UBERON:0002426	chest muscle	1
+UBERON:0002435	striatum	3
+UBERON:0002446	patella	20
+UBERON:0002707	corticospinal tract	7
+UBERON:0003124	chorion membrane	2
+UBERON:0003126	trachea	14
+UBERON:0003471	artery of lower lip	1
+UBERON:0003645	metacarpal bone of digit 1	18
+UBERON:0003646	metacarpal bone of digit 2	8
+UBERON:0003647	metacarpal bone of digit 3	6
+UBERON:0003648	metacarpal bone of digit 4	6
+UBERON:0003649	metacarpal bone of digit 5	6
+UBERON:0003650	metatarsal bone of digit 1	15
+UBERON:0003651	metatarsal bone of digit 2	2
+UBERON:0003652	metatarsal bone of digit 3	2
+UBERON:0003653	metatarsal bone of digit 4	3
+UBERON:0003654	metatarsal bone of digit 5	6
+UBERON:0003681	masticatory muscle	1
+UBERON:0003682	palatal muscle	1
+UBERON:0003687	foramen magnum	3
+UBERON:0003689	sella turcica	11
+UBERON:0003690	fused sacrum	16
+UBERON:0003699	pubic symphysis	1
+UBERON:0003721	lingual nerve	1
+UBERON:0003725	cervical nerve plexus	1
+UBERON:0003729	mouth mucosa	4
+UBERON:0003889	fallopian tube	8
+UBERON:0003975	internal female genitalia	1
+UBERON:0004086	brain ventricle	3
+UBERON:0004096	odontoid process of cervical vertebra 2	4
+UBERON:0004100	renal collecting system	2
+UBERON:0004175	internal genitalia	2
+UBERON:0004256	hindlimb zeugopod muscle	1
+UBERON:0004288	skeleton	10
+UBERON:0004311	distal phalanx of manual digit 2	26
+UBERON:0004312	distal phalanx of manual digit 3	26
+UBERON:0004313	distal phalanx of manual digit 4	25
+UBERON:0004314	distal phalanx of manual digit 5	29
+UBERON:0004315	distal phalanx of pedal digit 1	25
+UBERON:0004316	distal phalanx of pedal digit 2	27
+UBERON:0004317	distal phalanx of pedal digit 3	24
+UBERON:0004318	distal phalanx of pedal digit 4	23
+UBERON:0004319	distal phalanx of pedal digit 5	23
+UBERON:0004320	middle phalanx of manual digit 2	27
+UBERON:0004321	middle phalanx of manual digit 3	27
+UBERON:0004322	middle phalanx of manual digit 4	27
+UBERON:0004323	middle phalanx of manual digit 5	27
+UBERON:0004324	middle phalanx of pedal digit 2	26
+UBERON:0004325	middle phalanx of pedal digit 3	24
+UBERON:0004326	middle phalanx of pedal digit 4	23
+UBERON:0004327	middle phalanx of pedal digit 5	23
+UBERON:0004328	proximal phalanx of manual digit 2	27
+UBERON:0004329	proximal phalanx of manual digit 3	27
+UBERON:0004330	proximal phalanx of manual digit 4	26
+UBERON:0004331	proximal phalanx of manual digit 5	28
+UBERON:0004332	proximal phalanx of pedal digit 1	26
+UBERON:0004333	proximal phalanx of pedal digit 2	27
+UBERON:0004334	proximal phalanx of pedal digit 3	24
+UBERON:0004335	proximal phalanx of pedal digit 4	23
+UBERON:0004336	proximal phalanx of pedal digit 5	23
+UBERON:0004337	distal phalanx of manual digit 1	24
+UBERON:0004338	proximal phalanx of manual digit 1	24
+UBERON:0004527	alveolar process of maxilla	2
+UBERON:0004535	cardiovascular system	5
+UBERON:0004601	rib 1	1
+UBERON:0004611	rib 12	1
+UBERON:0004612	mammalian cervical vertebra 3	1
+UBERON:0004613	mammalian cervical vertebra 4	1
+UBERON:0004614	mammalian cervical vertebra 5	1
+UBERON:0004615	mammalian cervical vertebra 6	1
+UBERON:0004618	lumbar vertebra 2	1
+UBERON:0004621	lumbar vertebra 5	1
+UBERON:0004646	infraorbital artery	1
+UBERON:0004657	mandible condylar process	4
+UBERON:0004703	dorsal thalamus	7
+UBERON:0004720	cerebellar vermis	13
+UBERON:0004864	vasculature of retina	2
+UBERON:0005438	coronary sinus	5
+UBERON:0005467	platysma	1
+UBERON:0005897	manus bone	1
+UBERON:0006320	inferior oblique extraocular muscle	1
+UBERON:0006322	inferior rectus extraocular muscle	1
+UBERON:0006558	lymphatic part of lymphoid system	3
+UBERON:0006657	glenoid fossa	6
+UBERON:0006664	greater palatine artery	1
+UBERON:0006668	carotid canal	2
+UBERON:0006718	medial pterygoid muscle	1
+UBERON:0006719	lateral pterygoid muscle	1
+UBERON:0006761	corneo-scleral junction	2
+UBERON:0006762	suspensory ligament of lens	1
+UBERON:0006767	head of femur	13
+UBERON:0006805	sternal end of clavicle	1
+UBERON:0006810	olecranon	4
+UBERON:0006849	scapula	10
+UBERON:0006956	buccal mucosa	1
+UBERON:0007119	neck of femur	11
+UBERON:0007156	inferior thyroid vein	1
+UBERON:0007196	tracheobronchial tree	1
+UBERON:0007798	vascular system	2
+UBERON:0007830	pelvic girdle bone/zone	7
+UBERON:0008573	lateral crico-arytenoid	1
+UBERON:0008593	zygomaticus major muscle	1
+UBERON:0008594	zygomaticus minor muscle	1
+UBERON:0008595	levator anguli oris	1
+UBERON:0008596	mentalis muscle	1
+UBERON:0008597	depressor anguli oris muscle	1
+UBERON:0008598	risorius muscle	1
+UBERON:0008833	great auricular nerve	1
+UBERON:0009039	lymph node germinal center	1
+UBERON:0010234	palatopharyngeus muscle	1
+UBERON:0010235	uvular muscle	1
+UBERON:0010408	ocular angle artery	1
+UBERON:0010933	orbicularis oris muscle	1
+UBERON:0010946	occipitofrontalis muscle	1
+UBERON:0010952	frontalis muscle belly	3
+UBERON:0010953	nasalis muscle	1
+UBERON:0010996	articular cartilage of joint	1
+UBERON:0011143	upper urinary tract	1
+UBERON:0011220	mastoid process of temporal bone	5
+UBERON:0011575	styloid process of ulna	4
+UBERON:0012291	lateral malleolus of fibula	1
+UBERON:0012318	anterior ethmoidal artery	1
+UBERON:0013767	frontal process of maxilla	1
+UBERON:0014411	greater sciatic notch	4
+UBERON:0014437	iliac crest	2
+UBERON:0014439	inferior pubic ramus	1
+UBERON:0014445	acetabular fossa	1
+UBERON:0014477	thoracic skeleton	1
+UBERON:0014543	lumbar division of spinal cord central canal	1
+UBERON:0014693	inferior alveolar artery	1
+UBERON:0015180	neck of talus	1
+UBERON:0016405	pulmonary capillary	1
+UBERON:0016430	palmar branch of median nerve	1
+UBERON:0018254	skeletal musculature	5
+UBERON:0035139	anterior nasal spine of maxilla	1

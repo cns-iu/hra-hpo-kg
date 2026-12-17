@@ -1,0 +1,15 @@
+# Anatomical structures that the 3D registration (RUI location) of each HRApop tissue block collides with.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?block ?anatomical_structure
+FROM <https://purl.humanatlas.io/graph/hra-pop>
+WHERE {
+  ?block ccf:has_registration_location ?rui_location .
+  ?rui_location ccf:collides_with ?collides_with .
+  # Some registrations use obo:FMA_<n> instead of the HRA's FMA IRIs, and some point at the bare ccf: namespace.
+  BIND(IF(STRSTARTS(STR(?collides_with), "http://purl.obolibrary.org/obo/FMA_"),
+          IRI(CONCAT("http://purl.org/sig/ont/fma/fma", STRAFTER(STR(?collides_with), "_"))),
+          ?collides_with) AS ?anatomical_structure)
+  FILTER(?collides_with != ccf:)
+}

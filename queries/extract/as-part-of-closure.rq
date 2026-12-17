@@ -1,0 +1,17 @@
+# Transitive part_of between HRA anatomical structures, from the HRA's precomputed closure (the redundant graph).
+# Only pairs where both ends are ASCT+B anatomical structures are kept (this drops generic upper-level terms such
+# as "anatomical entity" that only the ontologies add).
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX BFO: <http://purl.obolibrary.org/obo/BFO_>
+
+SELECT DISTINCT ?subject ?object
+WHERE {
+  GRAPH <https://purl.humanatlas.io/collection/hra/redundant> {
+    ?subject BFO:0000050 ?object .
+  }
+  GRAPH <https://purl.humanatlas.io/collection/hra> {
+    ?subject ccf:ccf_asctb_type "AS" .
+    ?object ccf:ccf_asctb_type "AS" .
+  }
+  FILTER(?subject != ?object)
+}

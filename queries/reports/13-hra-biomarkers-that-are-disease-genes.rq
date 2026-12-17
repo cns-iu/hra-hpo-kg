@@ -1,0 +1,24 @@
+#+ summary: HRA biomarker genes that are also HPO disease genes (NCBIGene same_as HGNC), with their cell types and diseases
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?hgnc ?symbol (COUNT(DISTINCT ?cell_type) AS ?marker_of_cell_types) (COUNT(DISTINCT ?disease) AS ?diseases)
+  (COUNT(DISTINCT ?phenotype) AS ?phenotypes)
+WHERE {
+  ?cell_type biolink:expresses ?hgnc .
+  ?gene biolink:same_as ?hgnc .
+  ?hgnc rdfs:label ?symbol .
+  ?gene biolink:causes|biolink:contributes_to|biolink:gene_associated_with_condition ?disease .
+  OPTIONAL { ?gene biolink:has_phenotype ?phenotype }
+}
+GROUP BY ?hgnc ?symbol
+ORDER BY DESC(?diseases) ?symbol

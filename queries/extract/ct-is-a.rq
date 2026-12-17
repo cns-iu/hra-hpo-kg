@@ -1,0 +1,13 @@
+# CT is_a CT, as asserted by the ASCT+B tables (`ccf:ccf_ct_isa`, each CT column points to the column before it).
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?subject ?object
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  ?subject ccf:ccf_ct_isa ?object .
+}

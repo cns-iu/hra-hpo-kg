@@ -1,0 +1,16 @@
+# HGNC genes in the HRA with their NCBI Gene (Entrez) ids, stored as typed database cross-references.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?hgnc ?entrez_id
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  [] owl:annotatedSource ?hgnc ;
+     owl:annotatedProperty oboInOwl:hasDbXref ;
+     owl:annotatedTarget ?entrez_id ;
+     rdfs:comment "Entrez gene ID" .
+}

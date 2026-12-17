@@ -1,0 +1,18 @@
+# 2D functional tissue unit (FTU) illustrations: the FTU (UBERON) each depicts, its organ and its PNG image.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?ftu ?representation_of ?organ ?label ?png ?svg
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  ?ftu a ccf:FtuIllustration ;
+       ccf:representation_of ?representation_of .
+  OPTIONAL { ?ftu rdfs:label ?label }
+  OPTIONAL { ?ftu ccf:ccf_located_in ?organ }
+  OPTIONAL { ?ftu ccf:image_file [ ccf:file_format "image/png" ; ccf:file_url ?png ] }
+  OPTIONAL { ?ftu ccf:image_file [ ccf:file_format "image/svg+xml" ; ccf:file_url ?svg ] }
+}

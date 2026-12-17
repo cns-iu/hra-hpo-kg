@@ -1,0 +1,97 @@
+# How source relations become Biolink predicates.
+#
+# Every edge keeps its source relation in `original_predicate`. The plain RDF graph also asserts the original
+# relation when it is an ontology relation (RO/BFO) or an HRA relation (ccf:), so queries written against the
+# HRA KG or OBO ontologies keep working.
+
+# SSSOM predicate_id of the HP -> UBERON/CL mappings
+sssom:
+  RO:0000052:            # characteristic of
+    predicate: biolink:related_to
+    label: characteristic of
+  RO:0002314:            # characteristic of part of
+    predicate: biolink:related_to
+    label: characteristic of part of
+  RO:0002371:            # attached to
+    predicate: biolink:related_to
+    label: attached to
+  RO:0002503:            # towards
+    predicate: biolink:related_to
+    label: towards
+  BFO:0000050:           # part of (the phenotype's quality inheres in a part of the target)
+    predicate: biolink:related_to
+    label: part of
+  BFO:0000066:           # occurs in
+    predicate: biolink:related_to
+    label: occurs in
+  RO:0001025:            # located in
+    predicate: biolink:related_to
+    label: located in
+  RO:0003001:            # produced by
+    predicate: biolink:related_to
+    label: produced by
+  BSPO:0000120:          # in left side of
+    predicate: biolink:related_to
+    label: in left side of
+  BSPO:0000121:          # in right side of
+    predicate: biolink:related_to
+    label: in right side of
+  # Any other SSSOM predicate also becomes biolink:related_to (with a warning); add it here to silence it.
+
+# HRA relations (all ccf: annotation properties, see queries/extract)
+hra:
+  ccf:ccf_part_of:
+    predicate: biolink:part_of
+  ccf:ccf_located_in:
+    predicate: biolink:located_in
+  ccf:ccf_ct_isa:
+    predicate: biolink:subclass_of
+  ccf:biomarker:           # ASCT+B cell type markers (Biolink's has_biomarker is for diseases/phenotypes)
+    predicate: biolink:expresses
+  ccf:representation_of:
+    predicate: biolink:related_to
+  ccf:illustration_node:
+    predicate: biolink:related_to
+  ccf:generates_dataset:   # tissue block -> dataset (Biolink's has_output is for processes)
+    predicate: biolink:produces
+  ccf:collides_with:
+    predicate: biolink:located_in
+  ccf:has_cell_summary:
+    predicate: biolink:has_part
+
+# HPO annotations
+hpo:
+  disease_has_phenotype:
+    predicate: biolink:has_phenotype
+    original_predicate: RO:0002200          # has phenotype
+  disease_has_mode_of_inheritance:
+    predicate: biolink:has_mode_of_inheritance
+    original_predicate: RO:0000091          # has disposition
+  gene_has_phenotype:
+    predicate: biolink:has_phenotype
+    original_predicate: RO:0002200
+  # genes_to_disease.txt association_type
+  MENDELIAN:
+    predicate: biolink:causes
+    original_predicate: RO:0003303          # causes condition
+  POLYGENIC:
+    predicate: biolink:contributes_to
+    original_predicate: RO:0003304          # contributes to condition
+  UNKNOWN:
+    predicate: biolink:gene_associated_with_condition
+    original_predicate: RO:0003302          # causes or contributes to condition
+
+# Links created by this work beyond the SSSOM mappings
+derived:
+  phenotype_in_ftu:        # HP -> 2D FTU illustration (the mapped UBERON/CL term is shown in the illustration)
+    predicate: biolink:related_to
+    original_predicate: hpokg:shown_in_ftu
+  phenotype_in_ref_organ:  # HP -> 3D reference organ (the HP term is in a branch rooted at the organ's root)
+    predicate: biolink:related_to
+    original_predicate: hpokg:shown_in_ref_organ
+  same_gene:               # NCBIGene -> HGNC
+    predicate: biolink:same_as
+    original_predicate: skos:exactMatch
+  phenotype_is_a:          # HP -> HP
+    predicate: biolink:subclass_of
+    original_predicate: rdfs:subClassOf

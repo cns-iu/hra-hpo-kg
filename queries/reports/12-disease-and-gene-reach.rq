@@ -1,0 +1,54 @@
+#+ summary: How many annotated diseases and genes reach the HRA through their phenotypes (mapped term in HRA, 2D FTU, 3D organ)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?entity ?annotated ?with_mapped_phenotype ?reaching_hra_term ?reaching_2d_ftu ?reaching_3d_organ
+WHERE {
+  VALUES (?entity ?category ?predicate) {
+    ("diseases" biolink:Disease biolink:has_phenotype)
+    ("genes" biolink:Gene biolink:has_phenotype)
+  }
+  {
+    SELECT ?category ?predicate (COUNT(DISTINCT ?x) AS ?annotated) WHERE {
+      ?x ?predicate ?phenotype ; biolink:category ?category .
+      FILTER(?predicate = biolink:has_phenotype)
+    } GROUP BY ?category ?predicate
+  }
+  {
+    SELECT ?category ?predicate (COUNT(DISTINCT ?x) AS ?with_mapped_phenotype) WHERE {
+      ?x ?predicate ?phenotype ; biolink:category ?category .
+      ?e biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ; rdf:subject ?phenotype .
+      FILTER(?predicate = biolink:has_phenotype)
+    } GROUP BY ?category ?predicate
+  }
+  {
+    SELECT ?category ?predicate (COUNT(DISTINCT ?x) AS ?reaching_hra_term) WHERE {
+      ?x ?predicate ?phenotype ; biolink:category ?category .
+      ?e biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ; rdf:subject ?phenotype ; hpokg:in_hra true .
+      FILTER(?predicate = biolink:has_phenotype)
+    } GROUP BY ?category ?predicate
+  }
+  {
+    SELECT ?category ?predicate (COUNT(DISTINCT ?x) AS ?reaching_2d_ftu) WHERE {
+      ?x ?predicate ?phenotype ; biolink:category ?category .
+      ?phenotype hpokg:shown_in_ftu [] .
+      FILTER(?predicate = biolink:has_phenotype)
+    } GROUP BY ?category ?predicate
+  }
+  {
+    SELECT ?category ?predicate (COUNT(DISTINCT ?x) AS ?reaching_3d_organ) WHERE {
+      ?x ?predicate ?phenotype ; biolink:category ?category .
+      ?phenotype hpokg:shown_in_ref_organ [] .
+      FILTER(?predicate = biolink:has_phenotype)
+    } GROUP BY ?category ?predicate
+  }
+}

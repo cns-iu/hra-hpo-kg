@@ -1,0 +1,39 @@
+# Which HRA illustrations show which ontology term (adapted from the HRA data product term-image-hra-links,
+# https://cdn.humanatlas.io/data-products/reports/hra/term-image-hra-links.csv, which the HRA-HPO paper used).
+#
+# level:
+#   ftu        the term is the FTU an illustration depicts (ccf:representation_of of the illustration)
+#   organ      the term is the organ that contains the FTU (ccf:ccf_located_in of the illustration)
+#   inside_ftu the term is a cell type or structure drawn inside the illustration (an illustration node)
+#   ref_organ  the term is a 3D reference organ or one of its modeled anatomical structures
+# For 2D FTUs, `illustration` is the FTU illustration; for 3D, the reference organ's spatial entity (#primary).
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?term ?level ?illustration ?digital_object ?file_url
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  {
+    ?illustration a ccf:FtuIllustration ;
+                  ccf:image_file [ ccf:file_format "image/svg+xml" ; ccf:file_url ?file_url ] .
+    {
+      ?illustration ccf:representation_of ?term .
+      BIND("ftu" AS ?level)
+    } UNION {
+      ?illustration ccf:ccf_located_in ?term .
+      BIND("organ" AS ?level)
+    } UNION {
+      ?illustration ccf:illustration_node/ccf:representation_of ?term .
+      BIND("inside_ftu" AS ?level)
+    }
+    BIND(IRI(STRBEFORE(STR(?illustration), "#")) AS ?digital_object)
+  } UNION {
+    [] a ccf:SpatialEntity ;
+       ccf:has_reference_organ ?illustration ;
+       ccf:representation_of ?term .
+    ?illustration ccf:has_object_reference/ccf:file_url ?file_url .
+    BIND("ref_organ" AS ?level)
+    BIND(IRI(STRBEFORE(STR(?illustration), "#")) AS ?digital_object)
+    FILTER(!CONTAINS(STR(?illustration), "/ref-organ/united"))
+  }
+}

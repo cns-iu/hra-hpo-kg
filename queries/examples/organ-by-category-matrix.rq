@@ -1,0 +1,25 @@
+#+ summary: Heatmap input: number of HPO phenotypes per 3D reference organ and top-level HPO category
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+PREFIX MONDO: <http://purl.obolibrary.org/obo/MONDO_>
+PREFIX HGNC: <http://identifiers.org/hgnc/>
+PREFIX NCBIGene: <http://identifiers.org/ncbigene/>
+
+SELECT ?organ ?category_label (COUNT(DISTINCT ?phenotype) AS ?phenotypes)
+WHERE {
+  ?edge biolink:original_predicate hpokg:shown_in_ref_organ ;
+        rdf:subject ?phenotype ;
+        hpokg:organ ?organ .
+  ?category biolink:subclass_of HP:0000118 ;
+            rdfs:label ?category_label .
+  ?phenotype biolink:subclass_of* ?category .
+}
+GROUP BY ?organ ?category_label
+ORDER BY ?organ DESC(?phenotypes)

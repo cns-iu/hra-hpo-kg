@@ -1,0 +1,25 @@
+#+ summary: SSSOM mappings per target ontology, HPO relation (predicate_id) and justification (direct / propagated)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?ontology ?original_predicate ?mapping_justification
+  (COUNT(?edge) AS ?mappings) (COUNT(DISTINCT ?phenotype) AS ?hpo_terms) (COUNT(DISTINCT ?target) AS ?targets)
+WHERE {
+  ?edge biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ;
+        rdf:subject ?phenotype ;
+        rdf:object ?target ;
+        biolink:original_predicate ?original_predicate ;
+        sssom:mapping_justification ?mapping_justification .
+  BIND(IF(STRSTARTS(STR(?target), STR(UBERON:)), "UBERON", "CL") AS ?ontology)
+}
+GROUP BY ?ontology ?original_predicate ?mapping_justification
+ORDER BY ?ontology DESC(?mappings)

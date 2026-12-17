@@ -1,0 +1,26 @@
+#+ summary: HPO disease annotations by aspect (P phenotype, I inheritance, C clinical course, M modifier) and negation (NOT annotations are reified but not asserted)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?aspect ?negated (COUNT(?edge) AS ?annotations) (COUNT(DISTINCT ?disease) AS ?diseases)
+  (COUNT(DISTINCT ?with_frequency) AS ?with_frequency) (COUNT(DISTINCT ?with_onset) AS ?with_onset)
+WHERE {
+  ?edge biolink:primary_knowledge_source infores:hpo-annotations ;
+        rdf:subject ?disease ;
+        hpokg:aspect ?aspect .
+  OPTIONAL { ?edge biolink:negated ?is_negated }
+  OPTIONAL { ?edge biolink:frequency_qualifier|biolink:has_percentage ?f . BIND(?edge AS ?with_frequency) }
+  OPTIONAL { ?edge biolink:onset_qualifier ?o . BIND(?edge AS ?with_onset) }
+  BIND(COALESCE(?is_negated, false) AS ?negated)
+}
+GROUP BY ?aspect ?negated
+ORDER BY ?aspect ?negated

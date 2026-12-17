@@ -1,0 +1,28 @@
+#+ summary: Mapping coverage per top-level HPO category (children of Phenotypic abnormality), as in the paper's Figure 4
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?category ?label (COUNT(DISTINCT ?term) AS ?terms)
+  (COUNT(DISTINCT ?uberon_linked) AS ?uberon_linked) (COUNT(DISTINCT ?cl_linked) AS ?cl_linked)
+  (ROUND(1000 * COUNT(DISTINCT ?uberon_linked) / COUNT(DISTINCT ?term)) / 10 AS ?uberon_percent)
+  (ROUND(1000 * COUNT(DISTINCT ?cl_linked) / COUNT(DISTINCT ?term)) / 10 AS ?cl_percent)
+WHERE {
+  ?category biolink:subclass_of HP:0000118 ;
+            rdfs:label ?label .
+  ?term biolink:subclass_of* ?category .
+  BIND(IF(EXISTS { ?term biolink:related_to ?u . FILTER(STRSTARTS(STR(?u), STR(UBERON:))) }, ?term, ?unbound)
+       AS ?uberon_linked)
+  BIND(IF(EXISTS { ?term biolink:related_to ?c . FILTER(STRSTARTS(STR(?c), STR(CL:))) }, ?term, ?unbound)
+       AS ?cl_linked)
+}
+GROUP BY ?category ?label
+ORDER BY DESC(?uberon_percent)

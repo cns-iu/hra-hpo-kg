@@ -1,0 +1,27 @@
+#+ summary: Share of HRA ASCT+B anatomical structures and cell types that at least one HPO phenotype is mapped to
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?asctb_type (COUNT(DISTINCT ?term) AS ?hra_terms) (COUNT(DISTINCT ?mapped) AS ?with_phenotype)
+  (ROUND(1000 * COUNT(DISTINCT ?mapped) / COUNT(DISTINCT ?term)) / 10 AS ?percent)
+WHERE {
+  ?term hpokg:hra_asctb_type ?asctb_type .
+  FILTER(?asctb_type IN ("AS", "CT"))
+  OPTIONAL {
+    SELECT DISTINCT ?term (?term AS ?mapped) WHERE {
+      ?edge biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ;
+            rdf:object ?term .
+    }
+  }
+}
+GROUP BY ?asctb_type
+ORDER BY ?asctb_type

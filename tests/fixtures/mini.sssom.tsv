@@ -1,0 +1,8 @@
+#curie_map:
+#  HP: http://purl.obolibrary.org/obo/HP_
+#  CL: http://purl.obolibrary.org/obo/CL_
+#mapping_set_id: https://example.org/mini.sssom.tsv
+#mapping_set_version: 2026-11-19
+subject_id	subject_label	predicate_id	predicate_label	object_id	object_label	mapping_justification	comment
+HP:0006274	Reduced pancreatic beta cells	RO:0000052	characteristic of	CL:0000169	type B pancreatic cell	semapv:UnspecifiedMatching	direct
+HP:0000027	Azoospermia	RO:0000052	characteristic of	CL:0000019	sperm	semapv:CompositeMatching	propagated

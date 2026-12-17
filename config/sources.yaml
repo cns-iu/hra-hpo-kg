@@ -1,0 +1,84 @@
+# Sources for the HRA-HPO KG.
+#
+# Each source has a `version`. Use "latest" to resolve the newest release at download time, or pin an exact
+# version for a reproducible build. The resolved versions are written to data/raw/manifest.json and to every
+# output's metadata.json. `scripts/check-updates.sh` lists what is newer than the pins below.
+
+# Version of the HRA-HPO KG that this config produces (used for dist/<version>/ and the HRA DO).
+kg_version: v1.0
+
+hra:
+  # Human Reference Atlas collection (ASCT+B tables, 3D reference organs, 2D FTU illustrations, OMAPs, ...).
+  # Pinned versions are fetched from the HRA CDN; "latest" uses content negotiation on the purl.
+  collection:
+    purl: https://purl.humanatlas.io/collection/hra
+    version: v2.6
+    # redundant.ttl holds the HRA's precomputed closure (part_of, subClassOf); the HRA KG serves it as the
+    # named graph https://purl.humanatlas.io/collection/hra/redundant
+    files: [graph.ttl, redundant.ttl]
+  # HRApop cell type populations (dataset / anatomical structure -> cell type counts).
+  hra_pop:
+    purl: https://purl.humanatlas.io/graph/hra-pop
+    version: latest
+  # Registered experimental data (donors, tissue blocks, datasets, RUI locations).
+  ds_graphs:
+    purl: https://purl.humanatlas.io/collection/ds-graphs
+    version: latest
+  cdn: https://cdn.humanatlas.io/digital-objects
+
+hpo:
+  repo: obophenotype/human-phenotype-ontology
+  version: latest          # a GitHub release tag such as v2026-12-09
+  files:
+    - hp.json
+    - phenotype.hpoa
+    - genes_to_phenotype.txt
+    - genes_to_disease.txt
+
+sssom:
+  # HP -> UBERON / CL mappings derived from HPO logical definitions.
+  repo: P2GX/hpo-uberon-cl-mappings
+  ref: main                # a branch, tag or commit SHA; the resolved commit SHA is recorded
+  path: data/outputs/sssom
+  files:
+    - hp-uberon.sssom.tsv
+    - hp-cl.sssom.tsv
+
+paper:
+  # Data of the HRA-HPO paper (Altay et al.): the expert-reviewed HPO branch roots of the 3D reference organs
+  # (used to link phenotypes to 3D organs) and the paper's link tables (used to reconcile counts in reports/).
+  repo: aybugealtay/HRA_HPO_paper
+  ref: main                # a branch, tag or commit SHA; the resolved commit SHA is recorded
+  path: data
+  files:
+    - hpo_to_3d-organ_branches.csv          # final reviewed roots: distinct (organ, branch_root)
+    - organ_branch_roots_for_reviewed_PNR.csv  # the review sheet (organs reviewed without a root)
+    - hpo_to_ftu.tsv
+    - hpo_to_3d-organ.csv
+
+mondo:
+  repo: monarch-initiative/mondo
+  version: latest          # a MONDO release tag such as v2026-12-01
+  release_files:           # GitHub release assets
+    - mondo-base.json
+  repo_files:              # files read from the repository at the release tag
+    - src/ontology/mappings/mondo.sssom.tsv
+
+hgnc:
+  version: latest          # or a monthly archive date such as 2026-12-01
+  archive_url: https://storage.googleapis.com/public-download-files/hgnc/archive/archive/monthly/tsv/hgnc_complete_set_{version}.txt
+  url: https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+
+uberon:
+  version: latest          # or a release date such as 2026-11-05
+  url: http://purl.obolibrary.org/obo/uberon/uberon-base.json
+  release_url: http://purl.obolibrary.org/obo/uberon/releases/{version}/uberon-base.json
+
+cl:
+  version: latest          # or a release date such as 2026-11-13
+  url: http://purl.obolibrary.org/obo/cl/cl-base.json
+  release_url: http://purl.obolibrary.org/obo/cl/releases/{version}/cl-base.json
+
+biolink:
+  version: v4.6.0
+  url: https://raw.githubusercontent.com/biolink/biolink-model/{version}/biolink-model.yaml

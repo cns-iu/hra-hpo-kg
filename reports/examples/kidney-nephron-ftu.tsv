@@ -1,0 +1,3 @@
+level	term	term_label	phenotypes	diseases	disease_genes_that_are_ftu_markers
+ftu	UBERON:0001285	nephron	2	5	
+organ	UBERON:0002113	kidney	100	1202	

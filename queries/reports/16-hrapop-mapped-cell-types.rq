@@ -1,0 +1,34 @@
+#+ summary: Cell types that phenotypes are mapped to and the HRApop experimental data about them (datasets and atlas-level anatomical structures)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?cell_type ?label (COUNT(DISTINCT ?phenotype) AS ?phenotypes) (COUNT(DISTINCT ?dataset) AS ?datasets)
+  (COUNT(DISTINCT ?structure) AS ?anatomical_structures) (ROUND(SUM(?dataset_cells)) AS ?cells_in_datasets)
+WHERE {
+  ?mapping biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ;
+           rdf:subject ?phenotype ;
+           rdf:object ?cell_type .
+  ?cell_type biolink:category biolink:Cell ;
+             rdfs:label ?label .
+  OPTIONAL {
+    ?population rdf:predicate biolink:has_part ;
+                rdf:object ?cell_type ;
+                rdf:subject ?source ;
+                hpokg:cell_source_type ?source_type ;
+                biolink:cell_count|hpokg:cell_count ?count .
+    BIND(IF(?source_type = "dataset", ?source, ?unbound) AS ?dataset)
+    BIND(IF(?source_type = "dataset", ?count, 0) AS ?dataset_cells)
+    BIND(IF(?source_type = "anatomical_structure", ?source, ?unbound) AS ?structure)
+  }
+}
+GROUP BY ?cell_type ?label
+ORDER BY DESC(?datasets) DESC(?phenotypes)

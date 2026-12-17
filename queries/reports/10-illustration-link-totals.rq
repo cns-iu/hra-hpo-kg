@@ -1,0 +1,33 @@
+#+ summary: Totals of the phenotype to illustration links (paper: 632 HPO terms to 27 FTUs, 179 inside an FTU; 3D organs)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?link_type (COUNT(?edge) AS ?links) (COUNT(DISTINCT ?phenotype) AS ?hpo_terms)
+  (COUNT(DISTINCT ?illustration) AS ?illustrations) (COUNT(DISTINCT ?group) AS ?ftus_or_organs)
+WHERE {
+  {
+    ?edge biolink:original_predicate hpokg:shown_in_ftu ; rdf:subject ?phenotype ; rdf:object ?illustration ;
+          hpokg:level ?level .
+    BIND(?illustration AS ?group)
+    BIND(IF(?level = "organ", "2D FTU, organ level", "2D FTU, inside FTU") AS ?link_type)
+  } UNION {
+    ?edge biolink:original_predicate hpokg:shown_in_ftu ; rdf:subject ?phenotype ; rdf:object ?illustration .
+    BIND(?illustration AS ?group)
+    BIND("2D FTU, any level" AS ?link_type)
+  } UNION {
+    ?edge biolink:original_predicate hpokg:shown_in_ref_organ ; rdf:subject ?phenotype ; rdf:object ?illustration ;
+          hpokg:organ ?group .
+    BIND("3D reference organ" AS ?link_type)
+  }
+}
+GROUP BY ?link_type
+ORDER BY ?link_type

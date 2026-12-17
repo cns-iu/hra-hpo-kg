@@ -1,0 +1,27 @@
+#+ summary: HPO phenotypes per HRA 3D reference organ (via the organ's HPO branch roots), with the annotated diseases
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?organ (COUNT(DISTINCT ?phenotype) AS ?phenotypes) (COUNT(DISTINCT ?root) AS ?branch_roots)
+  (GROUP_CONCAT(DISTINCT ?status; separator="|") AS ?root_status) (COUNT(DISTINCT ?model) AS ?models)
+  (COUNT(DISTINCT ?disease) AS ?diseases)
+WHERE {
+  ?edge biolink:original_predicate hpokg:shown_in_ref_organ ;
+        rdf:subject ?phenotype ;
+        rdf:object ?model ;
+        hpokg:organ ?organ ;
+        hpokg:branch_root ?root ;
+        hpokg:branch_root_status ?status .
+  OPTIONAL { ?disease biolink:has_phenotype ?phenotype ; biolink:category biolink:Disease }
+}
+GROUP BY ?organ
+ORDER BY DESC(?phenotypes)

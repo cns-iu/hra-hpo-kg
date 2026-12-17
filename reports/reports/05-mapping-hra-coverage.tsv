@@ -1,0 +1,7 @@
+ontology	link	mappings	hpo_terms	targets	targets_in_hra	hpo_terms_reaching_hra
+CL	all	478	414	78	49	350
+CL	direct	290	226	78	49	189
+CL	propagated	188	188	16	13	161
+UBERON	all	9102	8272	1158	434	3874
+UBERON	direct	6572	5759	1158	434	2761
+UBERON	propagated	2530	2513	373	178	1113

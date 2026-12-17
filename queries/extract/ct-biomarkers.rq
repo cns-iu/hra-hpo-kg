@@ -1,0 +1,29 @@
+# CT has biomarker BM, one row per ASCT+B row (record) and biomarker, with the biomarker type of that column
+# (gene, protein, lipid, metabolite, proteoform), the row's most specific AS and the table record.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?cell_type ?anatomical_structure ?biomarker ?biomarker_type ?record
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  ?descriptor a ccf:CellMarkerDescriptor ;
+              ccf:primary_cell_type ?cell_type ;
+              ccf:source_record ?record .
+  OPTIONAL { ?descriptor ccf:primary_anatomical_structure ?anatomical_structure }
+  {
+    ?record ccf:gene_marker ?marker . BIND("gene" AS ?biomarker_type)
+  } UNION {
+    ?record ccf:protein_marker ?marker . BIND("protein" AS ?biomarker_type)
+  } UNION {
+    ?record ccf:lipid_marker ?marker . BIND("lipid" AS ?biomarker_type)
+  } UNION {
+    ?record ccf:metabolite_marker ?marker . BIND("metabolite" AS ?biomarker_type)
+  } UNION {
+    ?record ccf:proteoform_marker ?marker . BIND("proteoform" AS ?biomarker_type)
+  }
+  ?marker ccf:source_concept ?biomarker .
+}

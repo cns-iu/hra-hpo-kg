@@ -1,0 +1,16 @@
+# Cell types and structures drawn in 2D FTU illustrations (one row per FTU and term, with the number of nodes).
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT ?ftu ?term (COUNT(DISTINCT ?node) AS ?node_count)
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  ?ftu a ccf:FtuIllustration ;
+       ccf:illustration_node ?node .
+  ?node ccf:representation_of ?term .
+}
+GROUP BY ?ftu ?term

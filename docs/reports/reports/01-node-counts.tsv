@@ -1,0 +1,10 @@
+category	nodes
+biolink:AnatomicalEntity	5895
+biolink:Cell	1550
+biolink:ChemicalEntity	230
+biolink:Dataset	917
+biolink:Disease	11816
+biolink:Gene	12232
+biolink:GeneticInheritance	41
+biolink:MaterialSample	425
+biolink:PhenotypicFeature	19964

@@ -1,0 +1,79 @@
+cell_type	label	phenotypes	datasets	anatomical_structures	cells_in_datasets
+CL:0000000	cell	10	143	29	90657950
+CL:0000015	male germ cell	1	0	0	
+CL:0000019	sperm	22	0	0	
+CL:0000038	erythroid progenitor cell	4	3	6	424
+CL:0000057	fibroblast	1	583	92	850095
+CL:0000066	epithelial cell	1	142	28	323118
+CL:0000081	blood cell	1	0	0	
+CL:0000084	T cell	65	550	84	5367180
+CL:0000094	granulocyte	5	0	0	
+CL:0000097	mast cell	2	550	87	330246
+CL:0000100	motor neuron	5	0	0	
+CL:0000121	Purkinje cell	1	14	4	29
+CL:0000125	glial cell	1	217	34	32118
+CL:0000127	astrocyte	2	68	35	862
+CL:0000128	oligodendrocyte	2	2	4	4
+CL:0000129	microglial cell	1	213	73	1799
+CL:0000169	type B pancreatic cell	2	13	5	251010
+CL:0000178	Leydig cell	4	28	19	344
+CL:0000182	hepatocyte	2	11	6	83554
+CL:0000187	muscle cell	12	4	1	6948
+CL:0000188	cell of skeletal muscle	4	14	18	644
+CL:0000232	erythrocyte	49	60	18	1193542
+CL:0000233	platelet	53	15	9	6731
+CL:0000235	macrophage	2	637	102	1972700
+CL:0000236	B cell	34	601	82	28713136
+CL:0000492	CD4-positive helper T cell	1	8	3	4113
+CL:0000540	neuron	7	221	26	616154
+CL:0000542	lymphocyte	6	25	2	3436170
+CL:0000547	proerythroblast	1	0	0	
+CL:0000556	megakaryocyte	9	60	16	77922
+CL:0000558	reticulocyte	2	0	0	
+CL:0000576	monocyte	4	268	87	1210980
+CL:0000586	germ cell	1	45	15	311
+CL:0000623	natural killer cell	10	394	54	4357170
+CL:0000624	CD4-positive, alpha-beta T cell	2	361	43	2740484
+CL:0000625	CD8-positive, alpha-beta T cell	3	434	61	3928611
+CL:0000738	leukocyte	12	31	26	188916
+CL:0000763	myeloid cell	1	25	15	185823
+CL:0000764	erythroid lineage cell	2	12	2	362292
+CL:0000765	erythroblast	2	417	74	62766
+CL:0000766	myeloid leukocyte	1	40	14	117920
+CL:0000767	basophil	4	158	29	96728
+CL:0000771	eosinophil	6	0	0	
+CL:0000775	neutrophil	35	406	78	5650400
+CL:0000787	memory B cell	3	279	89	5645214
+CL:0000788	naive B cell	3	510	93	2310357
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	3	476	77	164142
+CL:0000798	gamma-delta T cell	2	92	34	19168
+CL:0000813	memory T cell	3	126	37	11532
+CL:0000816	immature B cell	3	39	15	19632
+CL:0000818	transitional stage B cell	3	0	0	
+CL:0000835	myeloblast	1	0	0	
+CL:0000845	marginal zone B cell of spleen	3	0	0	
+CL:0000891	foam cell	7	0	0	
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	3	602	99	2363886
+CL:0000897	CD4-positive, alpha-beta memory T cell	3	495	88	168003
+CL:0000898	naive T cell	3	178	45	22431
+CL:0000907	central memory CD8-positive, alpha-beta T cell	3	0	0	
+CL:0000909	CD8-positive, alpha-beta memory T cell	3	555	82	279360
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	2	126	7	273108
+CL:0000970	unswitched memory B cell	3	0	0	
+CL:0000972	class switched memory B cell	3	0	0	
+CL:0000980	plasmablast	3	0	0	
+CL:0001044	effector CD4-positive, alpha-beta T cell	2	147	31	514058
+CL:0001050	effector CD8-positive, alpha-beta T cell	1	230	31	7128
+CL:0001062	effector memory CD8-positive, alpha-beta T cell, terminally differentiated	3	0	0	
+CL:0002092	bone marrow cell	1	0	0	
+CL:0002191	granulocytopoietic cell	4	1	0	4
+CL:0002198	oncocyte	1	0	0	
+CL:0002319	neural cell	1	0	0	
+CL:0002368	respiratory tract epithelial cell	1	0	0	
+CL:0002422	enucleated reticulocyte	1	0	0	
+CL:0002559	hair follicle cell	1	0	0	
+CL:0007011	enteric neuron	2	0	0	
+CL:0008002	skeletal muscle fiber	3	0	0	
+CL:0011001	spinal cord motor neuron	1	0	0	
+CL:0011025	exhausted T cell	2	0	0	
+CL:2000032	peripheral nervous system neuron	2	0	0	

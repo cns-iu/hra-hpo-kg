@@ -1,0 +1,484 @@
+term	label	category	phenotypes	direct_phenotypes
+CL:0000000	cell	biolink:Cell	10	10
+CL:0000057	fibroblast	biolink:Cell	1	1
+CL:0000066	epithelial cell	biolink:Cell	1	1
+CL:0000084	T cell	biolink:Cell	65	39
+CL:0000094	granulocyte	biolink:Cell	5	3
+CL:0000097	mast cell	biolink:Cell	2	2
+CL:0000100	motor neuron	biolink:Cell	5	5
+CL:0000125	glial cell	biolink:Cell	1	1
+CL:0000127	astrocyte	biolink:Cell	2	2
+CL:0000128	oligodendrocyte	biolink:Cell	2	2
+CL:0000129	microglial cell	biolink:Cell	1	1
+CL:0000169	type B pancreatic cell	biolink:Cell	2	2
+CL:0000182	hepatocyte	biolink:Cell	2	2
+CL:0000187	muscle cell	biolink:Cell	12	1
+CL:0000188	cell of skeletal muscle	biolink:Cell	4	4
+CL:0000232	erythrocyte	biolink:Cell	49	16
+CL:0000233	platelet	biolink:Cell	53	12
+CL:0000235	macrophage	biolink:Cell	2	2
+CL:0000236	B cell	biolink:Cell	34	29
+CL:0000492	CD4-positive helper T cell	biolink:Cell	1	1
+CL:0000540	neuron	biolink:Cell	7	5
+CL:0000542	lymphocyte	biolink:Cell	6	5
+CL:0000556	megakaryocyte	biolink:Cell	9	3
+CL:0000576	monocyte	biolink:Cell	4	4
+CL:0000623	natural killer cell	biolink:Cell	10	5
+CL:0000624	CD4-positive, alpha-beta T cell	biolink:Cell	2	2
+CL:0000625	CD8-positive, alpha-beta T cell	biolink:Cell	3	3
+CL:0000738	leukocyte	biolink:Cell	12	11
+CL:0000764	erythroid lineage cell	biolink:Cell	2	2
+CL:0000767	basophil	biolink:Cell	4	4
+CL:0000771	eosinophil	biolink:Cell	6	4
+CL:0000775	neutrophil	biolink:Cell	35	9
+CL:0000787	memory B cell	biolink:Cell	3	3
+CL:0000788	naive B cell	biolink:Cell	3	3
+CL:0000798	gamma-delta T cell	biolink:Cell	2	2
+CL:0000816	immature B cell	biolink:Cell	3	3
+CL:0000818	transitional stage B cell	biolink:Cell	3	3
+CL:0000845	marginal zone B cell of spleen	biolink:Cell	3	3
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	biolink:Cell	3	3
+CL:0000897	CD4-positive, alpha-beta memory T cell	biolink:Cell	3	3
+CL:0000909	CD8-positive, alpha-beta memory T cell	biolink:Cell	3	3
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	biolink:Cell	2	2
+CL:0000970	unswitched memory B cell	biolink:Cell	3	3
+CL:0000972	class switched memory B cell	biolink:Cell	3	3
+CL:0000980	plasmablast	biolink:Cell	3	3
+CL:0001050	effector CD8-positive, alpha-beta T cell	biolink:Cell	1	1
+CL:0001062	effector memory CD8-positive, alpha-beta T cell, terminally differentiated	biolink:Cell	3	3
+CL:0002319	neural cell	biolink:Cell	1	1
+CL:2000032	peripheral nervous system neuron	biolink:Cell	2	2
+UBERON:0000002	uterine cervix	biolink:AnatomicalEntity	14	2
+UBERON:0000006	islet of Langerhans	biolink:AnatomicalEntity	4	2
+UBERON:0000010	peripheral nervous system	biolink:AnatomicalEntity	9	7
+UBERON:0000016	endocrine pancreas	biolink:AnatomicalEntity	1	1
+UBERON:0000017	exocrine pancreas	biolink:AnatomicalEntity	2	2
+UBERON:0000029	lymph node	biolink:AnatomicalEntity	12	4
+UBERON:0000045	ganglion	biolink:AnatomicalEntity	1	1
+UBERON:0000054	macula	biolink:AnatomicalEntity	2	1
+UBERON:0000056	ureter	biolink:AnatomicalEntity	22	11
+UBERON:0000057	urethra	biolink:AnatomicalEntity	17	5
+UBERON:0000059	large intestine	biolink:AnatomicalEntity	5	3
+UBERON:0000074	renal glomerulus	biolink:AnatomicalEntity	4	3
+UBERON:0000079	male reproductive system	biolink:AnatomicalEntity	2	2
+UBERON:0000159	anal canal	biolink:AnatomicalEntity	1	1
+UBERON:0000165	mouth	biolink:AnatomicalEntity	32	12
+UBERON:0000170	pair of lungs	biolink:AnatomicalEntity	3	1
+UBERON:0000178	blood	biolink:AnatomicalEntity	600	596
+UBERON:0000209	tetrapod frontal bone	biolink:AnatomicalEntity	3	3
+UBERON:0000210	tetrapod parietal bone	biolink:AnatomicalEntity	2	2
+UBERON:0000303	adductor longus	biolink:AnatomicalEntity	1	1
+UBERON:0000362	renal medulla	biolink:AnatomicalEntity	1	1
+UBERON:0000423	eccrine sweat gland	biolink:AnatomicalEntity	3	3
+UBERON:0000474	female reproductive system	biolink:AnatomicalEntity	2	2
+UBERON:0000935	anterior commissure	biolink:AnatomicalEntity	3	1
+UBERON:0000941	cranial nerve II	biolink:AnatomicalEntity	10	10
+UBERON:0000945	stomach	biolink:AnatomicalEntity	11	6
+UBERON:0000946	cardiac valve	biolink:AnatomicalEntity	4	3
+UBERON:0000947	aorta	biolink:AnatomicalEntity	25	6
+UBERON:0000948	heart	biolink:AnatomicalEntity	33	10
+UBERON:0000955	brain	biolink:AnatomicalEntity	22	13
+UBERON:0000956	cerebral cortex	biolink:AnatomicalEntity	8	6
+UBERON:0000959	optic chiasma	biolink:AnatomicalEntity	2	1
+UBERON:0000964	cornea	biolink:AnatomicalEntity	57	17
+UBERON:0000965	lens of camera-type eye	biolink:AnatomicalEntity	11	7
+UBERON:0000966	retina	biolink:AnatomicalEntity	74	27
+UBERON:0000975	sternum	biolink:AnatomicalEntity	18	15
+UBERON:0000976	humerus	biolink:AnatomicalEntity	35	18
+UBERON:0000978	leg	biolink:AnatomicalEntity	6	5
+UBERON:0000979	tibia	biolink:AnatomicalEntity	14	12
+UBERON:0000981	femur	biolink:AnatomicalEntity	24	7
+UBERON:0000988	pons	biolink:AnatomicalEntity	2	2
+UBERON:0000990	reproductive system	biolink:AnatomicalEntity	6	6
+UBERON:0000992	ovary	biolink:AnatomicalEntity	32	10
+UBERON:0000995	uterus	biolink:AnatomicalEntity	22	9
+UBERON:0001003	skin epidermis	biolink:AnatomicalEntity	17	1
+UBERON:0001004	respiratory system	biolink:AnatomicalEntity	6	5
+UBERON:0001007	digestive system	biolink:AnatomicalEntity	4	3
+UBERON:0001008	renal system	biolink:AnatomicalEntity	4	3
+UBERON:0001013	adipose tissue	biolink:AnatomicalEntity	23	13
+UBERON:0001016	nervous system	biolink:AnatomicalEntity	5	3
+UBERON:0001017	central nervous system	biolink:AnatomicalEntity	26	10
+UBERON:0001021	nerve	biolink:AnatomicalEntity	10	8
+UBERON:0001043	esophagus	biolink:AnatomicalEntity	31	8
+UBERON:0001044	saliva-secreting gland	biolink:AnatomicalEntity	4	2
+UBERON:0001052	rectum	biolink:AnatomicalEntity	9	6
+UBERON:0001062	anatomical entity	biolink:AnatomicalEntity	2	2
+UBERON:0001066	intervertebral disk	biolink:AnatomicalEntity	5	5
+UBERON:0001070	external carotid artery	biolink:AnatomicalEntity	2	2
+UBERON:0001072	inferior vena cava	biolink:AnatomicalEntity	3	1
+UBERON:0001092	vertebral bone 1	biolink:AnatomicalEntity	2	2
+UBERON:0001093	vertebral bone 2	biolink:AnatomicalEntity	2	2
+UBERON:0001094	sacral vertebra	biolink:AnatomicalEntity	1	1
+UBERON:0001095	caudal vertebra	biolink:AnatomicalEntity	1	1
+UBERON:0001100	pectoralis minor	biolink:AnatomicalEntity	1	1
+UBERON:0001103	diaphragm	biolink:AnatomicalEntity	7	6
+UBERON:0001105	clavicle bone	biolink:AnatomicalEntity	20	11
+UBERON:0001112	latissimus dorsi muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001125	serratus ventralis	biolink:AnatomicalEntity	1	1
+UBERON:0001130	vertebral column	biolink:AnatomicalEntity	20	19
+UBERON:0001174	common bile duct	biolink:AnatomicalEntity	1	1
+UBERON:0001182	superior mesenteric artery	biolink:AnatomicalEntity	1	1
+UBERON:0001183	inferior mesenteric artery	biolink:AnatomicalEntity	1	1
+UBERON:0001184	renal artery	biolink:AnatomicalEntity	5	2
+UBERON:0001213	intestinal villus	biolink:AnatomicalEntity	2	2
+UBERON:0001224	renal pelvis	biolink:AnatomicalEntity	4	4
+UBERON:0001225	cortex of kidney	biolink:AnatomicalEntity	4	4
+UBERON:0001228	renal papilla	biolink:AnatomicalEntity	1	1
+UBERON:0001231	nephron tubule	biolink:AnatomicalEntity	4	4
+UBERON:0001245	anus	biolink:AnatomicalEntity	12	8
+UBERON:0001255	urinary bladder	biolink:AnatomicalEntity	14	12
+UBERON:0001264	pancreas	biolink:AnatomicalEntity	34	19
+UBERON:0001269	acetabular part of hip bone	biolink:AnatomicalEntity	6	5
+UBERON:0001272	innominate bone	biolink:AnatomicalEntity	1	1
+UBERON:0001273	ilium	biolink:AnatomicalEntity	9	5
+UBERON:0001274	ischium	biolink:AnatomicalEntity	4	3
+UBERON:0001275	pubis	biolink:AnatomicalEntity	7	6
+UBERON:0001285	nephron	biolink:AnatomicalEntity	2	2
+UBERON:0001295	endometrium	biolink:AnatomicalEntity	3	2
+UBERON:0001333	male urethra	biolink:AnatomicalEntity	1	1
+UBERON:0001334	female urethra	biolink:AnatomicalEntity	1	1
+UBERON:0001350	coccyx	biolink:AnatomicalEntity	7	6
+UBERON:0001377	quadriceps femoris	biolink:AnatomicalEntity	4	4
+UBERON:0001378	rectus femoris	biolink:AnatomicalEntity	1	1
+UBERON:0001383	muscle of leg	biolink:AnatomicalEntity	1	1
+UBERON:0001384	primary motor cortex	biolink:AnatomicalEntity	1	1
+UBERON:0001385	tibialis anterior	biolink:AnatomicalEntity	1	1
+UBERON:0001423	radius bone	biolink:AnatomicalEntity	19	14
+UBERON:0001424	ulna	biolink:AnatomicalEntity	19	15
+UBERON:0001427	radiale	biolink:AnatomicalEntity	8	7
+UBERON:0001428	intermedium	biolink:AnatomicalEntity	5	3
+UBERON:0001430	distal carpal bone 1	biolink:AnatomicalEntity	6	6
+UBERON:0001431	distal carpal bone 2	biolink:AnatomicalEntity	5	5
+UBERON:0001432	distal carpal bone 3	biolink:AnatomicalEntity	3	2
+UBERON:0001433	distal carpal bone 4	biolink:AnatomicalEntity	4	3
+UBERON:0001434	skeletal system	biolink:AnatomicalEntity	3	2
+UBERON:0001439	compact bone tissue	biolink:AnatomicalEntity	6	4
+UBERON:0001446	fibula	biolink:AnatomicalEntity	17	12
+UBERON:0001450	calcaneus	biolink:AnatomicalEntity	9	6
+UBERON:0001451	navicular bone of pes	biolink:AnatomicalEntity	2	2
+UBERON:0001453	distal tarsal bone 2	biolink:AnatomicalEntity	1	1
+UBERON:0001454	distal tarsal bone 3	biolink:AnatomicalEntity	1	1
+UBERON:0001455	cuboid bone	biolink:AnatomicalEntity	1	1
+UBERON:0001465	knee	biolink:AnatomicalEntity	17	7
+UBERON:0001473	lymphatic vessel	biolink:AnatomicalEntity	6	4
+UBERON:0001476	deltoid	biolink:AnatomicalEntity	1	1
+UBERON:0001485	knee joint	biolink:AnatomicalEntity	3	3
+UBERON:0001495	pectoral muscle	biolink:AnatomicalEntity	2	2
+UBERON:0001496	ascending aorta	biolink:AnatomicalEntity	2	2
+UBERON:0001499	muscle of arm	biolink:AnatomicalEntity	1	1
+UBERON:0001508	arch of aorta	biolink:AnatomicalEntity	6	6
+UBERON:0001509	triceps brachii	biolink:AnatomicalEntity	3	3
+UBERON:0001516	abdominal aorta	biolink:AnatomicalEntity	6	6
+UBERON:0001530	common carotid artery plus branches	biolink:AnatomicalEntity	4	1
+UBERON:0001532	internal carotid artery	biolink:AnatomicalEntity	3	3
+UBERON:0001535	vertebral artery	biolink:AnatomicalEntity	7	2
+UBERON:0001555	digestive tract	biolink:AnatomicalEntity	3	3
+UBERON:0001556	lower urinary tract	biolink:AnatomicalEntity	2	2
+UBERON:0001557	upper respiratory tract	biolink:AnatomicalEntity	5	2
+UBERON:0001564	mylohyoid muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001565	geniohyoid muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001571	genioglossus muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001572	hyoglossus muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001574	palatoglossus muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001575	extrinsic muscle of tongue	biolink:AnatomicalEntity	1	1
+UBERON:0001576	intrinsic muscle of tongue	biolink:AnatomicalEntity	1	1
+UBERON:0001577	facial muscle	biolink:AnatomicalEntity	5	5
+UBERON:0001578	orbicularis oculi muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001582	buccinator muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001585	anterior vena cava	biolink:AnatomicalEntity	6	1
+UBERON:0001586	internal jugular vein	biolink:AnatomicalEntity	1	1
+UBERON:0001597	masseter muscle	biolink:AnatomicalEntity	2	2
+UBERON:0001598	temporalis muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001601	extra-ocular muscle	biolink:AnatomicalEntity	6	5
+UBERON:0001603	lateral rectus extra-ocular muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001605	ciliary muscle	biolink:AnatomicalEntity	1	1
+UBERON:0001610	lingual artery	biolink:AnatomicalEntity	1	1
+UBERON:0001612	facial artery	biolink:AnatomicalEntity	1	1
+UBERON:0001619	ophthalmic artery	biolink:AnatomicalEntity	1	1
+UBERON:0001620	central retinal artery	biolink:AnatomicalEntity	2	1
+UBERON:0001622	lacrimal artery	biolink:AnatomicalEntity	1	1
+UBERON:0001623	dorsal nasal artery	biolink:AnatomicalEntity	1	1
+UBERON:0001627	middle cerebral artery	biolink:AnatomicalEntity	1	1
+UBERON:0001631	thoracic duct	biolink:AnatomicalEntity	1	1
+UBERON:0001633	basilar artery	biolink:AnatomicalEntity	1	1
+UBERON:0001639	hepatic portal vein	biolink:AnatomicalEntity	1	1
+UBERON:0001640	celiac artery	biolink:AnatomicalEntity	4	2
+UBERON:0001644	trochlear nerve	biolink:AnatomicalEntity	1	1
+UBERON:0001645	trigeminal nerve	biolink:AnatomicalEntity	1	1
+UBERON:0001646	abducens nerve	biolink:AnatomicalEntity	3	2
+UBERON:0001647	facial nerve	biolink:AnatomicalEntity	1	1
+UBERON:0001648	vestibulocochlear nerve	biolink:AnatomicalEntity	2	1
+UBERON:0001649	glossopharyngeal nerve	biolink:AnatomicalEntity	1	1
+UBERON:0001650	hypoglossal nerve	biolink:AnatomicalEntity	1	1
+UBERON:0001653	facial vein	biolink:AnatomicalEntity	1	1
+UBERON:0001676	occipital bone	biolink:AnatomicalEntity	5	5
+UBERON:0001678	temporal bone	biolink:AnatomicalEntity	1	1
+UBERON:0001679	ethmoid bone	biolink:AnatomicalEntity	1	1
+UBERON:0001680	lacrimal bone	biolink:AnatomicalEntity	1	1
+UBERON:0001681	nasal bone	biolink:AnatomicalEntity	7	7
+UBERON:0001682	palatine bone	biolink:AnatomicalEntity	3	2
+UBERON:0001683	jugal bone	biolink:AnatomicalEntity	3	3
+UBERON:0001684	mandible	biolink:AnatomicalEntity	23	14
+UBERON:0001685	hyoid bone	biolink:AnatomicalEntity	1	1
+UBERON:0001687	stapes bone	biolink:AnatomicalEntity	2	2
+UBERON:0001688	incus bone	biolink:AnatomicalEntity	2	1
+UBERON:0001689	malleus bone	biolink:AnatomicalEntity	3	2
+UBERON:0001714	cranial ganglion	biolink:AnatomicalEntity	1	1
+UBERON:0001716	secondary palate	biolink:AnatomicalEntity	8	6
+UBERON:0001723	tongue	biolink:AnatomicalEntity	35	13
+UBERON:0001724	sphenoidal sinus	biolink:AnatomicalEntity	1	1
+UBERON:0001728	nasopharynx	biolink:AnatomicalEntity	2	1
+UBERON:0001733	soft palate	biolink:AnatomicalEntity	6	2
+UBERON:0001736	submandibular gland	biolink:AnatomicalEntity	1	1
+UBERON:0001737	larynx	biolink:AnatomicalEntity	19	13
+UBERON:0001739	laryngeal cartilage	biolink:AnatomicalEntity	2	2
+UBERON:0001760	frontal sinus	biolink:AnatomicalEntity	5	5
+UBERON:0001764	maxillary sinus	biolink:AnatomicalEntity	1	1
+UBERON:0001769	iris	biolink:AnatomicalEntity	20	11
+UBERON:0001772	corneal epithelium	biolink:AnatomicalEntity	1	1
+UBERON:0001773	sclera	biolink:AnatomicalEntity	10	4
+UBERON:0001775	ciliary body	biolink:AnatomicalEntity	4	3
+UBERON:0001776	optic choroid	biolink:AnatomicalEntity	23	11
+UBERON:0001782	pigmented layer of retina	biolink:AnatomicalEntity	4	3
+UBERON:0001783	optic disc	biolink:AnatomicalEntity	8	2
+UBERON:0001785	cranial nerve	biolink:AnatomicalEntity	6	3
+UBERON:0001811	conjunctiva	biolink:AnatomicalEntity	26	6
+UBERON:0001813	spinal nerve plexus	biolink:AnatomicalEntity	1	1
+UBERON:0001814	brachial nerve plexus	biolink:AnatomicalEntity	2	2
+UBERON:0001820	sweat gland	biolink:AnatomicalEntity	5	5
+UBERON:0001821	sebaceous gland	biolink:AnatomicalEntity	1	1
+UBERON:0001828	gingiva	biolink:AnatomicalEntity	11	6
+UBERON:0001831	parotid gland	biolink:AnatomicalEntity	5	2
+UBERON:0001832	sublingual gland	biolink:AnatomicalEntity	1	1
+UBERON:0001870	frontal cortex	biolink:AnatomicalEntity	3	3
+UBERON:0001871	temporal lobe	biolink:AnatomicalEntity	3	1
+UBERON:0001873	caudate nucleus	biolink:AnatomicalEntity	3	3
+UBERON:0001874	putamen	biolink:AnatomicalEntity	2	2
+UBERON:0001887	internal capsule of telencephalon	biolink:AnatomicalEntity	1	1
+UBERON:0001890	forebrain	biolink:AnatomicalEntity	1	1
+UBERON:0001891	midbrain	biolink:AnatomicalEntity	4	2
+UBERON:0001893	telencephalon	biolink:AnatomicalEntity	25	9
+UBERON:0001894	diencephalon	biolink:AnatomicalEntity	1	1
+UBERON:0001896	medulla oblongata	biolink:AnatomicalEntity	2	1
+UBERON:0001898	hypothalamus	biolink:AnatomicalEntity	9	6
+UBERON:0001905	pineal body	biolink:AnatomicalEntity	9	9
+UBERON:0001908	optic tract	biolink:AnatomicalEntity	3	3
+UBERON:0001956	cartilage of bronchus	biolink:AnatomicalEntity	1	1
+UBERON:0001981	blood vessel	biolink:AnatomicalEntity	5	5
+UBERON:0001985	corneal endothelium	biolink:AnatomicalEntity	2	2
+UBERON:0001987	placenta	biolink:AnatomicalEntity	15	5
+UBERON:0002000	gluteal muscle	biolink:AnatomicalEntity	2	2
+UBERON:0002012	pulmonary artery	biolink:AnatomicalEntity	19	8
+UBERON:0002016	pulmonary vein	biolink:AnatomicalEntity	6	4
+UBERON:0002027	stratum corneum of epidermis	biolink:AnatomicalEntity	1	1
+UBERON:0002028	hindbrain	biolink:AnatomicalEntity	1	1
+UBERON:0002037	cerebellum	biolink:AnatomicalEntity	20	11
+UBERON:0002038	substantia nigra	biolink:AnatomicalEntity	6	3
+UBERON:0002048	lung	biolink:AnatomicalEntity	89	12
+UBERON:0002058	main ciliary ganglion	biolink:AnatomicalEntity	1	1
+UBERON:0002078	right cardiac atrium	biolink:AnatomicalEntity	3	2
+UBERON:0002079	left cardiac atrium	biolink:AnatomicalEntity	3	3
+UBERON:0002080	heart right ventricle	biolink:AnatomicalEntity	4	3
+UBERON:0002084	heart left ventricle	biolink:AnatomicalEntity	4	2
+UBERON:0002091	appendicular skeleton	biolink:AnatomicalEntity	4	4
+UBERON:0002094	interventricular septum	biolink:AnatomicalEntity	2	2
+UBERON:0002097	skin of body	biolink:AnatomicalEntity	30	30
+UBERON:0002106	spleen	biolink:AnatomicalEntity	26	12
+UBERON:0002107	liver	biolink:AnatomicalEntity	94	27
+UBERON:0002108	small intestine	biolink:AnatomicalEntity	11	6
+UBERON:0002113	kidney	biolink:AnatomicalEntity	100	28
+UBERON:0002114	duodenum	biolink:AnatomicalEntity	8	5
+UBERON:0002115	jejunum	biolink:AnatomicalEntity	5	4
+UBERON:0002116	ileum	biolink:AnatomicalEntity	5	2
+UBERON:0002129	cerebellar cortex	biolink:AnatomicalEntity	1	1
+UBERON:0002134	tricuspid valve	biolink:AnatomicalEntity	12	8
+UBERON:0002135	mitral valve	biolink:AnatomicalEntity	13	7
+UBERON:0002137	aortic valve	biolink:AnatomicalEntity	17	8
+UBERON:0002146	pulmonary valve	biolink:AnatomicalEntity	10	7
+UBERON:0002185	bronchus	biolink:AnatomicalEntity	16	5
+UBERON:0002190	subcutaneous adipose tissue	biolink:AnatomicalEntity	6	6
+UBERON:0002199	integument	biolink:AnatomicalEntity	1	1
+UBERON:0002203	vasculature of eye	biolink:AnatomicalEntity	1	1
+UBERON:0002240	spinal cord	biolink:AnatomicalEntity	14	5
+UBERON:0002264	olfactory bulb	biolink:AnatomicalEntity	3	3
+UBERON:0002265	olfactory tract	biolink:AnatomicalEntity	2	2
+UBERON:0002270	hyaloid artery	biolink:AnatomicalEntity	1	1
+UBERON:0002285	telencephalic ventricle	biolink:AnatomicalEntity	3	2
+UBERON:0002286	third ventricle	biolink:AnatomicalEntity	4	3
+UBERON:0002289	midbrain cerebral aqueduct	biolink:AnatomicalEntity	1	1
+UBERON:0002291	central canal of spinal cord	biolink:AnatomicalEntity	1	1
+UBERON:0002299	alveolus of lung	biolink:AnatomicalEntity	1	1
+UBERON:0002319	mesangium	biolink:AnatomicalEntity	13	2
+UBERON:0002324	muscle of back	biolink:AnatomicalEntity	1	1
+UBERON:0002331	umbilical cord	biolink:AnatomicalEntity	13	4
+UBERON:0002336	corpus callosum	biolink:AnatomicalEntity	15	11
+UBERON:0002345	descending thoracic aorta	biolink:AnatomicalEntity	3	3
+UBERON:0002347	thoracic vertebra	biolink:AnatomicalEntity	5	5
+UBERON:0002349	myocardium	biolink:AnatomicalEntity	18	7
+UBERON:0002352	atrioventricular node	biolink:AnatomicalEntity	1	1
+UBERON:0002367	prostate gland	biolink:AnatomicalEntity	9	4
+UBERON:0002369	adrenal gland	biolink:AnatomicalEntity	13	11
+UBERON:0002370	thymus	biolink:AnatomicalEntity	10	6
+UBERON:0002371	bone marrow	biolink:AnatomicalEntity	1	1
+UBERON:0002372	tonsil	biolink:AnatomicalEntity	5	4
+UBERON:0002375	cricoid cartilage	biolink:AnatomicalEntity	1	1
+UBERON:0002377	muscle of neck	biolink:AnatomicalEntity	3	3
+UBERON:0002378	muscle of abdomen	biolink:AnatomicalEntity	1	1
+UBERON:0002381	pectoralis major	biolink:AnatomicalEntity	5	5
+UBERON:0002382	rectus abdominis muscle	biolink:AnatomicalEntity	1	1
+UBERON:0002384	connective tissue	biolink:AnatomicalEntity	4	2
+UBERON:0002390	hematopoietic system	biolink:AnatomicalEntity	1	1
+UBERON:0002395	talus	biolink:AnatomicalEntity	6	5
+UBERON:0002396	vomer	biolink:AnatomicalEntity	1	1
+UBERON:0002397	maxilla	biolink:AnatomicalEntity	11	8
+UBERON:0002405	immune system	biolink:AnatomicalEntity	4	2
+UBERON:0002407	pericardium	biolink:AnatomicalEntity	17	4
+UBERON:0002413	cervical vertebra	biolink:AnatomicalEntity	13	13
+UBERON:0002414	lumbar vertebra	biolink:AnatomicalEntity	7	7
+UBERON:0002420	basal ganglion	biolink:AnatomicalEntity	10	10
+UBERON:0002421	hippocampal formation	biolink:AnatomicalEntity	4	4
+UBERON:0002422	fourth ventricle	biolink:AnatomicalEntity	2	2
+UBERON:0002426	chest muscle	biolink:AnatomicalEntity	1	1
+UBERON:0002435	striatum	biolink:AnatomicalEntity	3	2
+UBERON:0002446	patella	biolink:AnatomicalEntity	20	13
+UBERON:0002483	trabecular bone tissue	biolink:AnatomicalEntity	1	1
+UBERON:0002707	corticospinal tract	biolink:AnatomicalEntity	7	5
+UBERON:0003124	chorion membrane	biolink:AnatomicalEntity	2	1
+UBERON:0003126	trachea	biolink:AnatomicalEntity	14	7
+UBERON:0003216	hard palate	biolink:AnatomicalEntity	5	3
+UBERON:0003471	artery of lower lip	biolink:AnatomicalEntity	1	1
+UBERON:0003645	metacarpal bone of digit 1	biolink:AnatomicalEntity	18	18
+UBERON:0003646	metacarpal bone of digit 2	biolink:AnatomicalEntity	8	8
+UBERON:0003647	metacarpal bone of digit 3	biolink:AnatomicalEntity	6	6
+UBERON:0003648	metacarpal bone of digit 4	biolink:AnatomicalEntity	6	6
+UBERON:0003649	metacarpal bone of digit 5	biolink:AnatomicalEntity	6	6
+UBERON:0003650	metatarsal bone of digit 1	biolink:AnatomicalEntity	15	15
+UBERON:0003651	metatarsal bone of digit 2	biolink:AnatomicalEntity	2	2
+UBERON:0003652	metatarsal bone of digit 3	biolink:AnatomicalEntity	2	2
+UBERON:0003653	metatarsal bone of digit 4	biolink:AnatomicalEntity	3	3
+UBERON:0003654	metatarsal bone of digit 5	biolink:AnatomicalEntity	6	6
+UBERON:0003679	mouth floor	biolink:AnatomicalEntity	1	1
+UBERON:0003681	masticatory muscle	biolink:AnatomicalEntity	1	1
+UBERON:0003682	palatal muscle	biolink:AnatomicalEntity	1	1
+UBERON:0003687	foramen magnum	biolink:AnatomicalEntity	3	3
+UBERON:0003689	sella turcica	biolink:AnatomicalEntity	11	7
+UBERON:0003690	fused sacrum	biolink:AnatomicalEntity	16	9
+UBERON:0003699	pubic symphysis	biolink:AnatomicalEntity	1	1
+UBERON:0003721	lingual nerve	biolink:AnatomicalEntity	1	1
+UBERON:0003725	cervical nerve plexus	biolink:AnatomicalEntity	1	1
+UBERON:0003729	mouth mucosa	biolink:AnatomicalEntity	4	4
+UBERON:0003889	fallopian tube	biolink:AnatomicalEntity	8	4
+UBERON:0003975	internal female genitalia	biolink:AnatomicalEntity	1	1
+UBERON:0004086	brain ventricle	biolink:AnatomicalEntity	3	3
+UBERON:0004087	vena cava	biolink:AnatomicalEntity	1	1
+UBERON:0004096	odontoid process of cervical vertebra 2	biolink:AnatomicalEntity	4	3
+UBERON:0004100	renal collecting system	biolink:AnatomicalEntity	2	2
+UBERON:0004175	internal genitalia	biolink:AnatomicalEntity	2	2
+UBERON:0004256	hindlimb zeugopod muscle	biolink:AnatomicalEntity	1	1
+UBERON:0004288	skeleton	biolink:AnatomicalEntity	10	7
+UBERON:0004311	distal phalanx of manual digit 2	biolink:AnatomicalEntity	26	26
+UBERON:0004312	distal phalanx of manual digit 3	biolink:AnatomicalEntity	26	26
+UBERON:0004313	distal phalanx of manual digit 4	biolink:AnatomicalEntity	25	25
+UBERON:0004314	distal phalanx of manual digit 5	biolink:AnatomicalEntity	29	28
+UBERON:0004315	distal phalanx of pedal digit 1	biolink:AnatomicalEntity	25	25
+UBERON:0004316	distal phalanx of pedal digit 2	biolink:AnatomicalEntity	27	25
+UBERON:0004317	distal phalanx of pedal digit 3	biolink:AnatomicalEntity	24	22
+UBERON:0004318	distal phalanx of pedal digit 4	biolink:AnatomicalEntity	23	21
+UBERON:0004319	distal phalanx of pedal digit 5	biolink:AnatomicalEntity	23	21
+UBERON:0004320	middle phalanx of manual digit 2	biolink:AnatomicalEntity	27	27
+UBERON:0004321	middle phalanx of manual digit 3	biolink:AnatomicalEntity	27	27
+UBERON:0004322	middle phalanx of manual digit 4	biolink:AnatomicalEntity	27	27
+UBERON:0004323	middle phalanx of manual digit 5	biolink:AnatomicalEntity	27	26
+UBERON:0004324	middle phalanx of pedal digit 2	biolink:AnatomicalEntity	26	24
+UBERON:0004325	middle phalanx of pedal digit 3	biolink:AnatomicalEntity	24	22
+UBERON:0004326	middle phalanx of pedal digit 4	biolink:AnatomicalEntity	23	21
+UBERON:0004327	middle phalanx of pedal digit 5	biolink:AnatomicalEntity	23	20
+UBERON:0004328	proximal phalanx of manual digit 2	biolink:AnatomicalEntity	27	26
+UBERON:0004329	proximal phalanx of manual digit 3	biolink:AnatomicalEntity	27	26
+UBERON:0004330	proximal phalanx of manual digit 4	biolink:AnatomicalEntity	26	26
+UBERON:0004331	proximal phalanx of manual digit 5	biolink:AnatomicalEntity	28	27
+UBERON:0004332	proximal phalanx of pedal digit 1	biolink:AnatomicalEntity	26	26
+UBERON:0004333	proximal phalanx of pedal digit 2	biolink:AnatomicalEntity	27	25
+UBERON:0004334	proximal phalanx of pedal digit 3	biolink:AnatomicalEntity	24	22
+UBERON:0004335	proximal phalanx of pedal digit 4	biolink:AnatomicalEntity	23	20
+UBERON:0004336	proximal phalanx of pedal digit 5	biolink:AnatomicalEntity	23	21
+UBERON:0004337	distal phalanx of manual digit 1	biolink:AnatomicalEntity	24	24
+UBERON:0004338	proximal phalanx of manual digit 1	biolink:AnatomicalEntity	24	24
+UBERON:0004527	alveolar process of maxilla	biolink:AnatomicalEntity	2	2
+UBERON:0004535	cardiovascular system	biolink:AnatomicalEntity	5	4
+UBERON:0004601	rib 1	biolink:AnatomicalEntity	1	1
+UBERON:0004611	rib 12	biolink:AnatomicalEntity	1	1
+UBERON:0004612	mammalian cervical vertebra 3	biolink:AnatomicalEntity	1	1
+UBERON:0004613	mammalian cervical vertebra 4	biolink:AnatomicalEntity	1	1
+UBERON:0004614	mammalian cervical vertebra 5	biolink:AnatomicalEntity	1	1
+UBERON:0004615	mammalian cervical vertebra 6	biolink:AnatomicalEntity	1	1
+UBERON:0004618	lumbar vertebra 2	biolink:AnatomicalEntity	1	1
+UBERON:0004621	lumbar vertebra 5	biolink:AnatomicalEntity	1	1
+UBERON:0004646	infraorbital artery	biolink:AnatomicalEntity	1	1
+UBERON:0004657	mandible condylar process	biolink:AnatomicalEntity	4	4
+UBERON:0004703	dorsal thalamus	biolink:AnatomicalEntity	7	7
+UBERON:0004720	cerebellar vermis	biolink:AnatomicalEntity	13	7
+UBERON:0004864	vasculature of retina	biolink:AnatomicalEntity	2	1
+UBERON:0005438	coronary sinus	biolink:AnatomicalEntity	5	2
+UBERON:0005467	platysma	biolink:AnatomicalEntity	1	1
+UBERON:0005897	manus bone	biolink:AnatomicalEntity	1	1
+UBERON:0006320	inferior oblique extraocular muscle	biolink:AnatomicalEntity	1	1
+UBERON:0006322	inferior rectus extraocular muscle	biolink:AnatomicalEntity	1	1
+UBERON:0006558	lymphatic part of lymphoid system	biolink:AnatomicalEntity	3	2
+UBERON:0006657	glenoid fossa	biolink:AnatomicalEntity	6	6
+UBERON:0006664	greater palatine artery	biolink:AnatomicalEntity	1	1
+UBERON:0006668	carotid canal	biolink:AnatomicalEntity	2	2
+UBERON:0006718	medial pterygoid muscle	biolink:AnatomicalEntity	1	1
+UBERON:0006719	lateral pterygoid muscle	biolink:AnatomicalEntity	1	1
+UBERON:0006761	corneo-scleral junction	biolink:AnatomicalEntity	2	2
+UBERON:0006762	suspensory ligament of lens	biolink:AnatomicalEntity	1	1
+UBERON:0006767	head of femur	biolink:AnatomicalEntity	13	12
+UBERON:0006805	sternal end of clavicle	biolink:AnatomicalEntity	1	1
+UBERON:0006810	olecranon	biolink:AnatomicalEntity	4	3
+UBERON:0006849	scapula	biolink:AnatomicalEntity	10	5
+UBERON:0006956	buccal mucosa	biolink:AnatomicalEntity	1	1
+UBERON:0007119	neck of femur	biolink:AnatomicalEntity	11	8
+UBERON:0007156	inferior thyroid vein	biolink:AnatomicalEntity	1	1
+UBERON:0007196	tracheobronchial tree	biolink:AnatomicalEntity	1	1
+UBERON:0007798	vascular system	biolink:AnatomicalEntity	2	2
+UBERON:0007830	pelvic girdle bone/zone	biolink:AnatomicalEntity	7	7
+UBERON:0008573	lateral crico-arytenoid	biolink:AnatomicalEntity	1	1
+UBERON:0008593	zygomaticus major muscle	biolink:AnatomicalEntity	1	1
+UBERON:0008594	zygomaticus minor muscle	biolink:AnatomicalEntity	1	1
+UBERON:0008595	levator anguli oris	biolink:AnatomicalEntity	1	1
+UBERON:0008596	mentalis muscle	biolink:AnatomicalEntity	1	1
+UBERON:0008597	depressor anguli oris muscle	biolink:AnatomicalEntity	1	1
+UBERON:0008598	risorius muscle	biolink:AnatomicalEntity	1	1
+UBERON:0008833	great auricular nerve	biolink:AnatomicalEntity	1	1
+UBERON:0009039	lymph node germinal center	biolink:AnatomicalEntity	1	1
+UBERON:0009679	set of lower jaw teeth	biolink:AnatomicalEntity	1	1
+UBERON:0009680	set of upper jaw teeth	biolink:AnatomicalEntity	1	1
+UBERON:0010234	palatopharyngeus muscle	biolink:AnatomicalEntity	1	1
+UBERON:0010235	uvular muscle	biolink:AnatomicalEntity	1	1
+UBERON:0010408	ocular angle artery	biolink:AnatomicalEntity	1	1
+UBERON:0010933	orbicularis oris muscle	biolink:AnatomicalEntity	1	1
+UBERON:0010946	occipitofrontalis muscle	biolink:AnatomicalEntity	1	1
+UBERON:0010952	frontalis muscle belly	biolink:AnatomicalEntity	3	2
+UBERON:0010953	nasalis muscle	biolink:AnatomicalEntity	1	1
+UBERON:0010996	articular cartilage of joint	biolink:AnatomicalEntity	1	1
+UBERON:0011143	upper urinary tract	biolink:AnatomicalEntity	1	1
+UBERON:0011220	mastoid process of temporal bone	biolink:AnatomicalEntity	5	3
+UBERON:0011575	styloid process of ulna	biolink:AnatomicalEntity	4	4
+UBERON:0011601	gingiva of upper jaw	biolink:AnatomicalEntity	1	1
+UBERON:0011602	gingiva of lower jaw	biolink:AnatomicalEntity	1	1
+UBERON:0012291	lateral malleolus of fibula	biolink:AnatomicalEntity	1	1
+UBERON:0012318	anterior ethmoidal artery	biolink:AnatomicalEntity	1	1
+UBERON:0013767	frontal process of maxilla	biolink:AnatomicalEntity	1	1
+UBERON:0014411	greater sciatic notch	biolink:AnatomicalEntity	4	3
+UBERON:0014437	iliac crest	biolink:AnatomicalEntity	2	1
+UBERON:0014439	inferior pubic ramus	biolink:AnatomicalEntity	1	1
+UBERON:0014445	acetabular fossa	biolink:AnatomicalEntity	1	1
+UBERON:0014477	thoracic skeleton	biolink:AnatomicalEntity	1	1
+UBERON:0014543	lumbar division of spinal cord central canal	biolink:AnatomicalEntity	1	1
+UBERON:0014693	inferior alveolar artery	biolink:AnatomicalEntity	1	1
+UBERON:0015180	neck of talus	biolink:AnatomicalEntity	1	1
+UBERON:0016405	pulmonary capillary	biolink:AnatomicalEntity	1	1
+UBERON:0016430	palmar branch of median nerve	biolink:AnatomicalEntity	1	1
+UBERON:0018254	skeletal musculature	biolink:AnatomicalEntity	5	5
+UBERON:0035139	anterior nasal spine of maxilla	biolink:AnatomicalEntity	1	1

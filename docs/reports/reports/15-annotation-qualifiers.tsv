@@ -1,0 +1,8 @@
+aspect	negated	annotations	diseases	with_frequency	with_onset
+C	false	8681	4949	6935	0
+H	false	124	100	99	1
+H	true	7	7	0	0
+I	false	8999	8382	53	0
+M	false	77	77	4	0
+P	false	271254	10766	219542	3040
+P	true	726	355	0	0

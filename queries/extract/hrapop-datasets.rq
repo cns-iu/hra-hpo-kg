@@ -1,0 +1,26 @@
+# HRApop datasets with the tissue block (or section) they come from, the donor and the block's 3D registration.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?dataset ?label ?technology ?url ?publication ?dataset_cell_count ?block ?block_label
+  ?donor ?donor_sex ?consortium ?rui_location
+FROM <https://purl.humanatlas.io/graph/hra-pop>
+WHERE {
+  ?dataset a ccf:Dataset ;
+           ccf:has_cell_summary [] .
+  { ?block ccf:generates_dataset ?dataset }
+  UNION
+  { ?block ccf:subdivided_into_sections/ccf:generates_dataset ?dataset }
+  ?block ccf:has_registration_location ?rui_location .
+  OPTIONAL { ?dataset rdfs:label ?label }
+  OPTIONAL { ?dataset ccf:technology ?technology }
+  OPTIONAL { ?dataset ccf:url ?url }
+  OPTIONAL { ?dataset ccf:publication ?publication }
+  OPTIONAL { ?dataset ccf:cell_count ?dataset_cell_count }
+  OPTIONAL { ?block rdfs:label ?block_label }
+  OPTIONAL {
+    ?block ccf:comes_from ?donor .
+    OPTIONAL { ?donor ccf:sex ?donor_sex }
+    OPTIONAL { ?donor ccf:consortium_name ?consortium }
+  }
+}

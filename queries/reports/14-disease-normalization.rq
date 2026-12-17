@@ -1,0 +1,25 @@
+#+ summary: Disease nodes by identifier namespace (MONDO after normalization; OMIM/ORPHA/DECIPHER where MONDO has no 1:1 exact match)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT ?namespace (COUNT(DISTINCT ?disease) AS ?diseases) (COUNT(DISTINCT ?with_xref) AS ?with_source_xref)
+WHERE {
+  ?disease biolink:category biolink:Disease .
+  OPTIONAL { ?disease biolink:xref ?xref . BIND(?disease AS ?with_xref) }
+  BIND(
+    IF(STRSTARTS(STR(?disease), "http://purl.obolibrary.org/obo/MONDO_"), "MONDO",
+    IF(STRSTARTS(STR(?disease), "https://omim.org/entry/"), "OMIM",
+    IF(STRSTARTS(STR(?disease), "http://www.orpha.net/"), "ORPHA",
+    IF(STRSTARTS(STR(?disease), "https://www.deciphergenomics.org/"), "DECIPHER", "other")))) AS ?namespace)
+}
+GROUP BY ?namespace
+ORDER BY DESC(?diseases)

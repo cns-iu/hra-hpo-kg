@@ -1,0 +1,7 @@
+#mapping_set_id: https://example.org/mondo.sssom.tsv
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification
+MONDO:0100164	permanent neonatal diabetes mellitus	skos:exactMatch	Orphanet:99885	Isolated PNDM	semapv:UnspecifiedMatching
+MONDO:0100164	permanent neonatal diabetes mellitus	skos:exactMatch	OMIMPS:606176	PNDM	semapv:UnspecifiedMatching
+MONDO:0000001	a	skos:exactMatch	OMIM:100001	x	semapv:UnspecifiedMatching
+MONDO:0000002	b	skos:exactMatch	OMIM:100001	x	semapv:UnspecifiedMatching
+MONDO:0000003	c	skos:closeMatch	OMIM:100002	y	semapv:UnspecifiedMatching

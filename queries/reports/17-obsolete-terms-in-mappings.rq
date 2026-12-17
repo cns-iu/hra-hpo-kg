@@ -1,0 +1,22 @@
+#+ summary: Mapped HPO terms that are obsolete in the HPO release used for the build (mappings made with an older HPO), with replacements
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX sssom: <https://w3id.org/sssom/>
+PREFIX semapv: <https://w3id.org/semapv/vocab/>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+
+SELECT DISTINCT ?phenotype ?label ?replaced_by
+WHERE {
+  ?edge biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ;
+        rdf:subject ?phenotype .
+  ?phenotype biolink:deprecated true .
+  OPTIONAL { ?phenotype rdfs:label ?label }
+  OPTIONAL { ?phenotype biolink:replaced_by|hpokg:replaced_by ?replaced_by }
+}
+ORDER BY ?phenotype

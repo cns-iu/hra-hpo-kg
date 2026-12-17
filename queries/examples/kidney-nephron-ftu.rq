@@ -1,0 +1,39 @@
+#+ summary: The kidney nephron 2D FTU (the paper's usage example): the structures and cell types drawn in it that phenotypes are linked to, with the number of phenotypes, annotated diseases and disease genes that are HRA biomarkers of a cell type drawn in the FTU
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+PREFIX MONDO: <http://purl.obolibrary.org/obo/MONDO_>
+PREFIX HGNC: <http://identifiers.org/hgnc/>
+PREFIX NCBIGene: <http://identifiers.org/ncbigene/>
+
+SELECT ?level ?term ?term_label (COUNT(DISTINCT ?phenotype) AS ?phenotypes) (COUNT(DISTINCT ?disease) AS ?diseases)
+  (GROUP_CONCAT(DISTINCT ?symbol; separator="|") AS ?disease_genes_that_are_ftu_markers)
+WHERE {
+  VALUES ?ftu { <https://purl.humanatlas.io/2d-ftu/kidney-nephron#primary> }
+  ?edge biolink:original_predicate hpokg:shown_in_ftu ;
+        rdf:subject ?phenotype ;
+        rdf:object ?ftu ;
+        hpokg:level ?level ;
+        hpokg:via_term ?term .
+  ?term rdfs:label ?term_label .
+  OPTIONAL {
+    ?disease biolink:has_phenotype ?phenotype ;
+             biolink:category biolink:Disease .
+    OPTIONAL {
+      ?ftu biolink:related_to ?cell_type .
+      ?cell_type biolink:category biolink:Cell ;
+                 biolink:expresses ?hgnc .
+      ?gene biolink:same_as ?hgnc ;
+            biolink:causes|biolink:contributes_to|biolink:gene_associated_with_condition ?disease .
+      ?hgnc rdfs:label ?symbol .
+    }
+  }
+}
+GROUP BY ?level ?term ?term_label
+ORDER BY ?level DESC(?phenotypes)

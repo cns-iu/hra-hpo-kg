@@ -1,0 +1,1274 @@
+cell_type	cell_type_label	structure	structure_label	phenotypes	mean_percent_of_cells	summaries
+CL:0000000	cell	FMA:14517	Neck of pancreas	10	52.98	2
+CL:0000000	cell	FMA:14928	Descending part of duodenum	10	0.35	2
+CL:0000000	cell	FMA:14929	Horizontal part of duodenum	10	0.1	2
+CL:0000000	cell	FMA:14930	Ascending part of duodenum	10	0.09	2
+CL:0000000	cell	FMA:14966	Distal part of ileum	10	0.07	2
+CL:0000000	cell	UBERON:0001052	rectum	10	0.04	1
+CL:0000000	cell	UBERON:0001069	head of pancreas	10	52.71	2
+CL:0000000	cell	UBERON:0001150	body of pancreas	10	54.66	2
+CL:0000000	cell	UBERON:0001151	tail of pancreas	10	55.47	2
+CL:0000000	cell	UBERON:0001153	caecum	10	2.56	2
+CL:0000000	cell	UBERON:0001156	ascending colon	10	1.7	3
+CL:0000000	cell	UBERON:0001157	transverse colon	10	0.13	2
+CL:0000000	cell	UBERON:0001158	descending colon	10	0.09	2
+CL:0000000	cell	UBERON:0001159	sigmoid colon	10	0.61	3
+CL:0000000	cell	UBERON:0001248	hilum of spleen	10	11.59	2
+CL:0000000	cell	UBERON:0002097	skin of body	10	9.43	1
+CL:0000000	cell	UBERON:0002115	jejunum	10	0.1	2
+CL:0000000	cell	UBERON:0002116	ileum	10	0.04	2
+CL:0000000	cell	UBERON:0002118	right ovary	10	0.01	1
+CL:0000000	cell	UBERON:0002119	left ovary	10	0.02	1
+CL:0000000	cell	UBERON:0010373	uncinate process of pancreas	10	53.99	1
+CL:0000000	cell	UBERON:0013644	duodenal ampulla	10	0.05	1
+CL:0000000	cell	UBERON:0022277	hepatic flexure of colon	10	0.01	1
+CL:0000038	erythroid progenitor cell	UBERON:0000998	seminal vesicle	4	0.55	1
+CL:0000038	erythroid progenitor cell	UBERON:0035441	apex of prostate	4	0.55	1
+CL:0000038	erythroid progenitor cell	UBERON:8410025	transition zone of prostate	4	0.55	1
+CL:0000038	erythroid progenitor cell	UBERON:8410026	peripheral zone of prostate	4	0.07	1
+CL:0000038	erythroid progenitor cell	UBERON:8410027	central zone of prostate	4	0.23	1
+CL:0000057	fibroblast	FMA:14517	Neck of pancreas	1	1.79	2
+CL:0000057	fibroblast	FMA:14928	Descending part of duodenum	1	1.59	4
+CL:0000057	fibroblast	FMA:14929	Horizontal part of duodenum	1	3.21	4
+CL:0000057	fibroblast	FMA:14930	Ascending part of duodenum	1	3.07	4
+CL:0000057	fibroblast	FMA:14966	Distal part of ileum	1	2.63	4
+CL:0000057	fibroblast	FMA:17561	Fundus of uterus	1	6.69	2
+CL:0000057	fibroblast	UBERON:0000002	uterine cervix	1	21.63	2
+CL:0000057	fibroblast	UBERON:0000998	seminal vesicle	1	1.7	2
+CL:0000057	fibroblast	UBERON:0001052	rectum	1	3.79	2
+CL:0000057	fibroblast	UBERON:0001069	head of pancreas	1	1.79	2
+CL:0000057	fibroblast	UBERON:0001150	body of pancreas	1	1.79	2
+CL:0000057	fibroblast	UBERON:0001151	tail of pancreas	1	1.79	2
+CL:0000057	fibroblast	UBERON:0001153	caecum	1	14.07	2
+CL:0000057	fibroblast	UBERON:0001156	ascending colon	1	12.41	4
+CL:0000057	fibroblast	UBERON:0001157	transverse colon	1	14.9	4
+CL:0000057	fibroblast	UBERON:0001158	descending colon	1	6.11	4
+CL:0000057	fibroblast	UBERON:0001159	sigmoid colon	1	6.36	5
+CL:0000057	fibroblast	UBERON:0001222	right ureter	1	0.58	2
+CL:0000057	fibroblast	UBERON:0001223	left ureter	1	0.3	2
+CL:0000057	fibroblast	UBERON:0001228	renal papilla	1	0.07	1
+CL:0000057	fibroblast	UBERON:0001248	hilum of spleen	1	31.39	1
+CL:0000057	fibroblast	UBERON:0001257	trigone of urinary bladder	1	5.83	2
+CL:0000057	fibroblast	UBERON:0001284	renal column	1	0.27	1
+CL:0000057	fibroblast	UBERON:0002015	kidney capsule	1	0.28	2
+CL:0000057	fibroblast	UBERON:0002078	right cardiac atrium	1	27.76	6
+CL:0000057	fibroblast	UBERON:0002079	left cardiac atrium	1	15.72	6
+CL:0000057	fibroblast	UBERON:0002080	heart right ventricle	1	15.74	6
+CL:0000057	fibroblast	UBERON:0002084	heart left ventricle	1	17.94	6
+CL:0000057	fibroblast	UBERON:0002094	interventricular septum	1	14.44	6
+CL:0000057	fibroblast	UBERON:0002097	skin of body	1	22.09	2
+CL:0000057	fibroblast	UBERON:0002115	jejunum	1	1.33	4
+CL:0000057	fibroblast	UBERON:0002116	ileum	1	2.59	4
+CL:0000057	fibroblast	UBERON:0002118	right ovary	1	55.61	1
+CL:0000057	fibroblast	UBERON:0002119	left ovary	1	59.83	1
+CL:0000057	fibroblast	UBERON:0002189	outer cortex of kidney	1	0.11	2
+CL:0000057	fibroblast	UBERON:0004200	kidney pyramid	1	0.2	2
+CL:0000057	fibroblast	UBERON:0004887	left lung hilus	1	1.67	2
+CL:0000057	fibroblast	UBERON:0004888	right lung hilus	1	2.31	2
+CL:0000057	fibroblast	UBERON:0005457	left thymus lobe	1	14.96	4
+CL:0000057	fibroblast	UBERON:0005469	right thymus lobe	1	14.96	4
+CL:0000057	fibroblast	UBERON:0006082	fundus of urinary bladder	1	7.34	4
+CL:0000057	fibroblast	UBERON:0006588	round ligament of liver	1	3.67	3
+CL:0000057	fibroblast	UBERON:0009853	body of uterus	1	20.67	2
+CL:0000057	fibroblast	UBERON:0010373	uncinate process of pancreas	1	1.79	2
+CL:0000057	fibroblast	UBERON:0013644	duodenal ampulla	1	0.78	2
+CL:0000057	fibroblast	UBERON:0013760	external cervical os	1	13.24	2
+CL:0000057	fibroblast	UBERON:0015134	main lactiferous duct	1	5.44	1
+CL:0000057	fibroblast	UBERON:0016479	capsule of liver	1	4.17	6
+CL:0000057	fibroblast	UBERON:0018140	mammary lobe	1	15.03	1
+CL:0000057	fibroblast	UBERON:0022277	hepatic flexure of colon	1	11.66	2
+CL:0000057	fibroblast	UBERON:0035441	apex of prostate	1	1.7	2
+CL:0000057	fibroblast	UBERON:7500033	obsolete distal-most point of medial condyle of femur	1	41.37	1
+CL:0000057	fibroblast	UBERON:8410025	transition zone of prostate	1	1.7	2
+CL:0000057	fibroblast	UBERON:8410026	peripheral zone of prostate	1	2.89	2
+CL:0000057	fibroblast	UBERON:8410027	central zone of prostate	1	2.51	2
+CL:0000066	epithelial cell	FMA:17561	Fundus of uterus	1	0.07	2
+CL:0000066	epithelial cell	UBERON:0000002	uterine cervix	1	0.42	2
+CL:0000066	epithelial cell	UBERON:0000998	seminal vesicle	1	16.42	2
+CL:0000066	epithelial cell	UBERON:0001153	caecum	1	3.7	1
+CL:0000066	epithelial cell	UBERON:0001156	ascending colon	1	3.62	1
+CL:0000066	epithelial cell	UBERON:0001228	renal papilla	1	0.32	1
+CL:0000066	epithelial cell	UBERON:0001284	renal column	1	0.01	1
+CL:0000066	epithelial cell	UBERON:0002015	kidney capsule	1	0.01	1
+CL:0000066	epithelial cell	UBERON:0002097	skin of body	1	12.39	1
+CL:0000066	epithelial cell	UBERON:0002118	right ovary	1	0.7	1
+CL:0000066	epithelial cell	UBERON:0002119	left ovary	1	1.63	1
+CL:0000066	epithelial cell	UBERON:0002189	outer cortex of kidney	1	0.02	2
+CL:0000066	epithelial cell	UBERON:0004200	kidney pyramid	1	0.15	2
+CL:0000066	epithelial cell	UBERON:0009853	body of uterus	1	0.37	2
+CL:0000066	epithelial cell	UBERON:0013760	external cervical os	1	0.18	2
+CL:0000066	epithelial cell	UBERON:0035441	apex of prostate	1	16.42	2
+CL:0000066	epithelial cell	UBERON:7500033	obsolete distal-most point of medial condyle of femur	1	0.12	1
+CL:0000066	epithelial cell	UBERON:8410025	transition zone of prostate	1	16.42	2
+CL:0000066	epithelial cell	UBERON:8410026	peripheral zone of prostate	1	2.9	2
+CL:0000066	epithelial cell	UBERON:8410027	central zone of prostate	1	7.31	2
+CL:0000084	T cell	FMA:14517	Neck of pancreas	65	8.93	1
+CL:0000084	T cell	FMA:14928	Descending part of duodenum	65	2.05	2
+CL:0000084	T cell	FMA:14929	Horizontal part of duodenum	65	1.87	2
+CL:0000084	T cell	FMA:14930	Ascending part of duodenum	65	1.79	2
+CL:0000084	T cell	FMA:14966	Distal part of ileum	65	1.6	2
+CL:0000084	T cell	FMA:17561	Fundus of uterus	65	0.09	1
+CL:0000084	T cell	UBERON:0000002	uterine cervix	65	0.16	1
+CL:0000084	T cell	UBERON:0001052	rectum	65	0.42	1
+CL:0000084	T cell	UBERON:0001069	head of pancreas	65	8.93	1
+CL:0000084	T cell	UBERON:0001150	body of pancreas	65	8.93	1
+CL:0000084	T cell	UBERON:0001151	tail of pancreas	65	8.93	1
+CL:0000084	T cell	UBERON:0001153	caecum	65	3.43	1
+CL:0000084	T cell	UBERON:0001156	ascending colon	65	3.6	2
+CL:0000084	T cell	UBERON:0001157	transverse colon	65	3.78	2
+CL:0000084	T cell	UBERON:0001158	descending colon	65	4.15	2
+CL:0000084	T cell	UBERON:0001159	sigmoid colon	65	3.17	2
+CL:0000084	T cell	UBERON:0001222	right ureter	65	3.23	2
+CL:0000084	T cell	UBERON:0001223	left ureter	65	1.77	2
+CL:0000084	T cell	UBERON:0001228	renal papilla	65	0.3	2
+CL:0000084	T cell	UBERON:0001257	trigone of urinary bladder	65	0.09	1
+CL:0000084	T cell	UBERON:0001284	renal column	65	0.67	2
+CL:0000084	T cell	UBERON:0002007	medulla of lymph node	65	0.25	1
+CL:0000084	T cell	UBERON:0002015	kidney capsule	65	0.26	2
+CL:0000084	T cell	UBERON:0002078	right cardiac atrium	65	2.38	2
+CL:0000084	T cell	UBERON:0002079	left cardiac atrium	65	2.38	2
+CL:0000084	T cell	UBERON:0002080	heart right ventricle	65	1.1	2
+CL:0000084	T cell	UBERON:0002084	heart left ventricle	65	0.78	2
+CL:0000084	T cell	UBERON:0002094	interventricular septum	65	1.19	2
+CL:0000084	T cell	UBERON:0002097	skin of body	65	3.45	2
+CL:0000084	T cell	UBERON:0002115	jejunum	65	1.52	2
+CL:0000084	T cell	UBERON:0002116	ileum	65	0.29	2
+CL:0000084	T cell	UBERON:0002189	outer cortex of kidney	65	0.22	2
+CL:0000084	T cell	UBERON:0002194	capsule of lymph node	65	0.25	1
+CL:0000084	T cell	UBERON:0004200	kidney pyramid	65	0.36	2
+CL:0000084	T cell	UBERON:0004536	lymph vasculature	65	0.25	1
+CL:0000084	T cell	UBERON:0004887	left lung hilus	65	0.16	1
+CL:0000084	T cell	UBERON:0004888	right lung hilus	65	0.22	1
+CL:0000084	T cell	UBERON:0005457	left thymus lobe	65	0.07	1
+CL:0000084	T cell	UBERON:0005469	right thymus lobe	65	0.07	1
+CL:0000084	T cell	UBERON:0006082	fundus of urinary bladder	65	0.14	2
+CL:0000084	T cell	UBERON:0006588	round ligament of liver	65	5.89	2
+CL:0000084	T cell	UBERON:0008716	hilum of kidney	65	0.04	1
+CL:0000084	T cell	UBERON:0009853	body of uterus	65	0.25	1
+CL:0000084	T cell	UBERON:0010373	uncinate process of pancreas	65	8.93	1
+CL:0000084	T cell	UBERON:0010396	afferent lymphatic vessel	65	0.05	1
+CL:0000084	T cell	UBERON:0010397	efferent lymphatic vessel	65	0.32	1
+CL:0000084	T cell	UBERON:0010417	lymph node T cell domain	65	0.25	1
+CL:0000084	T cell	UBERON:0010748	lymph node follicle	65	0.25	1
+CL:0000084	T cell	UBERON:0013644	duodenal ampulla	65	0.22	1
+CL:0000084	T cell	UBERON:0013760	external cervical os	65	0.31	1
+CL:0000084	T cell	UBERON:0015134	main lactiferous duct	65	1.06	1
+CL:0000084	T cell	UBERON:0016479	capsule of liver	65	8.49	4
+CL:0000084	T cell	UBERON:0018140	mammary lobe	65	11.63	1
+CL:0000084	T cell	UBERON:0022277	hepatic flexure of colon	65	0.63	1
+CL:0000097	mast cell	FMA:14517	Neck of pancreas	2	0.01	1
+CL:0000097	mast cell	FMA:14928	Descending part of duodenum	2	0.14	5
+CL:0000097	mast cell	FMA:14929	Horizontal part of duodenum	2	0.2	5
+CL:0000097	mast cell	FMA:14930	Ascending part of duodenum	2	0.21	5
+CL:0000097	mast cell	FMA:14966	Distal part of ileum	2	0.22	6
+CL:0000097	mast cell	UBERON:0000998	seminal vesicle	2	0.11	1
+CL:0000097	mast cell	UBERON:0001052	rectum	2	1.08	3
+CL:0000097	mast cell	UBERON:0001069	head of pancreas	2	0.01	1
+CL:0000097	mast cell	UBERON:0001150	body of pancreas	2	0.01	1
+CL:0000097	mast cell	UBERON:0001151	tail of pancreas	2	0.01	1
+CL:0000097	mast cell	UBERON:0001153	caecum	2	0.19	3
+CL:0000097	mast cell	UBERON:0001156	ascending colon	2	0.49	6
+CL:0000097	mast cell	UBERON:0001157	transverse colon	2	0.27	5
+CL:0000097	mast cell	UBERON:0001158	descending colon	2	0.28	6
+CL:0000097	mast cell	UBERON:0001159	sigmoid colon	2	0.54	7
+CL:0000097	mast cell	UBERON:0001222	right ureter	2	0.55	3
+CL:0000097	mast cell	UBERON:0001223	left ureter	2	0.12	3
+CL:0000097	mast cell	UBERON:0001228	renal papilla	2	0.12	3
+CL:0000097	mast cell	UBERON:0001257	trigone of urinary bladder	2	0.58	2
+CL:0000097	mast cell	UBERON:0001284	renal column	2	0.11	1
+CL:0000097	mast cell	UBERON:0002007	medulla of lymph node	2	0.43	1
+CL:0000097	mast cell	UBERON:0002015	kidney capsule	2	0.03	2
+CL:0000097	mast cell	UBERON:0002078	right cardiac atrium	2	0.15	6
+CL:0000097	mast cell	UBERON:0002079	left cardiac atrium	2	0.52	6
+CL:0000097	mast cell	UBERON:0002080	heart right ventricle	2	0.39	6
+CL:0000097	mast cell	UBERON:0002084	heart left ventricle	2	0.38	6
+CL:0000097	mast cell	UBERON:0002094	interventricular septum	2	0.43	6
+CL:0000097	mast cell	UBERON:0002097	skin of body	2	5.12	3
+CL:0000097	mast cell	UBERON:0002115	jejunum	2	0.18	5
+CL:0000097	mast cell	UBERON:0002116	ileum	2	0.62	6
+CL:0000097	mast cell	UBERON:0002118	right ovary	2	0.01	1
+CL:0000097	mast cell	UBERON:0002119	left ovary	2	0	1
+CL:0000097	mast cell	UBERON:0002189	outer cortex of kidney	2	0.1	3
+CL:0000097	mast cell	UBERON:0002194	capsule of lymph node	2	0.43	1
+CL:0000097	mast cell	UBERON:0004200	kidney pyramid	2	0.02	3
+CL:0000097	mast cell	UBERON:0004536	lymph vasculature	2	0.43	1
+CL:0000097	mast cell	UBERON:0004887	left lung hilus	2	0.52	4
+CL:0000097	mast cell	UBERON:0004888	right lung hilus	2	0.55	4
+CL:0000097	mast cell	UBERON:0005457	left thymus lobe	2	0.08	2
+CL:0000097	mast cell	UBERON:0005469	right thymus lobe	2	0.08	2
+CL:0000097	mast cell	UBERON:0006082	fundus of urinary bladder	2	1.19	4
+CL:0000097	mast cell	UBERON:0006588	round ligament of liver	2	0.04	1
+CL:0000097	mast cell	UBERON:0010373	uncinate process of pancreas	2	0.01	1
+CL:0000097	mast cell	UBERON:0010396	afferent lymphatic vessel	2	0.12	1
+CL:0000097	mast cell	UBERON:0010397	efferent lymphatic vessel	2	0.34	1
+CL:0000097	mast cell	UBERON:0010417	lymph node T cell domain	2	0.43	1
+CL:0000097	mast cell	UBERON:0010748	lymph node follicle	2	0.43	1
+CL:0000097	mast cell	UBERON:0013644	duodenal ampulla	2	0.21	3
+CL:0000097	mast cell	UBERON:0015134	main lactiferous duct	2	0.06	2
+CL:0000097	mast cell	UBERON:0016479	capsule of liver	2	0.07	2
+CL:0000097	mast cell	UBERON:0018140	mammary lobe	2	0.2	2
+CL:0000097	mast cell	UBERON:0022277	hepatic flexure of colon	2	2.57	3
+CL:0000097	mast cell	UBERON:0035441	apex of prostate	2	0.11	1
+CL:0000097	mast cell	UBERON:8410025	transition zone of prostate	2	0.11	1
+CL:0000097	mast cell	UBERON:8410026	peripheral zone of prostate	2	0.09	1
+CL:0000097	mast cell	UBERON:8410027	central zone of prostate	2	0.09	1
+CL:0000121	Purkinje cell	UBERON:0002078	right cardiac atrium	1	0	1
+CL:0000121	Purkinje cell	UBERON:0002079	left cardiac atrium	1	0	1
+CL:0000121	Purkinje cell	UBERON:0002080	heart right ventricle	1	0	1
+CL:0000121	Purkinje cell	UBERON:0002084	heart left ventricle	1	0	2
+CL:0000125	glial cell	FMA:14928	Descending part of duodenum	1	0.45	2
+CL:0000125	glial cell	FMA:14929	Horizontal part of duodenum	1	0.28	4
+CL:0000125	glial cell	FMA:14930	Ascending part of duodenum	1	0.26	4
+CL:0000125	glial cell	FMA:14966	Distal part of ileum	1	0.35	3
+CL:0000125	glial cell	UBERON:0000998	seminal vesicle	1	0.02	1
+CL:0000125	glial cell	UBERON:0001052	rectum	1	0.27	2
+CL:0000125	glial cell	UBERON:0001153	caecum	1	0.66	2
+CL:0000125	glial cell	UBERON:0001156	ascending colon	1	0.56	4
+CL:0000125	glial cell	UBERON:0001157	transverse colon	1	0.7	3
+CL:0000125	glial cell	UBERON:0001158	descending colon	1	0.45	4
+CL:0000125	glial cell	UBERON:0001159	sigmoid colon	1	0.46	5
+CL:0000125	glial cell	UBERON:0001257	trigone of urinary bladder	1	0.01	1
+CL:0000125	glial cell	UBERON:0002078	right cardiac atrium	1	1.05	4
+CL:0000125	glial cell	UBERON:0002079	left cardiac atrium	1	0.88	4
+CL:0000125	glial cell	UBERON:0002080	heart right ventricle	1	0.34	4
+CL:0000125	glial cell	UBERON:0002084	heart left ventricle	1	0.15	4
+CL:0000125	glial cell	UBERON:0002094	interventricular septum	1	0.3	4
+CL:0000125	glial cell	UBERON:0002097	skin of body	1	0.01	1
+CL:0000125	glial cell	UBERON:0002115	jejunum	1	0.27	3
+CL:0000125	glial cell	UBERON:0002116	ileum	1	0.15	2
+CL:0000125	glial cell	UBERON:0002118	right ovary	1	0	1
+CL:0000125	glial cell	UBERON:0002119	left ovary	1	0.03	1
+CL:0000125	glial cell	UBERON:0005457	left thymus lobe	1	0	1
+CL:0000125	glial cell	UBERON:0005469	right thymus lobe	1	0	1
+CL:0000125	glial cell	UBERON:0006082	fundus of urinary bladder	1	0.03	2
+CL:0000125	glial cell	UBERON:0013644	duodenal ampulla	1	0.05	2
+CL:0000125	glial cell	UBERON:0022277	hepatic flexure of colon	1	0.49	2
+CL:0000125	glial cell	UBERON:0035441	apex of prostate	1	0.02	1
+CL:0000125	glial cell	UBERON:8410025	transition zone of prostate	1	0.02	1
+CL:0000125	glial cell	UBERON:8410026	peripheral zone of prostate	1	0.04	1
+CL:0000125	glial cell	UBERON:8410027	central zone of prostate	1	0.03	1
+CL:0000127	astrocyte	FMA:14517	Neck of pancreas	2	0.06	1
+CL:0000127	astrocyte	FMA:14929	Horizontal part of duodenum	2	0.07	1
+CL:0000127	astrocyte	FMA:14930	Ascending part of duodenum	2	0.05	1
+CL:0000127	astrocyte	FMA:14966	Distal part of ileum	2	0.18	1
+CL:0000127	astrocyte	UBERON:0000998	seminal vesicle	2	0.07	1
+CL:0000127	astrocyte	UBERON:0001052	rectum	2	0.03	1
+CL:0000127	astrocyte	UBERON:0001069	head of pancreas	2	0.06	1
+CL:0000127	astrocyte	UBERON:0001150	body of pancreas	2	0.06	1
+CL:0000127	astrocyte	UBERON:0001151	tail of pancreas	2	0.06	1
+CL:0000127	astrocyte	UBERON:0001153	caecum	2	0.14	1
+CL:0000127	astrocyte	UBERON:0001156	ascending colon	2	0.09	2
+CL:0000127	astrocyte	UBERON:0001157	transverse colon	2	0.11	2
+CL:0000127	astrocyte	UBERON:0001158	descending colon	2	0.07	2
+CL:0000127	astrocyte	UBERON:0001159	sigmoid colon	2	0.09	2
+CL:0000127	astrocyte	UBERON:0001257	trigone of urinary bladder	2	0.04	1
+CL:0000127	astrocyte	UBERON:0002078	right cardiac atrium	2	0.07	2
+CL:0000127	astrocyte	UBERON:0002079	left cardiac atrium	2	0.14	2
+CL:0000127	astrocyte	UBERON:0002080	heart right ventricle	2	0.06	2
+CL:0000127	astrocyte	UBERON:0002084	heart left ventricle	2	0.02	2
+CL:0000127	astrocyte	UBERON:0002094	interventricular septum	2	0.04	2
+CL:0000127	astrocyte	UBERON:0002097	skin of body	2	0.02	1
+CL:0000127	astrocyte	UBERON:0002116	ileum	2	0.02	1
+CL:0000127	astrocyte	UBERON:0002118	right ovary	2	0.01	1
+CL:0000127	astrocyte	UBERON:0002119	left ovary	2	0.02	1
+CL:0000127	astrocyte	UBERON:0005457	left thymus lobe	2	0.02	1
+CL:0000127	astrocyte	UBERON:0005469	right thymus lobe	2	0.02	1
+CL:0000127	astrocyte	UBERON:0006082	fundus of urinary bladder	2	0.06	2
+CL:0000127	astrocyte	UBERON:0010373	uncinate process of pancreas	2	0.06	1
+CL:0000127	astrocyte	UBERON:0022277	hepatic flexure of colon	2	0.18	1
+CL:0000127	astrocyte	UBERON:0035441	apex of prostate	2	0.07	1
+CL:0000127	astrocyte	UBERON:8410025	transition zone of prostate	2	0.07	1
+CL:0000127	astrocyte	UBERON:8410026	peripheral zone of prostate	2	0.02	1
+CL:0000127	astrocyte	UBERON:8410027	central zone of prostate	2	0.03	1
+CL:0000128	oligodendrocyte	UBERON:0001157	transverse colon	2	0.03	1
+CL:0000128	oligodendrocyte	UBERON:0002080	heart right ventricle	2	0	1
+CL:0000128	oligodendrocyte	UBERON:0002084	heart left ventricle	2	0	1
+CL:0000128	oligodendrocyte	UBERON:0002094	interventricular septum	2	0	1
+CL:0000129	microglial cell	FMA:14517	Neck of pancreas	1	7.62	1
+CL:0000129	microglial cell	FMA:14929	Horizontal part of duodenum	1	0.04	2
+CL:0000129	microglial cell	FMA:14930	Ascending part of duodenum	1	0.03	2
+CL:0000129	microglial cell	FMA:14966	Distal part of ileum	1	0	1
+CL:0000129	microglial cell	FMA:17561	Fundus of uterus	1	0.03	1
+CL:0000129	microglial cell	UBERON:0000002	uterine cervix	1	0	1
+CL:0000129	microglial cell	UBERON:0000998	seminal vesicle	1	3.35	1
+CL:0000129	microglial cell	UBERON:0001052	rectum	1	0.05	1
+CL:0000129	microglial cell	UBERON:0001069	head of pancreas	1	7.62	1
+CL:0000129	microglial cell	UBERON:0001150	body of pancreas	1	7.62	1
+CL:0000129	microglial cell	UBERON:0001151	tail of pancreas	1	7.62	1
+CL:0000129	microglial cell	UBERON:0001156	ascending colon	1	0.06	2
+CL:0000129	microglial cell	UBERON:0001157	transverse colon	1	0.08	1
+CL:0000129	microglial cell	UBERON:0001158	descending colon	1	0.05	2
+CL:0000129	microglial cell	UBERON:0001159	sigmoid colon	1	0.04	2
+CL:0000129	microglial cell	UBERON:0001222	right ureter	1	0.3	2
+CL:0000129	microglial cell	UBERON:0001223	left ureter	1	0.14	1
+CL:0000129	microglial cell	UBERON:0001228	renal papilla	1	0.09	1
+CL:0000129	microglial cell	UBERON:0001257	trigone of urinary bladder	1	0.02	1
+CL:0000129	microglial cell	UBERON:0001284	renal column	1	0.15	1
+CL:0000129	microglial cell	UBERON:0002015	kidney capsule	1	0.01	1
+CL:0000129	microglial cell	UBERON:0002078	right cardiac atrium	1	0.04	2
+CL:0000129	microglial cell	UBERON:0002079	left cardiac atrium	1	0.05	2
+CL:0000129	microglial cell	UBERON:0002080	heart right ventricle	1	0.06	2
+CL:0000129	microglial cell	UBERON:0002084	heart left ventricle	1	0.02	2
+CL:0000129	microglial cell	UBERON:0002094	interventricular septum	1	0.03	2
+CL:0000129	microglial cell	UBERON:0002097	skin of body	1	0.05	1
+CL:0000129	microglial cell	UBERON:0002116	ileum	1	0.03	1
+CL:0000129	microglial cell	UBERON:0002118	right ovary	1	0.08	1
+CL:0000129	microglial cell	UBERON:0002119	left ovary	1	0.03	1
+CL:0000129	microglial cell	UBERON:0002189	outer cortex of kidney	1	0.04	2
+CL:0000129	microglial cell	UBERON:0004200	kidney pyramid	1	0.03	2
+CL:0000129	microglial cell	UBERON:0005457	left thymus lobe	1	0.1	2
+CL:0000129	microglial cell	UBERON:0005469	right thymus lobe	1	0.1	2
+CL:0000129	microglial cell	UBERON:0006082	fundus of urinary bladder	1	0.02	2
+CL:0000129	microglial cell	UBERON:0006588	round ligament of liver	1	0.28	1
+CL:0000129	microglial cell	UBERON:0009853	body of uterus	1	0.01	1
+CL:0000129	microglial cell	UBERON:0010373	uncinate process of pancreas	1	7.62	1
+CL:0000129	microglial cell	UBERON:0013760	external cervical os	1	0.01	1
+CL:0000129	microglial cell	UBERON:0015134	main lactiferous duct	1	0.03	1
+CL:0000129	microglial cell	UBERON:0016479	capsule of liver	1	0.21	2
+CL:0000129	microglial cell	UBERON:0018140	mammary lobe	1	0.49	1
+CL:0000129	microglial cell	UBERON:0022277	hepatic flexure of colon	1	0.03	1
+CL:0000129	microglial cell	UBERON:0035441	apex of prostate	1	3.35	1
+CL:0000129	microglial cell	UBERON:8410025	transition zone of prostate	1	3.35	1
+CL:0000129	microglial cell	UBERON:8410026	peripheral zone of prostate	1	0.4	1
+CL:0000129	microglial cell	UBERON:8410027	central zone of prostate	1	1.33	1
+CL:0000169	type B pancreatic cell	FMA:14517	Neck of pancreas	2	3.67	6
+CL:0000169	type B pancreatic cell	UBERON:0001069	head of pancreas	2	3.61	6
+CL:0000169	type B pancreatic cell	UBERON:0001150	body of pancreas	2	3.68	6
+CL:0000169	type B pancreatic cell	UBERON:0001151	tail of pancreas	2	3.73	6
+CL:0000169	type B pancreatic cell	UBERON:0010373	uncinate process of pancreas	2	4.19	5
+CL:0000178	Leydig cell	FMA:17561	Fundus of uterus	4	0.01	1
+CL:0000178	Leydig cell	UBERON:0000002	uterine cervix	4	0.16	1
+CL:0000178	Leydig cell	UBERON:0002119	left ovary	4	0.01	1
+CL:0000178	Leydig cell	UBERON:0004200	kidney pyramid	4	0	1
+CL:0000178	Leydig cell	UBERON:0009853	body of uterus	4	0.1	1
+CL:0000178	Leydig cell	UBERON:0013760	external cervical os	4	0.17	1
+CL:0000178	Leydig cell	UBERON:7500033	obsolete distal-most point of medial condyle of femur	4	0.12	1
+CL:0000178	Leydig cell	UBERON:8410026	peripheral zone of prostate	4	0.01	1
+CL:0000178	Leydig cell	UBERON:8410027	central zone of prostate	4	0.01	1
+CL:0000182	hepatocyte	UBERON:0002084	heart left ventricle	2	0	1
+CL:0000182	hepatocyte	UBERON:0002119	left ovary	2	0.01	1
+CL:0000182	hepatocyte	UBERON:0006588	round ligament of liver	2	42.87	3
+CL:0000182	hepatocyte	UBERON:0016479	capsule of liver	2	21.62	6
+CL:0000187	muscle cell	UBERON:0002097	skin of body	12	3.93	1
+CL:0000188	cell of skeletal muscle	UBERON:0000998	seminal vesicle	4	0.01	1
+CL:0000188	cell of skeletal muscle	UBERON:0001153	caecum	4	0.03	1
+CL:0000188	cell of skeletal muscle	UBERON:0001156	ascending colon	4	0.02	1
+CL:0000188	cell of skeletal muscle	UBERON:0002078	right cardiac atrium	4	0	1
+CL:0000188	cell of skeletal muscle	UBERON:0002080	heart right ventricle	4	0	1
+CL:0000188	cell of skeletal muscle	UBERON:0002084	heart left ventricle	4	0	1
+CL:0000188	cell of skeletal muscle	UBERON:0002097	skin of body	4	0.01	1
+CL:0000188	cell of skeletal muscle	UBERON:0005457	left thymus lobe	4	0.52	1
+CL:0000188	cell of skeletal muscle	UBERON:0005469	right thymus lobe	4	0.52	1
+CL:0000188	cell of skeletal muscle	UBERON:0035441	apex of prostate	4	0.01	1
+CL:0000188	cell of skeletal muscle	UBERON:7500033	obsolete distal-most point of medial condyle of femur	4	1.94	1
+CL:0000188	cell of skeletal muscle	UBERON:8410025	transition zone of prostate	4	0.01	1
+CL:0000188	cell of skeletal muscle	UBERON:8410026	peripheral zone of prostate	4	0.08	1
+CL:0000188	cell of skeletal muscle	UBERON:8410027	central zone of prostate	4	0.06	1
+CL:0000232	erythrocyte	FMA:14928	Descending part of duodenum	49	0.17	2
+CL:0000232	erythrocyte	FMA:14929	Horizontal part of duodenum	49	0.08	2
+CL:0000232	erythrocyte	FMA:14930	Ascending part of duodenum	49	0.08	2
+CL:0000232	erythrocyte	FMA:14966	Distal part of ileum	49	0.04	2
+CL:0000232	erythrocyte	UBERON:0001052	rectum	49	0.04	1
+CL:0000232	erythrocyte	UBERON:0001153	caecum	49	0.05	1
+CL:0000232	erythrocyte	UBERON:0001156	ascending colon	49	0.13	2
+CL:0000232	erythrocyte	UBERON:0001157	transverse colon	49	0.13	2
+CL:0000232	erythrocyte	UBERON:0001158	descending colon	49	0.14	2
+CL:0000232	erythrocyte	UBERON:0001159	sigmoid colon	49	0.07	2
+CL:0000232	erythrocyte	UBERON:0001248	hilum of spleen	49	97.92	1
+CL:0000232	erythrocyte	UBERON:0002115	jejunum	49	0.18	2
+CL:0000232	erythrocyte	UBERON:0002116	ileum	49	0.02	1
+CL:0000232	erythrocyte	UBERON:0005457	left thymus lobe	49	0.59	2
+CL:0000232	erythrocyte	UBERON:0005469	right thymus lobe	49	0.59	2
+CL:0000232	erythrocyte	UBERON:0013644	duodenal ampulla	49	0.02	1
+CL:0000233	platelet	UBERON:0001248	hilum of spleen	53	0.18	2
+CL:0000233	platelet	UBERON:0002080	heart right ventricle	53	0	1
+CL:0000233	platelet	UBERON:0002084	heart left ventricle	53	0	2
+CL:0000233	platelet	UBERON:0002094	interventricular septum	53	0	1
+CL:0000233	platelet	UBERON:0004888	right lung hilus	53	0.03	1
+CL:0000235	macrophage	FMA:14517	Neck of pancreas	2	2.11	1
+CL:0000235	macrophage	FMA:14928	Descending part of duodenum	2	1.73	6
+CL:0000235	macrophage	FMA:14929	Horizontal part of duodenum	2	2.29	6
+CL:0000235	macrophage	FMA:14930	Ascending part of duodenum	2	2.21	6
+CL:0000235	macrophage	FMA:14966	Distal part of ileum	2	2.45	6
+CL:0000235	macrophage	FMA:17561	Fundus of uterus	2	1.94	2
+CL:0000235	macrophage	UBERON:0000002	uterine cervix	2	0.38	2
+CL:0000235	macrophage	UBERON:0000998	seminal vesicle	2	2.21	2
+CL:0000235	macrophage	UBERON:0001052	rectum	2	1.93	2
+CL:0000235	macrophage	UBERON:0001069	head of pancreas	2	2.11	1
+CL:0000235	macrophage	UBERON:0001150	body of pancreas	2	2.11	1
+CL:0000235	macrophage	UBERON:0001151	tail of pancreas	2	2.11	1
+CL:0000235	macrophage	UBERON:0001153	caecum	2	3.49	4
+CL:0000235	macrophage	UBERON:0001156	ascending colon	2	2.95	6
+CL:0000235	macrophage	UBERON:0001157	transverse colon	2	3.32	6
+CL:0000235	macrophage	UBERON:0001158	descending colon	2	2.26	6
+CL:0000235	macrophage	UBERON:0001159	sigmoid colon	2	3.25	6
+CL:0000235	macrophage	UBERON:0001222	right ureter	2	2.02	2
+CL:0000235	macrophage	UBERON:0001223	left ureter	2	1.6	2
+CL:0000235	macrophage	UBERON:0001228	renal papilla	2	0.12	2
+CL:0000235	macrophage	UBERON:0001248	hilum of spleen	2	4.98	4
+CL:0000235	macrophage	UBERON:0001257	trigone of urinary bladder	2	2.57	2
+CL:0000235	macrophage	UBERON:0001284	renal column	2	0.24	1
+CL:0000235	macrophage	UBERON:0002007	medulla of lymph node	2	1.69	1
+CL:0000235	macrophage	UBERON:0002015	kidney capsule	2	0.38	2
+CL:0000235	macrophage	UBERON:0002078	right cardiac atrium	2	5.1	6
+CL:0000235	macrophage	UBERON:0002079	left cardiac atrium	2	4.4	6
+CL:0000235	macrophage	UBERON:0002080	heart right ventricle	2	2.61	6
+CL:0000235	macrophage	UBERON:0002084	heart left ventricle	2	2.81	6
+CL:0000235	macrophage	UBERON:0002094	interventricular septum	2	2.49	6
+CL:0000235	macrophage	UBERON:0002097	skin of body	2	4.16	4
+CL:0000235	macrophage	UBERON:0002115	jejunum	2	1.63	6
+CL:0000235	macrophage	UBERON:0002116	ileum	2	1.85	5
+CL:0000235	macrophage	UBERON:0002118	right ovary	2	0.46	1
+CL:0000235	macrophage	UBERON:0002119	left ovary	2	0.24	1
+CL:0000235	macrophage	UBERON:0002189	outer cortex of kidney	2	0.16	2
+CL:0000235	macrophage	UBERON:0002194	capsule of lymph node	2	1.72	1
+CL:0000235	macrophage	UBERON:0004200	kidney pyramid	2	0.08	2
+CL:0000235	macrophage	UBERON:0004536	lymph vasculature	2	1.74	1
+CL:0000235	macrophage	UBERON:0004887	left lung hilus	2	0.97	1
+CL:0000235	macrophage	UBERON:0004888	right lung hilus	2	1.72	1
+CL:0000235	macrophage	UBERON:0005457	left thymus lobe	2	1.59	4
+CL:0000235	macrophage	UBERON:0005469	right thymus lobe	2	1.59	4
+CL:0000235	macrophage	UBERON:0006082	fundus of urinary bladder	2	2.53	4
+CL:0000235	macrophage	UBERON:0006588	round ligament of liver	2	7.54	3
+CL:0000235	macrophage	UBERON:0009853	body of uterus	2	1.89	2
+CL:0000235	macrophage	UBERON:0010373	uncinate process of pancreas	2	2.11	1
+CL:0000235	macrophage	UBERON:0010396	afferent lymphatic vessel	2	3.17	1
+CL:0000235	macrophage	UBERON:0010397	efferent lymphatic vessel	2	1.85	1
+CL:0000235	macrophage	UBERON:0010417	lymph node T cell domain	2	1.78	1
+CL:0000235	macrophage	UBERON:0010748	lymph node follicle	2	1.68	1
+CL:0000235	macrophage	UBERON:0013644	duodenal ampulla	2	0.2	2
+CL:0000235	macrophage	UBERON:0013760	external cervical os	2	0.83	2
+CL:0000235	macrophage	UBERON:0015134	main lactiferous duct	2	2.91	2
+CL:0000235	macrophage	UBERON:0016479	capsule of liver	2	7.82	6
+CL:0000235	macrophage	UBERON:0018140	mammary lobe	2	1.36	2
+CL:0000235	macrophage	UBERON:0022277	hepatic flexure of colon	2	2.48	2
+CL:0000235	macrophage	UBERON:0035441	apex of prostate	2	2.21	2
+CL:0000235	macrophage	UBERON:7500033	obsolete distal-most point of medial condyle of femur	2	0.03	1
+CL:0000235	macrophage	UBERON:8410025	transition zone of prostate	2	2.21	2
+CL:0000235	macrophage	UBERON:8410026	peripheral zone of prostate	2	1.51	2
+CL:0000235	macrophage	UBERON:8410027	central zone of prostate	2	1.74	2
+CL:0000236	B cell	FMA:14517	Neck of pancreas	34	0.4	1
+CL:0000236	B cell	FMA:14928	Descending part of duodenum	34	0.1	4
+CL:0000236	B cell	FMA:14929	Horizontal part of duodenum	34	2.79	4
+CL:0000236	B cell	FMA:14930	Ascending part of duodenum	34	2.79	4
+CL:0000236	B cell	FMA:14966	Distal part of ileum	34	1.61	4
+CL:0000236	B cell	UBERON:0001052	rectum	34	7.5	1
+CL:0000236	B cell	UBERON:0001069	head of pancreas	34	0.4	1
+CL:0000236	B cell	UBERON:0001150	body of pancreas	34	0.4	1
+CL:0000236	B cell	UBERON:0001151	tail of pancreas	34	0.4	1
+CL:0000236	B cell	UBERON:0001153	caecum	34	2.13	3
+CL:0000236	B cell	UBERON:0001156	ascending colon	34	2.32	4
+CL:0000236	B cell	UBERON:0001157	transverse colon	34	0.91	4
+CL:0000236	B cell	UBERON:0001158	descending colon	34	2.63	4
+CL:0000236	B cell	UBERON:0001159	sigmoid colon	34	1.07	4
+CL:0000236	B cell	UBERON:0001222	right ureter	34	0.22	2
+CL:0000236	B cell	UBERON:0001223	left ureter	34	0.14	2
+CL:0000236	B cell	UBERON:0001248	hilum of spleen	34	4.44	2
+CL:0000236	B cell	UBERON:0001257	trigone of urinary bladder	34	0.08	1
+CL:0000236	B cell	UBERON:0001284	renal column	34	1.25	1
+CL:0000236	B cell	UBERON:0002007	medulla of lymph node	34	1.73	1
+CL:0000236	B cell	UBERON:0002015	kidney capsule	34	0.55	1
+CL:0000236	B cell	UBERON:0002078	right cardiac atrium	34	0.56	4
+CL:0000236	B cell	UBERON:0002079	left cardiac atrium	34	0.25	4
+CL:0000236	B cell	UBERON:0002080	heart right ventricle	34	0.69	4
+CL:0000236	B cell	UBERON:0002084	heart left ventricle	34	3	4
+CL:0000236	B cell	UBERON:0002094	interventricular septum	34	0.94	4
+CL:0000236	B cell	UBERON:0002097	skin of body	34	0.31	1
+CL:0000236	B cell	UBERON:0002115	jejunum	34	0.09	4
+CL:0000236	B cell	UBERON:0002116	ileum	34	1.67	3
+CL:0000236	B cell	UBERON:0002189	outer cortex of kidney	34	0.34	2
+CL:0000236	B cell	UBERON:0002194	capsule of lymph node	34	1.72	1
+CL:0000236	B cell	UBERON:0004200	kidney pyramid	34	0.23	2
+CL:0000236	B cell	UBERON:0004536	lymph vasculature	34	1.69	1
+CL:0000236	B cell	UBERON:0004887	left lung hilus	34	0.87	4
+CL:0000236	B cell	UBERON:0004888	right lung hilus	34	0.73	4
+CL:0000236	B cell	UBERON:0005457	left thymus lobe	34	6.45	2
+CL:0000236	B cell	UBERON:0005469	right thymus lobe	34	6.45	2
+CL:0000236	B cell	UBERON:0006082	fundus of urinary bladder	34	8.86	2
+CL:0000236	B cell	UBERON:0006588	round ligament of liver	34	0.34	1
+CL:0000236	B cell	UBERON:0010373	uncinate process of pancreas	34	0.4	1
+CL:0000236	B cell	UBERON:0010396	afferent lymphatic vessel	34	2.5	1
+CL:0000236	B cell	UBERON:0010397	efferent lymphatic vessel	34	1.69	1
+CL:0000236	B cell	UBERON:0010417	lymph node T cell domain	34	1.68	1
+CL:0000236	B cell	UBERON:0010748	lymph node follicle	34	1.73	1
+CL:0000236	B cell	UBERON:0013644	duodenal ampulla	34	0.76	1
+CL:0000236	B cell	UBERON:0015134	main lactiferous duct	34	0.25	1
+CL:0000236	B cell	UBERON:0016479	capsule of liver	34	0.34	2
+CL:0000236	B cell	UBERON:0018140	mammary lobe	34	0.07	1
+CL:0000236	B cell	UBERON:0022277	hepatic flexure of colon	34	10.14	1
+CL:0000492	CD4-positive helper T cell	UBERON:0002097	skin of body	1	0.26	1
+CL:0000492	CD4-positive helper T cell	UBERON:0005457	left thymus lobe	1	9.79	2
+CL:0000492	CD4-positive helper T cell	UBERON:0005469	right thymus lobe	1	9.79	2
+CL:0000540	neuron	FMA:14928	Descending part of duodenum	7	2.63	2
+CL:0000540	neuron	FMA:14929	Horizontal part of duodenum	7	2.37	3
+CL:0000540	neuron	FMA:14930	Ascending part of duodenum	7	2.37	3
+CL:0000540	neuron	FMA:14966	Distal part of ileum	7	3.19	2
+CL:0000540	neuron	UBERON:0001153	caecum	7	1.81	1
+CL:0000540	neuron	UBERON:0001156	ascending colon	7	0.94	2
+CL:0000540	neuron	UBERON:0001157	transverse colon	7	2.79	3
+CL:0000540	neuron	UBERON:0001158	descending colon	7	3.16	2
+CL:0000540	neuron	UBERON:0001159	sigmoid colon	7	3.1	2
+CL:0000540	neuron	UBERON:0001284	renal column	7	0.01	1
+CL:0000540	neuron	UBERON:0002015	kidney capsule	7	0	1
+CL:0000540	neuron	UBERON:0002078	right cardiac atrium	7	1.21	4
+CL:0000540	neuron	UBERON:0002079	left cardiac atrium	7	0.93	4
+CL:0000540	neuron	UBERON:0002080	heart right ventricle	7	0.37	4
+CL:0000540	neuron	UBERON:0002084	heart left ventricle	7	0.27	4
+CL:0000540	neuron	UBERON:0002094	interventricular septum	7	0.34	4
+CL:0000540	neuron	UBERON:0002115	jejunum	7	2.49	2
+CL:0000540	neuron	UBERON:0002116	ileum	7	3.49	1
+CL:0000540	neuron	UBERON:0002189	outer cortex of kidney	7	0	2
+CL:0000540	neuron	UBERON:0004200	kidney pyramid	7	0	1
+CL:0000540	neuron	UBERON:8410026	peripheral zone of prostate	7	0.07	1
+CL:0000540	neuron	UBERON:8410027	central zone of prostate	7	0.05	1
+CL:0000542	lymphocyte	UBERON:0001153	caecum	6	7.03	1
+CL:0000542	lymphocyte	UBERON:0001156	ascending colon	6	6.87	1
+CL:0000556	megakaryocyte	FMA:14928	Descending part of duodenum	9	0.11	1
+CL:0000556	megakaryocyte	FMA:14929	Horizontal part of duodenum	9	0.05	2
+CL:0000556	megakaryocyte	FMA:14930	Ascending part of duodenum	9	0.05	2
+CL:0000556	megakaryocyte	FMA:14966	Distal part of ileum	9	0.16	2
+CL:0000556	megakaryocyte	UBERON:0001052	rectum	9	0.01	1
+CL:0000556	megakaryocyte	UBERON:0001153	caecum	9	0.12	1
+CL:0000556	megakaryocyte	UBERON:0001156	ascending colon	9	0.17	2
+CL:0000556	megakaryocyte	UBERON:0001157	transverse colon	9	0.1	2
+CL:0000556	megakaryocyte	UBERON:0001158	descending colon	9	0.13	2
+CL:0000556	megakaryocyte	UBERON:0001159	sigmoid colon	9	0.05	2
+CL:0000556	megakaryocyte	UBERON:0002115	jejunum	9	0.09	2
+CL:0000556	megakaryocyte	UBERON:0002116	ileum	9	0.01	1
+CL:0000556	megakaryocyte	UBERON:0022277	hepatic flexure of colon	9	0.03	1
+CL:0000576	monocyte	FMA:14517	Neck of pancreas	4	0.06	1
+CL:0000576	monocyte	FMA:14928	Descending part of duodenum	4	0.13	4
+CL:0000576	monocyte	FMA:14929	Horizontal part of duodenum	4	0.21	4
+CL:0000576	monocyte	FMA:14930	Ascending part of duodenum	4	0.2	4
+CL:0000576	monocyte	FMA:14966	Distal part of ileum	4	0.26	4
+CL:0000576	monocyte	UBERON:0000002	uterine cervix	4	0	1
+CL:0000576	monocyte	UBERON:0000998	seminal vesicle	4	0.48	1
+CL:0000576	monocyte	UBERON:0001052	rectum	4	0.33	3
+CL:0000576	monocyte	UBERON:0001069	head of pancreas	4	0.06	1
+CL:0000576	monocyte	UBERON:0001150	body of pancreas	4	0.06	1
+CL:0000576	monocyte	UBERON:0001151	tail of pancreas	4	0.06	1
+CL:0000576	monocyte	UBERON:0001153	caecum	4	0.94	2
+CL:0000576	monocyte	UBERON:0001156	ascending colon	4	0.57	5
+CL:0000576	monocyte	UBERON:0001157	transverse colon	4	0.72	6
+CL:0000576	monocyte	UBERON:0001158	descending colon	4	0.5	5
+CL:0000576	monocyte	UBERON:0001159	sigmoid colon	4	0.42	5
+CL:0000576	monocyte	UBERON:0001223	left ureter	4	0.01	1
+CL:0000576	monocyte	UBERON:0001257	trigone of urinary bladder	4	0.01	1
+CL:0000576	monocyte	UBERON:0001284	renal column	4	0.21	1
+CL:0000576	monocyte	UBERON:0002007	medulla of lymph node	4	2.91	1
+CL:0000576	monocyte	UBERON:0002015	kidney capsule	4	0.06	2
+CL:0000576	monocyte	UBERON:0002078	right cardiac atrium	4	0.19	2
+CL:0000576	monocyte	UBERON:0002079	left cardiac atrium	4	0.3	2
+CL:0000576	monocyte	UBERON:0002080	heart right ventricle	4	0.28	2
+CL:0000576	monocyte	UBERON:0002084	heart left ventricle	4	0.15	2
+CL:0000576	monocyte	UBERON:0002094	interventricular septum	4	0.37	2
+CL:0000576	monocyte	UBERON:0002097	skin of body	4	0.07	1
+CL:0000576	monocyte	UBERON:0002115	jejunum	4	0.17	3
+CL:0000576	monocyte	UBERON:0002116	ileum	4	0.7	3
+CL:0000576	monocyte	UBERON:0002118	right ovary	4	0.04	1
+CL:0000576	monocyte	UBERON:0002119	left ovary	4	0.08	1
+CL:0000576	monocyte	UBERON:0002189	outer cortex of kidney	4	0.05	2
+CL:0000576	monocyte	UBERON:0002194	capsule of lymph node	4	2.94	1
+CL:0000576	monocyte	UBERON:0004200	kidney pyramid	4	0	2
+CL:0000576	monocyte	UBERON:0004536	lymph vasculature	4	2.95	1
+CL:0000576	monocyte	UBERON:0004887	left lung hilus	4	0.16	1
+CL:0000576	monocyte	UBERON:0004888	right lung hilus	4	0.03	1
+CL:0000576	monocyte	UBERON:0005457	left thymus lobe	4	0.2	3
+CL:0000576	monocyte	UBERON:0005469	right thymus lobe	4	0.2	3
+CL:0000576	monocyte	UBERON:0006082	fundus of urinary bladder	4	0.05	2
+CL:0000576	monocyte	UBERON:0006588	round ligament of liver	4	0.13	2
+CL:0000576	monocyte	UBERON:0010373	uncinate process of pancreas	4	0.06	1
+CL:0000576	monocyte	UBERON:0010396	afferent lymphatic vessel	4	4.33	1
+CL:0000576	monocyte	UBERON:0010397	efferent lymphatic vessel	4	2.85	1
+CL:0000576	monocyte	UBERON:0010417	lymph node T cell domain	4	2.99	1
+CL:0000576	monocyte	UBERON:0010748	lymph node follicle	4	2.91	1
+CL:0000576	monocyte	UBERON:0013644	duodenal ampulla	4	0.11	2
+CL:0000576	monocyte	UBERON:0013760	external cervical os	4	0.01	1
+CL:0000576	monocyte	UBERON:0015134	main lactiferous duct	4	0.01	1
+CL:0000576	monocyte	UBERON:0016479	capsule of liver	4	0.24	4
+CL:0000576	monocyte	UBERON:0018140	mammary lobe	4	0	1
+CL:0000576	monocyte	UBERON:0022277	hepatic flexure of colon	4	0.65	2
+CL:0000576	monocyte	UBERON:0035441	apex of prostate	4	0.48	1
+CL:0000576	monocyte	UBERON:8410025	transition zone of prostate	4	0.48	1
+CL:0000576	monocyte	UBERON:8410026	peripheral zone of prostate	4	0.8	2
+CL:0000576	monocyte	UBERON:8410027	central zone of prostate	4	0.62	2
+CL:0000586	germ cell	FMA:14928	Descending part of duodenum	1	0.11	1
+CL:0000586	germ cell	FMA:14929	Horizontal part of duodenum	1	0.04	2
+CL:0000586	germ cell	FMA:14930	Ascending part of duodenum	1	0.04	2
+CL:0000586	germ cell	FMA:14966	Distal part of ileum	1	0.1	2
+CL:0000586	germ cell	UBERON:0001052	rectum	1	0.02	1
+CL:0000586	germ cell	UBERON:0001153	caecum	1	0.04	1
+CL:0000586	germ cell	UBERON:0001156	ascending colon	1	0.14	2
+CL:0000586	germ cell	UBERON:0001157	transverse colon	1	0.1	2
+CL:0000586	germ cell	UBERON:0001158	descending colon	1	0.18	2
+CL:0000586	germ cell	UBERON:0001159	sigmoid colon	1	0.09	2
+CL:0000586	germ cell	UBERON:0002115	jejunum	1	0.07	2
+CL:0000586	germ cell	UBERON:0002116	ileum	1	0.07	2
+CL:0000586	germ cell	UBERON:0013644	duodenal ampulla	1	0.02	1
+CL:0000586	germ cell	UBERON:0022277	hepatic flexure of colon	1	0.04	1
+CL:0000623	natural killer cell	FMA:14928	Descending part of duodenum	10	0.35	4
+CL:0000623	natural killer cell	FMA:14929	Horizontal part of duodenum	10	0.44	4
+CL:0000623	natural killer cell	FMA:14930	Ascending part of duodenum	10	0.43	4
+CL:0000623	natural killer cell	FMA:14966	Distal part of ileum	10	0.46	4
+CL:0000623	natural killer cell	UBERON:0001052	rectum	10	0.18	1
+CL:0000623	natural killer cell	UBERON:0001153	caecum	10	0.37	2
+CL:0000623	natural killer cell	UBERON:0001156	ascending colon	10	0.36	4
+CL:0000623	natural killer cell	UBERON:0001157	transverse colon	10	0.44	4
+CL:0000623	natural killer cell	UBERON:0001158	descending colon	10	0.36	4
+CL:0000623	natural killer cell	UBERON:0001159	sigmoid colon	10	0.42	4
+CL:0000623	natural killer cell	UBERON:0002007	medulla of lymph node	10	4.28	1
+CL:0000623	natural killer cell	UBERON:0002078	right cardiac atrium	10	0.9	3
+CL:0000623	natural killer cell	UBERON:0002079	left cardiac atrium	10	0.93	4
+CL:0000623	natural killer cell	UBERON:0002080	heart right ventricle	10	0.53	4
+CL:0000623	natural killer cell	UBERON:0002084	heart left ventricle	10	0.48	3
+CL:0000623	natural killer cell	UBERON:0002094	interventricular septum	10	1.69	2
+CL:0000623	natural killer cell	UBERON:0002097	skin of body	10	0.46	1
+CL:0000623	natural killer cell	UBERON:0002115	jejunum	10	0.51	4
+CL:0000623	natural killer cell	UBERON:0002116	ileum	10	0.16	3
+CL:0000623	natural killer cell	UBERON:0002194	capsule of lymph node	10	4.36	1
+CL:0000623	natural killer cell	UBERON:0004536	lymph vasculature	10	4.46	1
+CL:0000623	natural killer cell	UBERON:0004887	left lung hilus	10	0.49	2
+CL:0000623	natural killer cell	UBERON:0004888	right lung hilus	10	0.34	3
+CL:0000623	natural killer cell	UBERON:0010396	afferent lymphatic vessel	10	9.17	1
+CL:0000623	natural killer cell	UBERON:0010397	efferent lymphatic vessel	10	4.22	1
+CL:0000623	natural killer cell	UBERON:0010417	lymph node T cell domain	10	4.56	1
+CL:0000623	natural killer cell	UBERON:0010748	lymph node follicle	10	4.24	1
+CL:0000623	natural killer cell	UBERON:0013644	duodenal ampulla	10	0.11	1
+CL:0000623	natural killer cell	UBERON:0022277	hepatic flexure of colon	10	0.05	1
+CL:0000624	CD4-positive, alpha-beta T cell	FMA:14928	Descending part of duodenum	2	1.78	6
+CL:0000624	CD4-positive, alpha-beta T cell	FMA:14929	Horizontal part of duodenum	2	2.09	6
+CL:0000624	CD4-positive, alpha-beta T cell	FMA:14930	Ascending part of duodenum	2	2.08	6
+CL:0000624	CD4-positive, alpha-beta T cell	FMA:14966	Distal part of ileum	2	1.89	6
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0001052	rectum	2	8.38	2
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0001153	caecum	2	3.14	4
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0001156	ascending colon	2	2.55	6
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0001157	transverse colon	2	2.14	6
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0001158	descending colon	2	2.62	6
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0001159	sigmoid colon	2	2.13	6
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0002097	skin of body	2	17.97	1
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0002115	jejunum	2	1.94	6
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0002116	ileum	2	1.67	5
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0004887	left lung hilus	2	3.95	4
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0004888	right lung hilus	2	3.87	4
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0013644	duodenal ampulla	2	0.39	2
+CL:0000624	CD4-positive, alpha-beta T cell	UBERON:0022277	hepatic flexure of colon	2	4.92	2
+CL:0000625	CD8-positive, alpha-beta T cell	FMA:14928	Descending part of duodenum	3	2.22	6
+CL:0000625	CD8-positive, alpha-beta T cell	FMA:14929	Horizontal part of duodenum	3	3.47	6
+CL:0000625	CD8-positive, alpha-beta T cell	FMA:14930	Ascending part of duodenum	3	3.46	6
+CL:0000625	CD8-positive, alpha-beta T cell	FMA:14966	Distal part of ileum	3	3.18	6
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0000998	seminal vesicle	3	11.52	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0001052	rectum	3	6.17	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0001153	caecum	3	3.7	4
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0001156	ascending colon	3	3.07	6
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0001157	transverse colon	3	1.44	6
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0001158	descending colon	3	1.64	6
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0001159	sigmoid colon	3	1.44	6
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002007	medulla of lymph node	3	9.06	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002078	right cardiac atrium	3	0.44	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002079	left cardiac atrium	3	0.42	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002080	heart right ventricle	3	0.27	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002084	heart left ventricle	3	0.25	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002094	interventricular septum	3	0.21	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002097	skin of body	3	0.14	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002115	jejunum	3	5.91	6
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002116	ileum	3	5.62	5
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0002194	capsule of lymph node	3	9.14	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0004536	lymph vasculature	3	9.21	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0004887	left lung hilus	3	1.64	4
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0004888	right lung hilus	3	2.14	4
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0010396	afferent lymphatic vessel	3	5.5	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0010397	efferent lymphatic vessel	3	10.01	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0010417	lymph node T cell domain	3	9.26	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0010748	lymph node follicle	3	9.04	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0013644	duodenal ampulla	3	3.17	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0022277	hepatic flexure of colon	3	7.57	2
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:0035441	apex of prostate	3	11.52	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:8410025	transition zone of prostate	3	11.52	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:8410026	peripheral zone of prostate	3	3.02	1
+CL:0000625	CD8-positive, alpha-beta T cell	UBERON:8410027	central zone of prostate	3	5.8	1
+CL:0000738	leukocyte	FMA:14517	Neck of pancreas	12	37.91	1
+CL:0000738	leukocyte	FMA:17561	Fundus of uterus	12	0	1
+CL:0000738	leukocyte	UBERON:0001069	head of pancreas	12	37.91	1
+CL:0000738	leukocyte	UBERON:0001150	body of pancreas	12	37.91	1
+CL:0000738	leukocyte	UBERON:0001151	tail of pancreas	12	37.91	1
+CL:0000738	leukocyte	UBERON:0001156	ascending colon	12	0.03	1
+CL:0000738	leukocyte	UBERON:0002097	skin of body	12	0.47	1
+CL:0000738	leukocyte	UBERON:0004200	kidney pyramid	12	0	1
+CL:0000738	leukocyte	UBERON:0006588	round ligament of liver	12	0.01	1
+CL:0000738	leukocyte	UBERON:0009853	body of uterus	12	0	1
+CL:0000738	leukocyte	UBERON:0010373	uncinate process of pancreas	12	37.91	1
+CL:0000738	leukocyte	UBERON:0016479	capsule of liver	12	0.01	2
+CL:0000763	myeloid cell	FMA:14517	Neck of pancreas	1	28.37	1
+CL:0000763	myeloid cell	UBERON:0001069	head of pancreas	1	28.37	1
+CL:0000763	myeloid cell	UBERON:0001150	body of pancreas	1	28.37	1
+CL:0000763	myeloid cell	UBERON:0001151	tail of pancreas	1	28.37	1
+CL:0000763	myeloid cell	UBERON:0001248	hilum of spleen	1	6.44	2
+CL:0000763	myeloid cell	UBERON:0002097	skin of body	1	0.02	1
+CL:0000763	myeloid cell	UBERON:0006588	round ligament of liver	1	0.43	1
+CL:0000763	myeloid cell	UBERON:0010373	uncinate process of pancreas	1	28.37	1
+CL:0000763	myeloid cell	UBERON:0016479	capsule of liver	1	0.43	2
+CL:0000765	erythroblast	FMA:14928	Descending part of duodenum	2	0.28	2
+CL:0000765	erythroblast	FMA:14929	Horizontal part of duodenum	2	1.42	2
+CL:0000765	erythroblast	FMA:14930	Ascending part of duodenum	2	1.12	2
+CL:0000765	erythroblast	FMA:14966	Distal part of ileum	2	1.25	2
+CL:0000765	erythroblast	FMA:17561	Fundus of uterus	2	17.23	1
+CL:0000765	erythroblast	UBERON:0000002	uterine cervix	2	25.08	1
+CL:0000765	erythroblast	UBERON:0000998	seminal vesicle	2	0.07	1
+CL:0000765	erythroblast	UBERON:0001153	caecum	2	11.65	1
+CL:0000765	erythroblast	UBERON:0001156	ascending colon	2	5.2	2
+CL:0000765	erythroblast	UBERON:0001157	transverse colon	2	13.18	2
+CL:0000765	erythroblast	UBERON:0001158	descending colon	2	1.43	2
+CL:0000765	erythroblast	UBERON:0001159	sigmoid colon	2	7.78	2
+CL:0000765	erythroblast	UBERON:0001222	right ureter	2	2.92	1
+CL:0000765	erythroblast	UBERON:0001223	left ureter	2	0.1	2
+CL:0000765	erythroblast	UBERON:0001248	hilum of spleen	2	0.23	1
+CL:0000765	erythroblast	UBERON:0001257	trigone of urinary bladder	2	6.83	1
+CL:0000765	erythroblast	UBERON:0001284	renal column	2	0.03	1
+CL:0000765	erythroblast	UBERON:0002015	kidney capsule	2	0.27	2
+CL:0000765	erythroblast	UBERON:0002078	right cardiac atrium	2	0.01	2
+CL:0000765	erythroblast	UBERON:0002079	left cardiac atrium	2	0.04	2
+CL:0000765	erythroblast	UBERON:0002080	heart right ventricle	2	0.01	2
+CL:0000765	erythroblast	UBERON:0002084	heart left ventricle	2	0.02	2
+CL:0000765	erythroblast	UBERON:0002094	interventricular septum	2	0.01	2
+CL:0000765	erythroblast	UBERON:0002115	jejunum	2	3.61	2
+CL:0000765	erythroblast	UBERON:0002116	ileum	2	0.04	1
+CL:0000765	erythroblast	UBERON:0002118	right ovary	2	0.98	1
+CL:0000765	erythroblast	UBERON:0002119	left ovary	2	1.13	1
+CL:0000765	erythroblast	UBERON:0002189	outer cortex of kidney	2	0.07	2
+CL:0000765	erythroblast	UBERON:0004200	kidney pyramid	2	0.03	2
+CL:0000765	erythroblast	UBERON:0004887	left lung hilus	2	0.12	1
+CL:0000765	erythroblast	UBERON:0004888	right lung hilus	2	0.46	1
+CL:0000765	erythroblast	UBERON:0005457	left thymus lobe	2	0.05	2
+CL:0000765	erythroblast	UBERON:0005469	right thymus lobe	2	0.05	2
+CL:0000765	erythroblast	UBERON:0006082	fundus of urinary bladder	2	3.79	2
+CL:0000765	erythroblast	UBERON:0006588	round ligament of liver	2	7.44	1
+CL:0000765	erythroblast	UBERON:0009853	body of uterus	2	20.99	1
+CL:0000765	erythroblast	UBERON:0013760	external cervical os	2	34.55	1
+CL:0000765	erythroblast	UBERON:0016479	capsule of liver	2	4.42	2
+CL:0000765	erythroblast	UBERON:0035441	apex of prostate	2	0.07	1
+CL:0000765	erythroblast	UBERON:7500033	obsolete distal-most point of medial condyle of femur	2	0.03	1
+CL:0000765	erythroblast	UBERON:8410025	transition zone of prostate	2	0.07	1
+CL:0000765	erythroblast	UBERON:8410026	peripheral zone of prostate	2	0.13	1
+CL:0000765	erythroblast	UBERON:8410027	central zone of prostate	2	0.11	1
+CL:0000766	myeloid leukocyte	FMA:14928	Descending part of duodenum	1	0.05	2
+CL:0000766	myeloid leukocyte	FMA:14929	Horizontal part of duodenum	1	0.03	1
+CL:0000766	myeloid leukocyte	FMA:14930	Ascending part of duodenum	1	0.02	1
+CL:0000766	myeloid leukocyte	FMA:14966	Distal part of ileum	1	0.02	2
+CL:0000766	myeloid leukocyte	UBERON:0001153	caecum	1	0.12	1
+CL:0000766	myeloid leukocyte	UBERON:0001156	ascending colon	1	0.08	2
+CL:0000766	myeloid leukocyte	UBERON:0001157	transverse colon	1	0.12	2
+CL:0000766	myeloid leukocyte	UBERON:0001158	descending colon	1	0.06	2
+CL:0000766	myeloid leukocyte	UBERON:0001159	sigmoid colon	1	0.04	2
+CL:0000766	myeloid leukocyte	UBERON:0001248	hilum of spleen	1	18.09	2
+CL:0000766	myeloid leukocyte	UBERON:0002115	jejunum	1	0.02	1
+CL:0000766	myeloid leukocyte	UBERON:0002116	ileum	1	0.02	1
+CL:0000767	basophil	UBERON:0004887	left lung hilus	4	1.49	1
+CL:0000767	basophil	UBERON:0004888	right lung hilus	4	0.92	1
+CL:0000767	basophil	UBERON:0006588	round ligament of liver	4	0.12	1
+CL:0000767	basophil	UBERON:0016479	capsule of liver	4	0.09	2
+CL:0000775	neutrophil	FMA:14928	Descending part of duodenum	35	0.53	4
+CL:0000775	neutrophil	FMA:14929	Horizontal part of duodenum	35	0.83	5
+CL:0000775	neutrophil	FMA:14930	Ascending part of duodenum	35	0.81	5
+CL:0000775	neutrophil	FMA:14966	Distal part of ileum	35	0.6	6
+CL:0000775	neutrophil	FMA:17561	Fundus of uterus	35	0	1
+CL:0000775	neutrophil	UBERON:0000002	uterine cervix	35	7.87	1
+CL:0000775	neutrophil	UBERON:0000998	seminal vesicle	35	0.44	1
+CL:0000775	neutrophil	UBERON:0001052	rectum	35	1.72	2
+CL:0000775	neutrophil	UBERON:0001153	caecum	35	0.82	3
+CL:0000775	neutrophil	UBERON:0001156	ascending colon	35	0.58	6
+CL:0000775	neutrophil	UBERON:0001157	transverse colon	35	0.58	6
+CL:0000775	neutrophil	UBERON:0001158	descending colon	35	0.5	6
+CL:0000775	neutrophil	UBERON:0001159	sigmoid colon	35	1.22	6
+CL:0000775	neutrophil	UBERON:0001222	right ureter	35	1.04	2
+CL:0000775	neutrophil	UBERON:0001223	left ureter	35	0.03	3
+CL:0000775	neutrophil	UBERON:0001228	renal papilla	35	0.06	2
+CL:0000775	neutrophil	UBERON:0001248	hilum of spleen	35	0.35	1
+CL:0000775	neutrophil	UBERON:0001257	trigone of urinary bladder	35	0.47	1
+CL:0000775	neutrophil	UBERON:0001284	renal column	35	0.04	2
+CL:0000775	neutrophil	UBERON:0002015	kidney capsule	35	0	2
+CL:0000775	neutrophil	UBERON:0002078	right cardiac atrium	35	0.02	4
+CL:0000775	neutrophil	UBERON:0002079	left cardiac atrium	35	0.03	4
+CL:0000775	neutrophil	UBERON:0002080	heart right ventricle	35	0.05	4
+CL:0000775	neutrophil	UBERON:0002084	heart left ventricle	35	0.02	4
+CL:0000775	neutrophil	UBERON:0002094	interventricular septum	35	0.04	4
+CL:0000775	neutrophil	UBERON:0002097	skin of body	35	0.1	1
+CL:0000775	neutrophil	UBERON:0002115	jejunum	35	0.99	4
+CL:0000775	neutrophil	UBERON:0002116	ileum	35	0.91	4
+CL:0000775	neutrophil	UBERON:0002118	right ovary	35	0.02	1
+CL:0000775	neutrophil	UBERON:0002119	left ovary	35	0.02	1
+CL:0000775	neutrophil	UBERON:0002189	outer cortex of kidney	35	0.01	4
+CL:0000775	neutrophil	UBERON:0004200	kidney pyramid	35	0	4
+CL:0000775	neutrophil	UBERON:0004887	left lung hilus	35	1.21	2
+CL:0000775	neutrophil	UBERON:0004888	right lung hilus	35	0.57	2
+CL:0000775	neutrophil	UBERON:0005457	left thymus lobe	35	0.17	2
+CL:0000775	neutrophil	UBERON:0005469	right thymus lobe	35	0.17	2
+CL:0000775	neutrophil	UBERON:0006082	fundus of urinary bladder	35	0.26	2
+CL:0000775	neutrophil	UBERON:0006588	round ligament of liver	35	12.69	3
+CL:0000775	neutrophil	UBERON:0009853	body of uterus	35	0.03	1
+CL:0000775	neutrophil	UBERON:0013644	duodenal ampulla	35	0.42	1
+CL:0000775	neutrophil	UBERON:0013760	external cervical os	35	19.31	1
+CL:0000775	neutrophil	UBERON:0016479	capsule of liver	35	14.78	6
+CL:0000775	neutrophil	UBERON:0022277	hepatic flexure of colon	35	4.19	1
+CL:0000775	neutrophil	UBERON:0035441	apex of prostate	35	0.44	1
+CL:0000775	neutrophil	UBERON:8410025	transition zone of prostate	35	0.44	1
+CL:0000775	neutrophil	UBERON:8410026	peripheral zone of prostate	35	0.07	1
+CL:0000775	neutrophil	UBERON:8410027	central zone of prostate	35	0.19	1
+CL:0000787	memory B cell	FMA:14517	Neck of pancreas	3	0.25	1
+CL:0000787	memory B cell	FMA:14928	Descending part of duodenum	3	0.19	3
+CL:0000787	memory B cell	FMA:14929	Horizontal part of duodenum	3	0.24	4
+CL:0000787	memory B cell	FMA:14930	Ascending part of duodenum	3	0.24	4
+CL:0000787	memory B cell	FMA:14966	Distal part of ileum	3	0.54	4
+CL:0000787	memory B cell	FMA:17561	Fundus of uterus	3	0	1
+CL:0000787	memory B cell	UBERON:0000998	seminal vesicle	3	0.11	1
+CL:0000787	memory B cell	UBERON:0001052	rectum	3	5.02	2
+CL:0000787	memory B cell	UBERON:0001069	head of pancreas	3	0.25	1
+CL:0000787	memory B cell	UBERON:0001150	body of pancreas	3	0.25	1
+CL:0000787	memory B cell	UBERON:0001151	tail of pancreas	3	0.25	1
+CL:0000787	memory B cell	UBERON:0001153	caecum	3	0.6	2
+CL:0000787	memory B cell	UBERON:0001156	ascending colon	3	1.03	4
+CL:0000787	memory B cell	UBERON:0001157	transverse colon	3	0.24	4
+CL:0000787	memory B cell	UBERON:0001158	descending colon	3	0.37	4
+CL:0000787	memory B cell	UBERON:0001159	sigmoid colon	3	1.21	5
+CL:0000787	memory B cell	UBERON:0001222	right ureter	3	0.22	2
+CL:0000787	memory B cell	UBERON:0001223	left ureter	3	0.03	1
+CL:0000787	memory B cell	UBERON:0001248	hilum of spleen	3	0.43	1
+CL:0000787	memory B cell	UBERON:0001257	trigone of urinary bladder	3	0.02	1
+CL:0000787	memory B cell	UBERON:0001284	renal column	3	1.46	1
+CL:0000787	memory B cell	UBERON:0002007	medulla of lymph node	3	20.75	1
+CL:0000787	memory B cell	UBERON:0002015	kidney capsule	3	0.1	1
+CL:0000787	memory B cell	UBERON:0002078	right cardiac atrium	3	0.24	2
+CL:0000787	memory B cell	UBERON:0002079	left cardiac atrium	3	0.08	2
+CL:0000787	memory B cell	UBERON:0002080	heart right ventricle	3	0.02	2
+CL:0000787	memory B cell	UBERON:0002084	heart left ventricle	3	0.03	2
+CL:0000787	memory B cell	UBERON:0002094	interventricular septum	3	0.04	2
+CL:0000787	memory B cell	UBERON:0002097	skin of body	3	0.05	1
+CL:0000787	memory B cell	UBERON:0002115	jejunum	3	0.27	3
+CL:0000787	memory B cell	UBERON:0002116	ileum	3	1.09	4
+CL:0000787	memory B cell	UBERON:0002119	left ovary	3	0.01	1
+CL:0000787	memory B cell	UBERON:0002189	outer cortex of kidney	3	0.36	2
+CL:0000787	memory B cell	UBERON:0002194	capsule of lymph node	3	20.79	1
+CL:0000787	memory B cell	UBERON:0004200	kidney pyramid	3	0.01	1
+CL:0000787	memory B cell	UBERON:0004536	lymph vasculature	3	20.89	1
+CL:0000787	memory B cell	UBERON:0004887	left lung hilus	3	0.23	1
+CL:0000787	memory B cell	UBERON:0004888	right lung hilus	3	0.05	1
+CL:0000787	memory B cell	UBERON:0005457	left thymus lobe	3	8.63	2
+CL:0000787	memory B cell	UBERON:0005469	right thymus lobe	3	8.63	2
+CL:0000787	memory B cell	UBERON:0006082	fundus of urinary bladder	3	0.28	2
+CL:0000787	memory B cell	UBERON:0006588	round ligament of liver	3	0.1	1
+CL:0000787	memory B cell	UBERON:0009853	body of uterus	3	0.01	1
+CL:0000787	memory B cell	UBERON:0010373	uncinate process of pancreas	3	0.25	1
+CL:0000787	memory B cell	UBERON:0010396	afferent lymphatic vessel	3	21.22	1
+CL:0000787	memory B cell	UBERON:0010397	efferent lymphatic vessel	3	21.31	1
+CL:0000787	memory B cell	UBERON:0010417	lymph node T cell domain	3	20.91	1
+CL:0000787	memory B cell	UBERON:0010748	lymph node follicle	3	20.72	1
+CL:0000787	memory B cell	UBERON:0013644	duodenal ampulla	3	0.84	2
+CL:0000787	memory B cell	UBERON:0015134	main lactiferous duct	3	0	1
+CL:0000787	memory B cell	UBERON:0016479	capsule of liver	3	0.09	2
+CL:0000787	memory B cell	UBERON:0018140	mammary lobe	3	0.03	1
+CL:0000787	memory B cell	UBERON:0022277	hepatic flexure of colon	3	5.88	2
+CL:0000787	memory B cell	UBERON:0035441	apex of prostate	3	0.11	1
+CL:0000787	memory B cell	UBERON:8410025	transition zone of prostate	3	0.11	1
+CL:0000787	memory B cell	UBERON:8410026	peripheral zone of prostate	3	0.04	1
+CL:0000787	memory B cell	UBERON:8410027	central zone of prostate	3	0.06	1
+CL:0000788	naive B cell	FMA:14517	Neck of pancreas	3	0.01	1
+CL:0000788	naive B cell	FMA:14928	Descending part of duodenum	3	2.13	4
+CL:0000788	naive B cell	FMA:14929	Horizontal part of duodenum	3	1.18	4
+CL:0000788	naive B cell	FMA:14930	Ascending part of duodenum	3	1.04	4
+CL:0000788	naive B cell	FMA:14966	Distal part of ileum	3	3.8	4
+CL:0000788	naive B cell	FMA:17561	Fundus of uterus	3	0	1
+CL:0000788	naive B cell	UBERON:0000002	uterine cervix	3	0.01	1
+CL:0000788	naive B cell	UBERON:0000998	seminal vesicle	3	0.03	1
+CL:0000788	naive B cell	UBERON:0001052	rectum	3	1.7	2
+CL:0000788	naive B cell	UBERON:0001069	head of pancreas	3	0.01	1
+CL:0000788	naive B cell	UBERON:0001150	body of pancreas	3	0.01	1
+CL:0000788	naive B cell	UBERON:0001151	tail of pancreas	3	0.01	1
+CL:0000788	naive B cell	UBERON:0001153	caecum	3	1.32	2
+CL:0000788	naive B cell	UBERON:0001156	ascending colon	3	1.38	4
+CL:0000788	naive B cell	UBERON:0001157	transverse colon	3	1.18	4
+CL:0000788	naive B cell	UBERON:0001158	descending colon	3	1.46	4
+CL:0000788	naive B cell	UBERON:0001159	sigmoid colon	3	4.05	5
+CL:0000788	naive B cell	UBERON:0001222	right ureter	3	1.44	2
+CL:0000788	naive B cell	UBERON:0001223	left ureter	3	2.44	2
+CL:0000788	naive B cell	UBERON:0001228	renal papilla	3	0.89	2
+CL:0000788	naive B cell	UBERON:0001248	hilum of spleen	3	0.32	2
+CL:0000788	naive B cell	UBERON:0001257	trigone of urinary bladder	3	0.99	1
+CL:0000788	naive B cell	UBERON:0001284	renal column	3	0.61	2
+CL:0000788	naive B cell	UBERON:0002007	medulla of lymph node	3	7.66	1
+CL:0000788	naive B cell	UBERON:0002015	kidney capsule	3	0.51	2
+CL:0000788	naive B cell	UBERON:0002078	right cardiac atrium	3	0.07	2
+CL:0000788	naive B cell	UBERON:0002079	left cardiac atrium	3	0.02	2
+CL:0000788	naive B cell	UBERON:0002080	heart right ventricle	3	0.01	2
+CL:0000788	naive B cell	UBERON:0002084	heart left ventricle	3	0.04	2
+CL:0000788	naive B cell	UBERON:0002094	interventricular septum	3	0.03	2
+CL:0000788	naive B cell	UBERON:0002115	jejunum	3	1.84	4
+CL:0000788	naive B cell	UBERON:0002116	ileum	3	1.31	4
+CL:0000788	naive B cell	UBERON:0002118	right ovary	3	0.06	1
+CL:0000788	naive B cell	UBERON:0002119	left ovary	3	0.3	1
+CL:0000788	naive B cell	UBERON:0002189	outer cortex of kidney	3	0.53	2
+CL:0000788	naive B cell	UBERON:0002194	capsule of lymph node	3	7.58	1
+CL:0000788	naive B cell	UBERON:0004200	kidney pyramid	3	0.08	2
+CL:0000788	naive B cell	UBERON:0004536	lymph vasculature	3	7.43	1
+CL:0000788	naive B cell	UBERON:0004887	left lung hilus	3	5.47	1
+CL:0000788	naive B cell	UBERON:0004888	right lung hilus	3	8.44	1
+CL:0000788	naive B cell	UBERON:0005457	left thymus lobe	3	3.55	2
+CL:0000788	naive B cell	UBERON:0005469	right thymus lobe	3	3.55	2
+CL:0000788	naive B cell	UBERON:0006082	fundus of urinary bladder	3	0.64	2
+CL:0000788	naive B cell	UBERON:0006588	round ligament of liver	3	0.67	1
+CL:0000788	naive B cell	UBERON:0008716	hilum of kidney	3	0.54	1
+CL:0000788	naive B cell	UBERON:0009853	body of uterus	3	0.01	1
+CL:0000788	naive B cell	UBERON:0010373	uncinate process of pancreas	3	0.01	1
+CL:0000788	naive B cell	UBERON:0010396	afferent lymphatic vessel	3	4.44	1
+CL:0000788	naive B cell	UBERON:0010397	efferent lymphatic vessel	3	8.05	1
+CL:0000788	naive B cell	UBERON:0010417	lymph node T cell domain	3	7.32	1
+CL:0000788	naive B cell	UBERON:0010748	lymph node follicle	3	7.71	1
+CL:0000788	naive B cell	UBERON:0013644	duodenal ampulla	3	0.35	1
+CL:0000788	naive B cell	UBERON:0016479	capsule of liver	3	1.06	2
+CL:0000788	naive B cell	UBERON:0022277	hepatic flexure of colon	3	2.94	2
+CL:0000788	naive B cell	UBERON:0035441	apex of prostate	3	0.03	1
+CL:0000788	naive B cell	UBERON:7500033	obsolete distal-most point of medial condyle of femur	3	0.03	1
+CL:0000788	naive B cell	UBERON:8410025	transition zone of prostate	3	0.03	1
+CL:0000788	naive B cell	UBERON:8410026	peripheral zone of prostate	3	0.02	1
+CL:0000788	naive B cell	UBERON:8410027	central zone of prostate	3	0.02	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	FMA:14928	Descending part of duodenum	3	0.58	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	FMA:14929	Horizontal part of duodenum	3	0.94	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	FMA:14930	Ascending part of duodenum	3	0.81	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	FMA:14966	Distal part of ileum	3	0.4	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0000002	uterine cervix	3	0	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0000998	seminal vesicle	3	0.13	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001052	rectum	3	0.91	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001153	caecum	3	1.52	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001156	ascending colon	3	0.73	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001157	transverse colon	3	0.58	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001158	descending colon	3	0.21	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001159	sigmoid colon	3	0.64	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001222	right ureter	3	1.95	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001223	left ureter	3	0.74	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001228	renal papilla	3	0.23	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001257	trigone of urinary bladder	3	0.02	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0001284	renal column	3	0.63	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002015	kidney capsule	3	0.4	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002078	right cardiac atrium	3	0.06	4
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002079	left cardiac atrium	3	0.06	4
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002080	heart right ventricle	3	0.04	4
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002084	heart left ventricle	3	0.07	4
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002094	interventricular septum	3	0.04	4
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002097	skin of body	3	6.27	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002115	jejunum	3	0.66	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002116	ileum	3	0.05	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002118	right ovary	3	0.02	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002119	left ovary	3	0.01	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0002189	outer cortex of kidney	3	0.64	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0004200	kidney pyramid	3	0.32	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0004887	left lung hilus	3	6.24	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0004888	right lung hilus	3	9.51	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0005457	left thymus lobe	3	9.89	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0005469	right thymus lobe	3	9.89	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0006082	fundus of urinary bladder	3	0.18	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0006588	round ligament of liver	3	3.08	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0008716	hilum of kidney	3	0.32	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0013644	duodenal ampulla	3	0.03	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0013760	external cervical os	3	0.01	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0015134	main lactiferous duct	3	0.01	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0016479	capsule of liver	3	3.05	2
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0018140	mammary lobe	3	0.24	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0022277	hepatic flexure of colon	3	0.36	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:0035441	apex of prostate	3	0.13	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:8410025	transition zone of prostate	3	0.13	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:8410026	peripheral zone of prostate	3	0.05	1
+CL:0000792	CD4-positive, CD25-positive, alpha-beta regulatory T cell	UBERON:8410027	central zone of prostate	3	0.08	1
+CL:0000798	gamma-delta T cell	FMA:14928	Descending part of duodenum	2	1.94	2
+CL:0000798	gamma-delta T cell	FMA:14929	Horizontal part of duodenum	2	2.38	2
+CL:0000798	gamma-delta T cell	FMA:14930	Ascending part of duodenum	2	2.35	2
+CL:0000798	gamma-delta T cell	FMA:14966	Distal part of ileum	2	1.69	2
+CL:0000798	gamma-delta T cell	UBERON:0000998	seminal vesicle	2	0.09	1
+CL:0000798	gamma-delta T cell	UBERON:0001052	rectum	2	3.08	2
+CL:0000798	gamma-delta T cell	UBERON:0001153	caecum	2	1.4	1
+CL:0000798	gamma-delta T cell	UBERON:0001156	ascending colon	2	1.92	2
+CL:0000798	gamma-delta T cell	UBERON:0001157	transverse colon	2	1.18	2
+CL:0000798	gamma-delta T cell	UBERON:0001158	descending colon	2	1.47	2
+CL:0000798	gamma-delta T cell	UBERON:0001159	sigmoid colon	2	1.59	3
+CL:0000798	gamma-delta T cell	UBERON:0001284	renal column	2	0.01	1
+CL:0000798	gamma-delta T cell	UBERON:0002015	kidney capsule	2	0	1
+CL:0000798	gamma-delta T cell	UBERON:0002078	right cardiac atrium	2	0	1
+CL:0000798	gamma-delta T cell	UBERON:0002079	left cardiac atrium	2	0	1
+CL:0000798	gamma-delta T cell	UBERON:0002080	heart right ventricle	2	0	3
+CL:0000798	gamma-delta T cell	UBERON:0002084	heart left ventricle	2	0	3
+CL:0000798	gamma-delta T cell	UBERON:0002094	interventricular septum	2	0	3
+CL:0000798	gamma-delta T cell	UBERON:0002115	jejunum	2	3.7	2
+CL:0000798	gamma-delta T cell	UBERON:0002116	ileum	2	3.07	2
+CL:0000798	gamma-delta T cell	UBERON:0002189	outer cortex of kidney	2	0	1
+CL:0000798	gamma-delta T cell	UBERON:0004200	kidney pyramid	2	0	2
+CL:0000798	gamma-delta T cell	UBERON:0005457	left thymus lobe	2	0.06	2
+CL:0000798	gamma-delta T cell	UBERON:0005469	right thymus lobe	2	0.06	2
+CL:0000798	gamma-delta T cell	UBERON:0013644	duodenal ampulla	2	1.42	1
+CL:0000798	gamma-delta T cell	UBERON:0022277	hepatic flexure of colon	2	9.23	1
+CL:0000798	gamma-delta T cell	UBERON:0035441	apex of prostate	2	0.09	1
+CL:0000798	gamma-delta T cell	UBERON:8410025	transition zone of prostate	2	0.09	1
+CL:0000798	gamma-delta T cell	UBERON:8410026	peripheral zone of prostate	2	0.01	1
+CL:0000798	gamma-delta T cell	UBERON:8410027	central zone of prostate	2	0.04	1
+CL:0000813	memory T cell	FMA:14517	Neck of pancreas	3	0.13	1
+CL:0000813	memory T cell	UBERON:0000998	seminal vesicle	3	2.6	1
+CL:0000813	memory T cell	UBERON:0001069	head of pancreas	3	0.13	1
+CL:0000813	memory T cell	UBERON:0001150	body of pancreas	3	0.13	1
+CL:0000813	memory T cell	UBERON:0001151	tail of pancreas	3	0.13	1
+CL:0000813	memory T cell	UBERON:0001284	renal column	3	0.19	1
+CL:0000813	memory T cell	UBERON:0002015	kidney capsule	3	0.01	1
+CL:0000813	memory T cell	UBERON:0002078	right cardiac atrium	3	0.73	2
+CL:0000813	memory T cell	UBERON:0002079	left cardiac atrium	3	0.53	2
+CL:0000813	memory T cell	UBERON:0002080	heart right ventricle	3	0.39	2
+CL:0000813	memory T cell	UBERON:0002084	heart left ventricle	3	0.29	2
+CL:0000813	memory T cell	UBERON:0002094	interventricular septum	3	0.26	2
+CL:0000813	memory T cell	UBERON:0002097	skin of body	3	0.75	2
+CL:0000813	memory T cell	UBERON:0002118	right ovary	3	0	1
+CL:0000813	memory T cell	UBERON:0002189	outer cortex of kidney	3	0.09	1
+CL:0000813	memory T cell	UBERON:0004200	kidney pyramid	3	0	1
+CL:0000813	memory T cell	UBERON:0005457	left thymus lobe	3	0.09	2
+CL:0000813	memory T cell	UBERON:0005469	right thymus lobe	3	0.09	2
+CL:0000813	memory T cell	UBERON:0006588	round ligament of liver	3	0.01	1
+CL:0000813	memory T cell	UBERON:0010373	uncinate process of pancreas	3	0.13	1
+CL:0000813	memory T cell	UBERON:0015134	main lactiferous duct	3	0	1
+CL:0000813	memory T cell	UBERON:0016479	capsule of liver	3	0.01	2
+CL:0000813	memory T cell	UBERON:0018140	mammary lobe	3	0.02	1
+CL:0000813	memory T cell	UBERON:0035441	apex of prostate	3	2.6	1
+CL:0000813	memory T cell	UBERON:8410025	transition zone of prostate	3	2.6	1
+CL:0000813	memory T cell	UBERON:8410026	peripheral zone of prostate	3	0.34	1
+CL:0000813	memory T cell	UBERON:8410027	central zone of prostate	3	1.05	1
+CL:0000816	immature B cell	FMA:14928	Descending part of duodenum	3	0.01	2
+CL:0000816	immature B cell	FMA:14929	Horizontal part of duodenum	3	0	1
+CL:0000816	immature B cell	FMA:14930	Ascending part of duodenum	3	0	1
+CL:0000816	immature B cell	FMA:14966	Distal part of ileum	3	0.02	2
+CL:0000816	immature B cell	UBERON:0001052	rectum	3	0.01	1
+CL:0000816	immature B cell	UBERON:0001153	caecum	3	0.02	1
+CL:0000816	immature B cell	UBERON:0001156	ascending colon	3	0.02	2
+CL:0000816	immature B cell	UBERON:0001157	transverse colon	3	0.03	2
+CL:0000816	immature B cell	UBERON:0001158	descending colon	3	0.02	2
+CL:0000816	immature B cell	UBERON:0001159	sigmoid colon	3	0.01	2
+CL:0000816	immature B cell	UBERON:0002115	jejunum	3	0.02	2
+CL:0000816	immature B cell	UBERON:0002116	ileum	3	0.01	1
+CL:0000816	immature B cell	UBERON:0022277	hepatic flexure of colon	3	0.02	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	FMA:14517	Neck of pancreas	3	0.03	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	FMA:14928	Descending part of duodenum	3	0.67	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	FMA:14929	Horizontal part of duodenum	3	1.44	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	FMA:14930	Ascending part of duodenum	3	1.24	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	FMA:14966	Distal part of ileum	3	1.61	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	FMA:17561	Fundus of uterus	3	0.08	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0000002	uterine cervix	3	0.06	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0000998	seminal vesicle	3	0.16	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001052	rectum	3	1.29	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001069	head of pancreas	3	0.03	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001150	body of pancreas	3	0.03	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001151	tail of pancreas	3	0.03	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001153	caecum	3	1.52	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001156	ascending colon	3	1.24	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001157	transverse colon	3	2.99	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001158	descending colon	3	2.21	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001159	sigmoid colon	3	2.1	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001222	right ureter	3	1.18	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001223	left ureter	3	3.35	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001228	renal papilla	3	0.98	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001248	hilum of spleen	3	15.79	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001257	trigone of urinary bladder	3	0.53	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0001284	renal column	3	1.34	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002007	medulla of lymph node	3	8.16	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002015	kidney capsule	3	1.78	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002078	right cardiac atrium	3	0.47	4
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002079	left cardiac atrium	3	0.57	4
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002080	heart right ventricle	3	0.26	4
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002084	heart left ventricle	3	0.24	4
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002094	interventricular septum	3	0.34	4
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002097	skin of body	3	1.87	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002115	jejunum	3	2.45	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002116	ileum	3	0.09	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002118	right ovary	3	1.04	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002119	left ovary	3	0.71	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002189	outer cortex of kidney	3	5.41	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0002194	capsule of lymph node	3	8.14	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0004200	kidney pyramid	3	4.19	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0004536	lymph vasculature	3	8.14	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0004887	left lung hilus	3	0.27	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0004888	right lung hilus	3	0.55	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0005457	left thymus lobe	3	7.25	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0005469	right thymus lobe	3	7.25	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0006082	fundus of urinary bladder	3	0.95	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0006588	round ligament of liver	3	1.89	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0008716	hilum of kidney	3	1.72	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0009853	body of uterus	3	0.23	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0010373	uncinate process of pancreas	3	0.03	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0010396	afferent lymphatic vessel	3	7.59	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0010397	efferent lymphatic vessel	3	7.82	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0010417	lymph node T cell domain	3	8.12	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0010748	lymph node follicle	3	8.17	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0013644	duodenal ampulla	3	0.02	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0013760	external cervical os	3	0.09	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0015134	main lactiferous duct	3	0.07	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0016479	capsule of liver	3	1.84	2
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0018140	mammary lobe	3	1.15	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0022277	hepatic flexure of colon	3	0.89	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:0035441	apex of prostate	3	0.16	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:7500033	obsolete distal-most point of medial condyle of femur	3	2.82	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:8410025	transition zone of prostate	3	0.16	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:8410026	peripheral zone of prostate	3	0.84	1
+CL:0000895	naive thymus-derived CD4-positive, alpha-beta T cell	UBERON:8410027	central zone of prostate	3	0.62	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	FMA:14517	Neck of pancreas	3	0.37	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	FMA:14928	Descending part of duodenum	3	0.03	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	FMA:14929	Horizontal part of duodenum	3	0.09	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	FMA:14930	Ascending part of duodenum	3	0.1	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	FMA:14966	Distal part of ileum	3	0.06	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0000002	uterine cervix	3	0.01	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0000998	seminal vesicle	3	5.7	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001052	rectum	3	0.58	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001069	head of pancreas	3	0.37	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001150	body of pancreas	3	0.37	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001151	tail of pancreas	3	0.37	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001153	caecum	3	0.05	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001156	ascending colon	3	0.1	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001157	transverse colon	3	0.11	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001158	descending colon	3	0.08	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001159	sigmoid colon	3	0.3	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001222	right ureter	3	0.08	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001223	left ureter	3	1.51	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001228	renal papilla	3	1.19	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001248	hilum of spleen	3	4.19	3
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001257	trigone of urinary bladder	3	3.3	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0001284	renal column	3	1.39	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002015	kidney capsule	3	0.48	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002078	right cardiac atrium	3	0.43	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002079	left cardiac atrium	3	0.56	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002080	heart right ventricle	3	0.25	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002084	heart left ventricle	3	0.23	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002094	interventricular septum	3	0.24	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002097	skin of body	3	2.78	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002115	jejunum	3	0.01	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002116	ileum	3	0.42	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002118	right ovary	3	1.11	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002119	left ovary	3	0.69	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0002189	outer cortex of kidney	3	0.83	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0004200	kidney pyramid	3	0.55	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0004887	left lung hilus	3	0.04	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0004888	right lung hilus	3	0.4	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0005457	left thymus lobe	3	0.69	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0005469	right thymus lobe	3	0.69	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0006082	fundus of urinary bladder	3	3.52	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0006588	round ligament of liver	3	0.24	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0008716	hilum of kidney	3	1.94	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0010373	uncinate process of pancreas	3	0.37	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0013644	duodenal ampulla	3	0.1	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0013760	external cervical os	3	0	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0015134	main lactiferous duct	3	0.03	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0016479	capsule of liver	3	0.14	2
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0018140	mammary lobe	3	0.51	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0022277	hepatic flexure of colon	3	0.28	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:0035441	apex of prostate	3	5.7	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:7500033	obsolete distal-most point of medial condyle of femur	3	6.27	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:8410025	transition zone of prostate	3	5.7	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:8410026	peripheral zone of prostate	3	2.01	1
+CL:0000897	CD4-positive, alpha-beta memory T cell	UBERON:8410027	central zone of prostate	3	3.17	1
+CL:0000898	naive T cell	FMA:14517	Neck of pancreas	3	0.19	1
+CL:0000898	naive T cell	FMA:17561	Fundus of uterus	3	0	1
+CL:0000898	naive T cell	UBERON:0000998	seminal vesicle	3	0.57	1
+CL:0000898	naive T cell	UBERON:0001069	head of pancreas	3	0.19	1
+CL:0000898	naive T cell	UBERON:0001150	body of pancreas	3	0.19	1
+CL:0000898	naive T cell	UBERON:0001151	tail of pancreas	3	0.19	1
+CL:0000898	naive T cell	UBERON:0001159	sigmoid colon	3	0.13	1
+CL:0000898	naive T cell	UBERON:0001228	renal papilla	3	0.1	1
+CL:0000898	naive T cell	UBERON:0001284	renal column	3	0.18	1
+CL:0000898	naive T cell	UBERON:0002015	kidney capsule	3	0.01	1
+CL:0000898	naive T cell	UBERON:0002078	right cardiac atrium	3	0.08	2
+CL:0000898	naive T cell	UBERON:0002079	left cardiac atrium	3	0.06	2
+CL:0000898	naive T cell	UBERON:0002080	heart right ventricle	3	0.03	2
+CL:0000898	naive T cell	UBERON:0002084	heart left ventricle	3	0.02	2
+CL:0000898	naive T cell	UBERON:0002094	interventricular septum	3	0.01	2
+CL:0000898	naive T cell	UBERON:0002097	skin of body	3	0.04	1
+CL:0000898	naive T cell	UBERON:0002115	jejunum	3	0.04	1
+CL:0000898	naive T cell	UBERON:0002118	right ovary	3	0	1
+CL:0000898	naive T cell	UBERON:0002119	left ovary	3	0.01	1
+CL:0000898	naive T cell	UBERON:0002189	outer cortex of kidney	3	0.06	2
+CL:0000898	naive T cell	UBERON:0004200	kidney pyramid	3	0.03	2
+CL:0000898	naive T cell	UBERON:0004887	left lung hilus	3	0.04	1
+CL:0000898	naive T cell	UBERON:0005457	left thymus lobe	3	0.05	2
+CL:0000898	naive T cell	UBERON:0005469	right thymus lobe	3	0.05	2
+CL:0000898	naive T cell	UBERON:0006082	fundus of urinary bladder	3	0.04	2
+CL:0000898	naive T cell	UBERON:0009853	body of uterus	3	0.02	1
+CL:0000898	naive T cell	UBERON:0010373	uncinate process of pancreas	3	0.19	1
+CL:0000898	naive T cell	UBERON:0015134	main lactiferous duct	3	0.01	1
+CL:0000898	naive T cell	UBERON:0018140	mammary lobe	3	0.13	1
+CL:0000898	naive T cell	UBERON:0035441	apex of prostate	3	0.57	1
+CL:0000898	naive T cell	UBERON:8410025	transition zone of prostate	3	0.57	1
+CL:0000898	naive T cell	UBERON:8410026	peripheral zone of prostate	3	0.08	1
+CL:0000898	naive T cell	UBERON:8410027	central zone of prostate	3	0.23	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	FMA:14517	Neck of pancreas	3	7.66	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	FMA:14928	Descending part of duodenum	3	2.94	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	FMA:14929	Horizontal part of duodenum	3	4.25	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	FMA:14930	Ascending part of duodenum	3	3.86	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	FMA:14966	Distal part of ileum	3	1.3	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	FMA:17561	Fundus of uterus	3	0.03	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0000002	uterine cervix	3	0.02	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0000998	seminal vesicle	3	6.26	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001052	rectum	3	4.83	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001069	head of pancreas	3	7.66	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001150	body of pancreas	3	7.66	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001151	tail of pancreas	3	7.66	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001153	caecum	3	0.75	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001156	ascending colon	3	1.54	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001157	transverse colon	3	0.33	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001158	descending colon	3	0.51	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001159	sigmoid colon	3	1.61	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001222	right ureter	3	1.5	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001223	left ureter	3	0.76	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001228	renal papilla	3	0.44	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001248	hilum of spleen	3	5.96	3
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001257	trigone of urinary bladder	3	0.18	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0001284	renal column	3	2.27	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002015	kidney capsule	3	1.42	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002078	right cardiac atrium	3	0.21	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002079	left cardiac atrium	3	0.18	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002080	heart right ventricle	3	0.17	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002084	heart left ventricle	3	0.15	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002094	interventricular septum	3	0.18	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002097	skin of body	3	3.83	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002115	jejunum	3	3.54	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002116	ileum	3	5.55	4
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002118	right ovary	3	0.04	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002119	left ovary	3	0.05	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0002189	outer cortex of kidney	3	1.27	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0004200	kidney pyramid	3	0.39	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0004887	left lung hilus	3	3.68	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0004888	right lung hilus	3	1.03	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0005457	left thymus lobe	3	1.03	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0005469	right thymus lobe	3	1.03	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0006082	fundus of urinary bladder	3	1.18	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0006588	round ligament of liver	3	2.65	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0008716	hilum of kidney	3	3.55	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0010373	uncinate process of pancreas	3	7.66	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0013644	duodenal ampulla	3	3.21	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0013760	external cervical os	3	0.01	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0015134	main lactiferous duct	3	0.37	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0016479	capsule of liver	3	4.55	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0018140	mammary lobe	3	6.17	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0022277	hepatic flexure of colon	3	6.51	2
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:0035441	apex of prostate	3	6.26	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:8410025	transition zone of prostate	3	6.26	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:8410026	peripheral zone of prostate	3	0.85	1
+CL:0000909	CD8-positive, alpha-beta memory T cell	UBERON:8410027	central zone of prostate	3	2.55	1
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	UBERON:0001159	sigmoid colon	2	2.6	1
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	UBERON:0002078	right cardiac atrium	2	0.2	2
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	UBERON:0002079	left cardiac atrium	2	0.26	2
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	UBERON:0002080	heart right ventricle	2	0.15	2
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	UBERON:0002084	heart left ventricle	2	0.06	2
+CL:0000913	effector memory CD8-positive, alpha-beta T cell	UBERON:0002094	interventricular septum	2	0.09	2
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0002007	medulla of lymph node	2	2.95	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0002194	capsule of lymph node	2	2.95	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0004536	lymph vasculature	2	2.92	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0004887	left lung hilus	2	0.07	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0004888	right lung hilus	2	0.03	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0010396	afferent lymphatic vessel	2	2.65	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0010397	efferent lymphatic vessel	2	3.44	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0010417	lymph node T cell domain	2	2.91	1
+CL:0001044	effector CD4-positive, alpha-beta T cell	UBERON:0010748	lymph node follicle	2	2.96	1
+CL:0001050	effector CD8-positive, alpha-beta T cell	UBERON:0002078	right cardiac atrium	1	0.68	2
+CL:0001050	effector CD8-positive, alpha-beta T cell	UBERON:0002079	left cardiac atrium	1	0.73	2
+CL:0001050	effector CD8-positive, alpha-beta T cell	UBERON:0002080	heart right ventricle	1	0.15	2
+CL:0001050	effector CD8-positive, alpha-beta T cell	UBERON:0002084	heart left ventricle	1	0.05	2
+CL:0001050	effector CD8-positive, alpha-beta T cell	UBERON:0002094	interventricular septum	1	0.18	2
+CL:0001050	effector CD8-positive, alpha-beta T cell	UBERON:0004887	left lung hilus	1	0.32	1
+CL:0001050	effector CD8-positive, alpha-beta T cell	UBERON:0004888	right lung hilus	1	0.36	1

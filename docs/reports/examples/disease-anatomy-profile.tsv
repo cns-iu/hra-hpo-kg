@@ -1,0 +1,42 @@
+phenotype	phenotype_label	link	target	target_label	in_hra
+HP:0000124	Renal tubular dysfunction	3D organ	HRA:ref-organ/kidney-female-left/v1.3#primary	Spatial entity of female left kidney	true
+HP:0000124	Renal tubular dysfunction	3D organ	HRA:ref-organ/kidney-female-right/v1.3#primary	Spatial entity of female right kidney	true
+HP:0000124	Renal tubular dysfunction	3D organ	HRA:ref-organ/kidney-male-left/v1.3#primary	Spatial entity of male left kidney	true
+HP:0000124	Renal tubular dysfunction	3D organ	HRA:ref-organ/kidney-male-right/v1.3#primary	Spatial entity of male right kidney	true
+HP:0000124	Renal tubular dysfunction	mapping	UBERON:0001231	nephron tubule	true
+HP:0000488	Retinopathy	3D organ	HRA:ref-organ/eye-female-left/v1.3#primary	Spatial entity of female left eye	true
+HP:0000488	Retinopathy	3D organ	HRA:ref-organ/eye-female-right/v1.3#primary	Spatial entity of female right eye	true
+HP:0000488	Retinopathy	3D organ	HRA:ref-organ/eye-male-left/v1.3#primary	Spatial entity of male left eye	true
+HP:0000488	Retinopathy	3D organ	HRA:ref-organ/eye-male-right/v1.3#primary	Spatial entity of male right eye	true
+HP:0000488	Retinopathy	mapping	UBERON:0000966	retina	true
+HP:0001252	Hypotonia	mapping	UBERON:0001630	muscle organ	false
+HP:0001488	Bilateral ptosis	3D organ	HRA:ref-organ/eye-female-left/v1.3#primary	Spatial entity of female left eye	true
+HP:0001488	Bilateral ptosis	3D organ	HRA:ref-organ/eye-female-right/v1.3#primary	Spatial entity of female right eye	true
+HP:0001488	Bilateral ptosis	3D organ	HRA:ref-organ/eye-male-left/v1.3#primary	Spatial entity of male left eye	true
+HP:0001488	Bilateral ptosis	3D organ	HRA:ref-organ/eye-male-right/v1.3#primary	Spatial entity of male right eye	true
+HP:0001627	Abnormal heart morphology	3D organ	HRA:ref-organ/heart-female/v1.3#primary	Spatial entity of female heart	true
+HP:0001627	Abnormal heart morphology	3D organ	HRA:ref-organ/heart-male/v1.3#primary	Spatial entity of male heart	true
+HP:0001627	Abnormal heart morphology	mapping	UBERON:0000948	heart	true
+HP:0001824	Weight loss	mapping	UBERON:0000468	multicellular organism	false
+HP:0002594	Pancreatic hypoplasia	2D FTU	HRA:2d-ftu/pancreas-endocrine-pancreas#primary	An illustration of pancreas endocrine pancreas	true
+HP:0002594	Pancreatic hypoplasia	2D FTU	HRA:2d-ftu/pancreas-exocrine-pancreas#primary	An illustration of pancreas exocrine pancreas	true
+HP:0002594	Pancreatic hypoplasia	3D organ	HRA:ref-organ/pancreas-female/v1.3#primary	Spatial entity of female pancreas	true
+HP:0002594	Pancreatic hypoplasia	3D organ	HRA:ref-organ/pancreas-male/v1.3#primary	Spatial entity of male pancreas	true
+HP:0002594	Pancreatic hypoplasia	mapping	UBERON:0001264	pancreas	true
+HP:0002714	Downturned corners of mouth	2D FTU	HRA:2d-ftu/mouth-gingival-attachment#primary	An illustration of mouth gingival attachment	true
+HP:0002714	Downturned corners of mouth	2D FTU	HRA:2d-ftu/mouth-parotid-gland#primary	An illustration of mouth parotid gland	true
+HP:0002714	Downturned corners of mouth	2D FTU	HRA:2d-ftu/mouth-sublingual-gland#primary	An illustration of mouth sublingual gland	true
+HP:0002714	Downturned corners of mouth	2D FTU	HRA:2d-ftu/mouth-submandibular-gland#primary	An illustration of mouth submandibular gland	true
+HP:0002714	Downturned corners of mouth	3D organ	HRA:ref-organ/mouth-female/v1.0#primary	Spatial entity of female mouth	true
+HP:0002714	Downturned corners of mouth	3D organ	HRA:ref-organ/mouth-male/v1.0#primary	Spatial entity of male mouth	true
+HP:0002714	Downturned corners of mouth	mapping	UBERON:0000165	mouth	true
+HP:0002919	Ketonuria	mapping	UBERON:0001088	urine	false
+HP:0003074	Hyperglycemia	mapping	UBERON:0000178	blood	true
+HP:0003076	Glycosuria	mapping	UBERON:0001088	urine	false
+HP:0005487	Prominent metopic ridge	mapping	UBERON:0002490	frontal suture	false
+HP:0005750	Lower-limb joint contracture	mapping	UBERON:0010709	pelvic complex	false
+HP:0006274	Reduced pancreatic beta cells	2D FTU	HRA:2d-ftu/pancreas-endocrine-pancreas#primary	An illustration of pancreas endocrine pancreas	true
+HP:0006274	Reduced pancreatic beta cells	3D organ	HRA:ref-organ/pancreas-female/v1.3#primary	Spatial entity of female pancreas	true
+HP:0006274	Reduced pancreatic beta cells	3D organ	HRA:ref-organ/pancreas-male/v1.3#primary	Spatial entity of male pancreas	true
+HP:0006274	Reduced pancreatic beta cells	mapping	CL:0000169	type B pancreatic cell	true
+HP:0010935	Abnormality of the upper urinary tract	mapping	UBERON:0011143	upper urinary tract	true

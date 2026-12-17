@@ -1,0 +1,44 @@
+symbol	cell_type_label	phenotypes	phenotype_labels
+CD19	B cell	2	Decreased class-switched memory B cell proportion|Abnormal total B cell count
+CD19	class switched memory B cell	1	Decreased class-switched memory B cell proportion
+CD247	T cell	2	Decreased mitogen-induced T-cell proliferation|Decreased total T cell count
+CD27	T cell	1	Decreased mitogen-induced T-cell proliferation
+CD3D	T cell	2	Decreased mitogen-induced T-cell proliferation|Decreased total T cell count
+CD3D	natural killer cell	1	Abnormal natural killer cell morphology
+CD3E	CD4-positive, alpha-beta T cell	1	Decreased total CD4+ T cell proportion
+CD3E	T cell	4	Decreased total CD4+ T cell proportion|Decreased mitogen-induced T-cell proliferation|Abnormal T cell proliferation|Decreased total T cell count
+CD3E	natural killer cell	1	Reduced total natural killer cell count
+CD3G	T cell	2	Decreased total CD8+ T cell proportion|Decreased total T cell count
+CD4	CD4-positive, alpha-beta T cell	1	Decreased total CD4+ T cell proportion
+CD4	T cell	2	Decreased total CD4+ T cell proportion|Abnormal T cell morphology
+CD40LG	T cell	1	Decreased T cell activation
+CD40LG	natural killer cell	1	Reduced total natural killer cell count
+CD79A	B cell	1	Absent circulating B cells
+CD8A	CD8-positive, alpha-beta T cell	1	Absence of CD8+ T cells
+CSF3R	neutrophil	2	Increased total neutrophil count|Decreased total neutrophil count
+ELANE	neutrophil	2	Cyclically decreased total neutrophil count|Decreased total neutrophil count
+FCGR3A	natural killer cell	2	Reduced total natural killer cell count|Abnormal natural killer cell physiology
+FCGR3B	neutrophil	1	Pyuria
+FOXP3	T cell	1	Decreased double-negative T cell number
+GP1BA	megakaryocyte	1	Abnormal megakaryocyte morphology
+GP1BA	platelet	8	Platelet anisocytosis|Impaired collagen-related peptide-induced platelet aggregation|Decreased platelet glycoprotein Ib-IX-V|Increased mean platelet volume|Impaired ristocetin-induced platelet aggregation|Impaired ADP-induced platelet aggregation|Giant platelets|Thrombocytopenia
+GP9	megakaryocyte	1	Abnormal megakaryocyte morphology
+GP9	platelet	4	Decreased platelet glycoprotein Ib-IX-V|Impaired ristocetin-induced platelet aggregation|Giant platelets|Thrombocytopenia
+IGHM	B cell	1	Decreased total B cell count
+IL7R	T cell	4	Decreased total CD4+ T cell proportion|Decreased mitogen-induced T-cell proliferation|Decreased total CD8+ T cell proportion|Decreased total T cell count
+INS	type B pancreatic cell	1	Reduced pancreatic beta cells
+ITGA2B	platelet	15	Platelet anisocytosis|Impaired collagen-related peptide-induced platelet aggregation|Impaired thromboxane A2 agonist-induced platelet aggregation|Increased mean platelet volume|Abnormal platelet count|Impaired thrombin-induced platelet aggregation|Impaired ristocetin-induced platelet aggregation|Impaired arachidonic acid-induced platelet aggregation|Impaired collagen-induced platelet aggregation|Impaired epinephrine-induced platelet aggregation|Impaired ADP-induced platelet aggregation|Impaired platelet aggregation|Decreased platelet glycoprotein IIb-IIIa|Giant platelets|Thrombocytopenia
+ITGAM	neutrophil	1	Pyuria
+KIT	mast cell	1	Abnormal mast cell morphology
+LAT	gamma-delta T cell	1	Increased gamma-delta T cell proportion
+MPO	neutrophil	1	Diminished neutrophil myeloperoxidase activity
+MS4A1	B cell	1	Abnormal total B cell count
+PDX1	type B pancreatic cell	1	Reduced pancreatic beta cells
+PDYN	neuron	1	Neuronal loss in central nervous system
+PRF1	natural killer cell	1	Abnormal natural killer cell physiology
+PRPH	motor neuron	2	Motor neuron atrophy|Degeneration of anterior horn cells
+PTPRC	B cell	2	Decreased total B cell count|Increased total B cell count
+PTPRC	T cell	2	Impaired phytohemagglutinin-induced T lymphocyte transformation|Decreased total T cell count
+PTPRC	leukocyte	1	Pancytopenia
+PTPRC	lymphocyte	1	Decreased total lymphocyte count
+PTPRC	natural killer cell	1	Reduced total natural killer cell count

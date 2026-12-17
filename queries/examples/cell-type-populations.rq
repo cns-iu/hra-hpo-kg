@@ -1,0 +1,30 @@
+#+ summary: For cell types that phenotypes are mapped to, their share of cells in HRA anatomical structures (HRApop atlas-level summaries, mean over annotation tools and sexes)
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+PREFIX MONDO: <http://purl.obolibrary.org/obo/MONDO_>
+PREFIX HGNC: <http://identifiers.org/hgnc/>
+PREFIX NCBIGene: <http://identifiers.org/ncbigene/>
+
+SELECT ?cell_type ?cell_type_label ?structure ?structure_label (COUNT(DISTINCT ?phenotype) AS ?phenotypes)
+  (ROUND(10000 * AVG(?fraction)) / 100 AS ?mean_percent_of_cells) (COUNT(DISTINCT ?population) AS ?summaries)
+WHERE {
+  ?mapping biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ;
+           rdf:subject ?phenotype ;
+           rdf:object ?cell_type .
+  ?population rdf:subject ?structure ;
+              rdf:predicate biolink:has_part ;
+              rdf:object ?cell_type ;
+              hpokg:cell_source_type "anatomical_structure" ;
+              hpokg:percentage_of_total ?fraction .
+  ?cell_type rdfs:label ?cell_type_label .
+  ?structure rdfs:label ?structure_label .
+}
+GROUP BY ?cell_type ?cell_type_label ?structure ?structure_label
+ORDER BY DESC(?mean_percent_of_cells)

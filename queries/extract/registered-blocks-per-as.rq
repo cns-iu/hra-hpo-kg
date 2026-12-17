@@ -1,0 +1,21 @@
+# How much registered experimental data exists per anatomical structure: the number of tissue blocks (and their
+# datasets) in all HRA dataset graphs whose 3D registration collides with the structure.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?anatomical_structure (COUNT(DISTINCT ?block) AS ?block_count) (COUNT(DISTINCT ?dataset) AS ?dataset_count)
+FROM <https://purl.humanatlas.io/collection/ds-graphs>
+WHERE {
+  ?block ccf:has_registration_location/ccf:collides_with ?collides_with .
+  # Some registrations use obo:FMA_<n> instead of the HRA's FMA IRIs, and some point at the bare ccf: namespace.
+  BIND(IF(STRSTARTS(STR(?collides_with), "http://purl.obolibrary.org/obo/FMA_"),
+          IRI(CONCAT("http://purl.org/sig/ont/fma/fma", STRAFTER(STR(?collides_with), "_"))),
+          ?collides_with) AS ?anatomical_structure)
+  FILTER(?collides_with != ccf:)
+  OPTIONAL {
+    { ?block ccf:generates_dataset ?dataset }
+    UNION
+    { ?block ccf:subdivided_into_sections/ccf:generates_dataset ?dataset }
+  }
+}
+GROUP BY ?anatomical_structure

@@ -1,0 +1,17 @@
+# HRA ASCT+B terms: every anatomical structure (AS), cell type (CT) and biomarker (BM) in the HRA collection,
+# with its ontology label, HRA preferred label and definition. One row per term and ASCT+B type.
+PREFIX ccf: <http://purl.org/ccf/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
+
+SELECT DISTINCT ?term ?asctb_type ?label ?pref_label ?definition
+FROM <https://purl.humanatlas.io/collection/hra>
+WHERE {
+  ?term ccf:ccf_asctb_type ?asctb_type .
+  OPTIONAL { ?term rdfs:label ?label }
+  OPTIONAL { ?term ccf:ccf_pref_label ?pref_label }
+  OPTIONAL { ?term IAO:0000115 ?definition }
+}

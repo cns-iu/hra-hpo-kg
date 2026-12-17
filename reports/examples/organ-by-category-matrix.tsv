@@ -1,0 +1,210 @@
+organ	category_label	phenotypes
+adipose	Abnormality of head or neck	7
+adipose	Abnormality of the breast	1
+adipose	Abnormality of the digestive system	1
+adipose	Abnormality of the genitourinary system	1
+adipose	Abnormality of the immune system	1
+adipose	Abnormality of the integument	14
+adipose	Abnormality of the musculoskeletal system	66
+adipose	Abnormality of the nervous system	10
+adipose	Neoplasm	27
+blood-vasculature	Abnormality of blood and blood-forming tissues	40
+blood-vasculature	Abnormality of head or neck	75
+blood-vasculature	Abnormality of limbs	2
+blood-vasculature	Abnormality of metabolism/homeostasis	1
+blood-vasculature	Abnormality of prenatal development or birth	11
+blood-vasculature	Abnormality of the cardiovascular system	848
+blood-vasculature	Abnormality of the digestive system	61
+blood-vasculature	Abnormality of the ear	1
+blood-vasculature	Abnormality of the endocrine system	13
+blood-vasculature	Abnormality of the eye	67
+blood-vasculature	Abnormality of the genitourinary system	9
+blood-vasculature	Abnormality of the immune system	119
+blood-vasculature	Abnormality of the integument	87
+blood-vasculature	Abnormality of the musculoskeletal system	26
+blood-vasculature	Abnormality of the nervous system	68
+blood-vasculature	Abnormality of the respiratory system	78
+blood-vasculature	Abnormality of the thoracic cavity	1
+blood-vasculature	Neoplasm	50
+brain	Abnormality of blood and blood-forming tissues	27
+brain	Abnormality of head or neck	7
+brain	Abnormality of metabolism/homeostasis	2
+brain	Abnormality of prenatal development or birth	13
+brain	Abnormality of the cardiovascular system	65
+brain	Abnormality of the endocrine system	65
+brain	Abnormality of the eye	1
+brain	Abnormality of the immune system	1
+brain	Abnormality of the integument	1
+brain	Abnormality of the musculoskeletal system	26
+brain	Abnormality of the nervous system	570
+brain	Neoplasm	34
+epiploic-appendage-of-transverse-colon	Abnormality of the digestive system	73
+epiploic-appendage-of-transverse-colon	Abnormality of the genitourinary system	9
+epiploic-appendage-of-transverse-colon	Abnormality of the immune system	19
+epiploic-appendage-of-transverse-colon	Abnormality of the nervous system	4
+epiploic-appendage-of-transverse-colon	Neoplasm	14
+eye	Abnormality of blood and blood-forming tissues	17
+eye	Abnormality of head or neck	44
+eye	Abnormality of metabolism/homeostasis	2
+eye	Abnormality of the cardiovascular system	82
+eye	Abnormality of the eye	1225
+eye	Abnormality of the immune system	36
+eye	Abnormality of the integument	3
+eye	Abnormality of the musculoskeletal system	6
+eye	Abnormality of the nervous system	29
+eye	Constitutional symptom	3
+eye	Neoplasm	18
+fallopian-tube	Abnormality of the genitourinary system	10
+heart	Abnormal cellular phenotype	13
+heart	Abnormality of blood and blood-forming tissues	1
+heart	Abnormality of metabolism/homeostasis	3
+heart	Abnormality of the cardiovascular system	355
+heart	Abnormality of the genitourinary system	1
+heart	Abnormality of the immune system	16
+heart	Abnormality of the musculoskeletal system	10
+heart	Growth abnormality	2
+heart	Neoplasm	8
+intervertebral-disk	Abnormality of the musculoskeletal system	8
+kidney	Abnormality of metabolism/homeostasis	15
+kidney	Abnormality of prenatal development or birth	2
+kidney	Abnormality of the cardiovascular system	8
+kidney	Abnormality of the digestive system	3
+kidney	Abnormality of the genitourinary system	565
+kidney	Abnormality of the immune system	22
+kidney	Abnormality of the musculoskeletal system	1
+kidney	Neoplasm	21
+knee	Abnormality of limbs	46
+knee	Abnormality of the musculoskeletal system	46
+large-intestine	Abnormality of the digestive system	79
+large-intestine	Abnormality of the genitourinary system	9
+large-intestine	Abnormality of the immune system	19
+large-intestine	Abnormality of the nervous system	4
+large-intestine	Constitutional symptom	2
+large-intestine	Neoplasm	14
+larynx	Abnormality of head or neck	1
+larynx	Abnormality of metabolism/homeostasis	1
+larynx	Abnormality of the musculoskeletal system	3
+larynx	Abnormality of the respiratory system	38
+larynx	Neoplasm	3
+liver	Abnormal cellular phenotype	1
+liver	Abnormality of blood and blood-forming tissues	2
+liver	Abnormality of metabolism/homeostasis	21
+liver	Abnormality of the cardiovascular system	19
+liver	Abnormality of the digestive system	228
+liver	Abnormality of the immune system	42
+liver	Abnormality of the integument	3
+liver	Abnormality of the musculoskeletal system	1
+liver	Neoplasm	14
+lung	Abnormality of blood and blood-forming tissues	8
+lung	Abnormality of head or neck	9
+lung	Abnormality of metabolism/homeostasis	10
+lung	Abnormality of prenatal development or birth	4
+lung	Abnormality of the cardiovascular system	55
+lung	Abnormality of the endocrine system	1
+lung	Abnormality of the immune system	51
+lung	Abnormality of the integument	1
+lung	Abnormality of the musculoskeletal system	5
+lung	Abnormality of the nervous system	1
+lung	Abnormality of the respiratory system	274
+lung	Neoplasm	24
+lymph-node	Abnormality of blood and blood-forming tissues	1
+lymph-node	Abnormality of the cardiovascular system	30
+lymph-node	Abnormality of the digestive system	1
+lymph-node	Abnormality of the immune system	30
+lymph-node	Abnormality of the thoracic cavity	1
+main-bronchus	Abnormality of the immune system	1
+main-bronchus	Abnormality of the respiratory system	33
+main-bronchus	Neoplasm	2
+mammary-gland	Abnormality of the breast	56
+mammary-gland	Abnormality of the immune system	1
+mammary-gland	Abnormality of the musculoskeletal system	1
+mammary-gland	Neoplasm	10
+mouth	Abnormality of blood and blood-forming tissues	3
+mouth	Abnormality of head or neck	512
+mouth	Abnormality of metabolism/homeostasis	1
+mouth	Abnormality of the cardiovascular system	10
+mouth	Abnormality of the digestive system	20
+mouth	Abnormality of the genitourinary system	1
+mouth	Abnormality of the immune system	25
+mouth	Abnormality of the integument	15
+mouth	Abnormality of the musculoskeletal system	50
+mouth	Abnormality of the nervous system	6
+mouth	Abnormality of the respiratory system	1
+mouth	Constitutional symptom	3
+mouth	Neoplasm	23
+ovary	Abnormality of the endocrine system	1
+ovary	Abnormality of the genitourinary system	39
+ovary	Neoplasm	13
+palatine-tonsil	Abnormality of head or neck	9
+palatine-tonsil	Abnormality of the cardiovascular system	14
+palatine-tonsil	Abnormality of the immune system	14
+palatine-tonsil	Abnormality of the respiratory system	8
+pancreas	Abnormality of the cardiovascular system	2
+pancreas	Abnormality of the digestive system	61
+pancreas	Abnormality of the endocrine system	11
+pancreas	Abnormality of the immune system	13
+pancreas	Abnormality of the musculoskeletal system	1
+pancreas	Abnormality of the nervous system	3
+pancreas	Neoplasm	10
+pelvis	Abnormality of limbs	32
+pelvis	Abnormality of the musculoskeletal system	105
+pelvis	Neoplasm	1
+placenta-full-term	Abnormality of prenatal development or birth	23
+placenta-full-term	Abnormality of the genitourinary system	1
+placenta-full-term	Neoplasm	2
+prostate	Abnormality of the genitourinary system	9
+prostate	Abnormality of the immune system	1
+prostate	Neoplasm	2
+renal-pelvis	Abnormality of prenatal development or birth	2
+renal-pelvis	Abnormality of the digestive system	1
+renal-pelvis	Abnormality of the genitourinary system	6
+skin	Abnormality of blood and blood-forming tissues	11
+skin	Abnormality of head or neck	45
+skin	Abnormality of limbs	68
+skin	Abnormality of metabolism/homeostasis	3
+skin	Abnormality of prenatal development or birth	5
+skin	Abnormality of the cardiovascular system	87
+skin	Abnormality of the digestive system	6
+skin	Abnormality of the ear	2
+skin	Abnormality of the endocrine system	1
+skin	Abnormality of the eye	3
+skin	Abnormality of the genitourinary system	1
+skin	Abnormality of the immune system	99
+skin	Abnormality of the integument	842
+skin	Abnormality of the musculoskeletal system	36
+skin	Abnormality of the nervous system	16
+skin	Abnormality of the respiratory system	1
+skin	Neoplasm	73
+small-intestine	Abnormality of blood and blood-forming tissues	1
+small-intestine	Abnormality of metabolism/homeostasis	1
+small-intestine	Abnormality of the cardiovascular system	1
+small-intestine	Abnormality of the digestive system	53
+small-intestine	Abnormality of the immune system	1
+spinal-cord	Abnormality of the cardiovascular system	1
+spinal-cord	Abnormality of the immune system	1
+spinal-cord	Abnormality of the musculoskeletal system	5
+spinal-cord	Abnormality of the nervous system	59
+spinal-cord	Neoplasm	7
+spleen	Abnormality of blood and blood-forming tissues	1
+spleen	Abnormality of the cardiovascular system	31
+spleen	Abnormality of the digestive system	31
+spleen	Abnormality of the genitourinary system	1
+spleen	Abnormality of the immune system	31
+sternum	Abnormality of the musculoskeletal system	26
+thymus	Abnormality of the cardiovascular system	11
+thymus	Abnormality of the endocrine system	11
+thymus	Abnormality of the immune system	11
+thymus	Neoplasm	3
+trachea	Abnormality of the digestive system	1
+trachea	Abnormality of the musculoskeletal system	1
+trachea	Abnormality of the respiratory system	22
+trachea	Neoplasm	2
+ureter	Abnormality of the genitourinary system	40
+ureter	Neoplasm	4
+urinary-bladder	Abnormality of the digestive system	3
+urinary-bladder	Abnormality of the genitourinary system	60
+urinary-bladder	Abnormality of the immune system	1
+urinary-bladder	Constitutional symptom	2
+uterus	Abnormality of the genitourinary system	45
+uterus	Abnormality of the musculoskeletal system	1
+uterus	Neoplasm	11

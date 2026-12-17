@@ -1,0 +1,76 @@
+title: HRA-HPO Knowledge Graph
+description: 'graph Digital Objects contain externally created Resource Description Framework (RDF, https://www.w3.org/RDF)
+  graph
+
+  data that are useful for Human Reference Atlas use cases. This graph links the Human Phenotype Ontology (HPO)
+  to
+
+  the Human Reference Atlas: HPO phenotypes are linked to the Uberon anatomical structures and Cell Ontology cell
+
+  types they affect (SSSOM mappings extracted from HPO''s logical definitions,
+
+  https://github.com/P2GX/hpo-uberon-cl-mappings), to the HRA 2D functional tissue unit illustrations and 3D
+
+  reference organs that show them, and, through the HPO annotations, to diseases (normalized to MONDO) and genes.
+
+  HPO genes (NCBI Gene) are linked to the HGNC genes the HRA uses as biomarkers. Edges follow the Biolink Model
+
+  and carry their properties via rdf:Statement reification. This is the "light" HRA-HPO KG: it contains only the
+
+  links created for this work and is meant to be queried together with the HRA collection; the stand-alone
+
+  "enriched" graph and KGX files are available at https://cns-iu.github.io/hra-hpo-kg/.'
+creators:
+- fullName: Aybuge Altay
+  firstName: Aybuge
+  lastName: Altay
+- fullName: Andreas Bueckle
+  firstName: Andreas
+  lastName: Bueckle
+  orcid: 0000-0002-8977-498X
+- fullName: Bruce W. Herr II
+  firstName: Bruce
+  lastName: Herr
+  orcid: 0000-0002-6703-7647
+- fullName: Michael A. Gargano
+  firstName: Michael
+  lastName: Gargano
+- fullName: Dominik Seelow
+  firstName: Dominik
+  lastName: Seelow
+- fullName: Peter N. Robinson
+  firstName: Peter
+  lastName: Robinson
+  orcid: 0000-0002-0736-9199
+- fullName: Katy Börner
+  firstName: Katy
+  lastName: Börner
+  orcid: 0000-0002-3321-6137
+project_leads:
+- fullName: Katy Börner
+  firstName: Katy
+  lastName: Börner
+  orcid: 0000-0002-3321-6137
+- fullName: Peter N. Robinson
+  firstName: Peter
+  lastName: Robinson
+  orcid: 0000-0002-0736-9199
+reviewers: []
+externalReviewers: []
+creation_date: '2026-12-17'
+license: Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+publisher: HuBMAP
+funders:
+- funder: National Institutes of Health
+  awardNumber: OT2OD033756
+- funder: National Institutes of Health
+  awardNumber: OT2OD026671
+citation: Altay, Aybuge, Andreas Bueckle, Bruce W. Herr II, Michael A. Gargano, Dominik Seelow, Peter N. Robinson,
+  and Katy Börner. 2026. "Connecting the Human Phenotype Ontology and the Human Reference Atlas." In preparation.
+citationOverall: Altay, Aybuge, Andreas Bueckle, Bruce W. Herr II, Michael A. Gargano, Dominik Seelow, Peter N.
+  Robinson, and Katy Börner. 2026. "Connecting the Human Phenotype Ontology and the Human Reference Atlas." In preparation.
+datatable:
+- hra-hpo-kg.ttl
+references:
+- https://github.com/P2GX/hpo-uberon-cl-mappings
+- https://hpo.jax.org

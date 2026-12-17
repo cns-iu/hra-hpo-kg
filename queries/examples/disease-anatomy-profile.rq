@@ -1,0 +1,33 @@
+#+ summary: For one disease (permanent neonatal diabetes mellitus, MONDO:0100164), the anatomical structures, cell types, 2D FTUs and 3D organs its phenotypes are linked to
+#+ graph: enriched
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX biolink: <https://w3id.org/biolink/vocab/>
+PREFIX infores: <https://w3id.org/biolink/infores/>
+PREFIX hpokg: <https://purl.humanatlas.io/graph/hra-hpo-kg#>
+PREFIX HP: <http://purl.obolibrary.org/obo/HP_>
+PREFIX UBERON: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX CL: <http://purl.obolibrary.org/obo/CL_>
+PREFIX MONDO: <http://purl.obolibrary.org/obo/MONDO_>
+PREFIX HGNC: <http://identifiers.org/hgnc/>
+PREFIX NCBIGene: <http://identifiers.org/ncbigene/>
+
+SELECT ?phenotype ?phenotype_label ?link ?target ?target_label ?in_hra
+WHERE {
+  VALUES ?disease { MONDO:0100164 }
+  ?disease biolink:has_phenotype ?phenotype .
+  ?phenotype rdfs:label ?phenotype_label .
+  {
+    ?edge biolink:primary_knowledge_source infores:hpo-uberon-cl-mappings ;
+          rdf:subject ?phenotype ; rdf:object ?target ; hpokg:in_hra ?in_hra .
+    BIND("mapping" AS ?link)
+  } UNION {
+    ?phenotype hpokg:shown_in_ftu ?target .
+    BIND("2D FTU" AS ?link) BIND(true AS ?in_hra)
+  } UNION {
+    ?phenotype hpokg:shown_in_ref_organ ?target .
+    BIND("3D organ" AS ?link) BIND(true AS ?in_hra)
+  }
+  ?target rdfs:label ?target_label .
+}
+ORDER BY ?phenotype ?link ?target
