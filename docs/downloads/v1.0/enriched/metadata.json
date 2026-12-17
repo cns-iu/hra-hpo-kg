@@ -1,0 +1,375 @@
+{
+  "name": "HRA-HPO KG (enriched)",
+  "id": "https://purl.humanatlas.io/graph/hra-hpo-kg-enriched",
+  "version": "v1.0",
+  "variant": "enriched",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "knowledge_source": "infores:hra-hpo-kg",
+  "biolink_version": "v4.6.0",
+  "sources": {
+    "biolink": "v4.6.0",
+    "cl": "2026-11-13",
+    "ds-graphs": "v2025",
+    "hgnc": "2026-12-15",
+    "hpo": "v2026-12-09",
+    "hra": "v2.6",
+    "hra-pop": "v1.1",
+    "mondo": "v2026-12-01",
+    "paper": "2026-12-17+9e5daa3ec6",
+    "sssom": "2026-11-19+12b0997fdc",
+    "uberon": "2026-11-05"
+  },
+  "mapping_sets": {
+    "hp-uberon": {
+      "mapping_set_id": "https://github.com/P2GX/hpo-uberon-cl-mappings/raw/main/data/outputs/sssom/hp-uberon.sssom.tsv",
+      "mapping_set_version": "2026-11-19",
+      "subject_source_version": "http://purl.obolibrary.org/obo/hp/releases/2026-09-01/hp.owl",
+      "object_source_version": "http://purl.obolibrary.org/obo/uberon/releases/2026-10-01/uberon.owl"
+    },
+    "hp-cl": {
+      "mapping_set_id": "https://github.com/P2GX/hpo-uberon-cl-mappings/raw/main/data/outputs/sssom/hp-cl.sssom.tsv",
+      "mapping_set_version": "2026-11-19",
+      "subject_source_version": "http://purl.obolibrary.org/obo/hp/releases/2026-09-01/hp.owl",
+      "object_source_version": "http://purl.obolibrary.org/obo/cl/releases/2026-06-08/cl.owl"
+    }
+  },
+  "hpo_annotations_version": "2026-12-09",
+  "nodes": 53070,
+  "edges": 768488,
+  "node_categories": {
+    "biolink:AnatomicalEntity": 5895,
+    "biolink:Cell": 1550,
+    "biolink:ChemicalEntity": 230,
+    "biolink:Dataset": 917,
+    "biolink:Disease": 11816,
+    "biolink:Gene": 12232,
+    "biolink:GeneticInheritance": 41,
+    "biolink:MaterialSample": 425,
+    "biolink:PhenotypicFeature": 19964
+  },
+  "edge_predicates": {
+    "biolink:causes": 6990,
+    "biolink:contributes_to": 575,
+    "biolink:expresses": 5998,
+    "biolink:gene_associated_with_condition": 8423,
+    "biolink:has_mode_of_inheritance": 8999,
+    "biolink:has_part": 31055,
+    "biolink:has_phenotype": 606061,
+    "biolink:located_in": 16670,
+    "biolink:part_of": 21805,
+    "biolink:produces": 807,
+    "biolink:related_to": 29639,
+    "biolink:same_as": 5549,
+    "biolink:subclass_of": 25917
+  },
+  "edge_types": [
+    {
+      "subject_category": "biolink:Gene",
+      "predicate": "biolink:has_phenotype",
+      "object_category": "biolink:PhenotypicFeature",
+      "original_predicate": "RO:0002200",
+      "count": 325192
+    },
+    {
+      "subject_category": "biolink:Disease",
+      "predicate": "biolink:has_phenotype",
+      "object_category": "biolink:PhenotypicFeature",
+      "original_predicate": "RO:0002200",
+      "count": 280869
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:subclass_of",
+      "object_category": "biolink:PhenotypicFeature",
+      "original_predicate": "rdfs:subClassOf",
+      "count": 24505
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Dataset",
+      "original_predicate": "hpokg:shown_in_ref_organ",
+      "count": 16613
+    },
+    {
+      "subject_category": "biolink:AnatomicalEntity",
+      "predicate": "biolink:has_part",
+      "object_category": "biolink:Cell",
+      "original_predicate": "ccf:has_cell_summary",
+      "count": 16566
+    },
+    {
+      "subject_category": "biolink:AnatomicalEntity",
+      "predicate": "biolink:part_of",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "BFO:0000050",
+      "count": 16363
+    },
+    {
+      "subject_category": "biolink:Cell",
+      "predicate": "biolink:located_in",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:ccf_located_in",
+      "count": 14918
+    },
+    {
+      "subject_category": "biolink:Dataset",
+      "predicate": "biolink:has_part",
+      "object_category": "biolink:Cell",
+      "original_predicate": "ccf:has_cell_summary",
+      "count": 14489
+    },
+    {
+      "subject_category": "biolink:Disease",
+      "predicate": "biolink:has_mode_of_inheritance",
+      "object_category": "biolink:GeneticInheritance",
+      "original_predicate": "RO:0000091",
+      "count": 8999
+    },
+    {
+      "subject_category": "biolink:Gene",
+      "predicate": "biolink:gene_associated_with_condition",
+      "object_category": "biolink:Disease",
+      "original_predicate": "RO:0003302",
+      "count": 8423
+    },
+    {
+      "subject_category": "biolink:Gene",
+      "predicate": "biolink:causes",
+      "object_category": "biolink:Disease",
+      "original_predicate": "RO:0003303",
+      "count": 6990
+    },
+    {
+      "subject_category": "biolink:Cell",
+      "predicate": "biolink:expresses",
+      "object_category": "biolink:Gene",
+      "original_predicate": "ccf:biomarker",
+      "count": 5664
+    },
+    {
+      "subject_category": "biolink:Gene",
+      "predicate": "biolink:same_as",
+      "object_category": "biolink:Gene",
+      "original_predicate": "skos:exactMatch",
+      "count": 5549
+    },
+    {
+      "subject_category": "biolink:AnatomicalEntity",
+      "predicate": "biolink:part_of",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:ccf_part_of",
+      "count": 5442
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "RO:0000052",
+      "count": 4311
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "RO:0002314",
+      "count": 2235
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Dataset",
+      "original_predicate": "hpokg:shown_in_ftu",
+      "count": 1915
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "BFO:0000050",
+      "count": 1883
+    },
+    {
+      "subject_category": "biolink:MaterialSample",
+      "predicate": "biolink:located_in",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:collides_with",
+      "count": 1742
+    },
+    {
+      "subject_category": "biolink:Cell",
+      "predicate": "biolink:subclass_of",
+      "object_category": "biolink:Cell",
+      "original_predicate": "ccf:ccf_ct_isa",
+      "count": 1370
+    },
+    {
+      "subject_category": "biolink:Dataset",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:representation_of",
+      "count": 1274
+    },
+    {
+      "subject_category": "biolink:MaterialSample",
+      "predicate": "biolink:produces",
+      "object_category": "biolink:Dataset",
+      "original_predicate": "ccf:generates_dataset",
+      "count": 807
+    },
+    {
+      "subject_category": "biolink:Gene",
+      "predicate": "biolink:contributes_to",
+      "object_category": "biolink:Disease",
+      "original_predicate": "RO:0003304",
+      "count": 575
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "BFO:0000066",
+      "count": 448
+    },
+    {
+      "subject_category": "biolink:Cell",
+      "predicate": "biolink:expresses",
+      "object_category": "biolink:ChemicalEntity",
+      "original_predicate": "ccf:biomarker",
+      "count": 332
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Cell",
+      "original_predicate": "RO:0000052",
+      "count": 288
+    },
+    {
+      "subject_category": "biolink:Dataset",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Cell",
+      "original_predicate": "ccf:illustration_node",
+      "count": 206
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "RO:0002503",
+      "count": 179
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Cell",
+      "original_predicate": "RO:0002314",
+      "count": 101
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Cell",
+      "original_predicate": "RO:0002503",
+      "count": 66
+    },
+    {
+      "subject_category": "biolink:GeneticInheritance",
+      "predicate": "biolink:subclass_of",
+      "object_category": "biolink:GeneticInheritance",
+      "original_predicate": "rdfs:subClassOf",
+      "count": 40
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "RO:0002371",
+      "count": 40
+    },
+    {
+      "subject_category": "biolink:Dataset",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:ccf_located_in",
+      "count": 27
+    },
+    {
+      "subject_category": "biolink:Dataset",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:illustration_node",
+      "count": 24
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Cell",
+      "original_predicate": "BFO:0000050",
+      "count": 21
+    },
+    {
+      "subject_category": "biolink:AnatomicalEntity",
+      "predicate": "biolink:located_in",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:ccf_located_in",
+      "count": 10
+    },
+    {
+      "subject_category": "biolink:AnatomicalEntity",
+      "predicate": "biolink:expresses",
+      "object_category": "biolink:Gene",
+      "original_predicate": "ccf:biomarker",
+      "count": 2
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "RO:0001025",
+      "count": 2
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "RO:0003001",
+      "count": 2
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:Cell",
+      "original_predicate": "BFO:0000066",
+      "count": 2
+    },
+    {
+      "subject_category": "biolink:AnatomicalEntity",
+      "predicate": "biolink:subclass_of",
+      "object_category": "biolink:Cell",
+      "original_predicate": "ccf:ccf_ct_isa",
+      "count": 1
+    },
+    {
+      "subject_category": "biolink:GeneticInheritance",
+      "predicate": "biolink:subclass_of",
+      "object_category": "biolink:PhenotypicFeature",
+      "original_predicate": "rdfs:subClassOf",
+      "count": 1
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "BSPO:0000120",
+      "count": 1
+    },
+    {
+      "subject_category": "biolink:PhenotypicFeature",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "BSPO:0000121",
+      "count": 1
+    }
+  ]
+}

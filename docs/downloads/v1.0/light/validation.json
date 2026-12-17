@@ -1,0 +1,48 @@
+{
+  "variant": "light",
+  "biolink_version": "4.6.0",
+  "nodes": 40481,
+  "edges": 664705,
+  "ok": true,
+  "errors": {},
+  "warnings": {},
+  "examples": {},
+  "non_biolink_properties": {
+    "node": [
+      "hra_type",
+      "in_hra",
+      "sex",
+      "side"
+    ],
+    "edge": [
+      "aspect",
+      "association_type",
+      "branch_root",
+      "branch_root_status",
+      "comment",
+      "hpo_modifier",
+      "in_hra",
+      "level",
+      "link",
+      "mapping_justification",
+      "mapping_set",
+      "match_string",
+      "object_preprocessing",
+      "organ",
+      "subject_preprocessing",
+      "via_term"
+    ]
+  },
+  "id_prefixes": {
+    "HP": 16222,
+    "MONDO": 11429,
+    "NCBIGene": 5553,
+    "HGNC": 5549,
+    "UBERON": 1158,
+    "ORPHA": 182,
+    "OMIM": 158,
+    "HRA": 105,
+    "CL": 78,
+    "DECIPHER": 47
+  }
+}

@@ -50,11 +50,9 @@ source. Set a version (release tag, date or commit) to pin it, or `latest` to fo
 4. Check that validation passed (`dist/<version>/*/validation.json`).
 5. Diff `reports/` against the previous release (`git diff reports/`).
 6. Read `reports/paper-reconciliation.md`.
-7. Commit `reports/`, `docs/` and the config. GitHub Pages serves `docs/`. Files too big for Pages (the RDF
-   Turtle files) go up as release assets:
-   ```bash
-   gh release create <version> dist/<version>/light/graph*.ttl.gz ...   # names are listed in docs/index.md
-   ```
+7. Commit `reports/`, `docs/` and the config, and push. GitHub Pages serves `docs/` from `main`. The graph
+   files are assets of the GitHub release named after `kg_version`. Upload them with `scripts/release.sh`, which
+   creates the release or updates its assets.
 8. HRA KG: copy `hra-do/graph/hra-hpo-kg/<version>` into `hra-kg/digital-objects/graph/hra-hpo-kg/`. Then follow
    the hra-kg release workflow, which loads the DO into the HRA KG as
    `https://purl.humanatlas.io/graph/hra-hpo-kg`.

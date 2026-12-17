@@ -4,8 +4,8 @@ docs/ (served by GitHub Pages from the main branch's /docs folder):
   index.md               generated: overview, counts, source versions and download links
   data-dictionary.md     generated: every node/edge property with its RDF IRI, coverage and an example
   reports/               copy of reports/ (README.md + TSVs)
-  downloads/<version>/   compressed outputs small enough for GitHub Pages (< PAGES_MAX_FILE); larger files are
-                         listed as GitHub release assets (see scripts/release.sh)
+  downloads/<version>/   small files (metadata.json, validation.json); the graph files are GitHub release assets
+                         of the release named <version> (uploaded by scripts/release.sh)
   data-model.md, building.md, querying.md are written by hand.
 
 hra-do/graph/hra-hpo-kg/<version>/raw/: metadata.yaml (from config/hra-do-metadata.yaml) and the light graph as
@@ -32,7 +32,7 @@ log = logging.getLogger(__name__)
 
 DOCS = ROOT / "docs"
 HRA_DO = ROOT / "hra-do"
-PAGES_MAX_FILE = 95 * 1000 * 1000
+PAGES_MAX_FILE = 1000 * 1000  # larger downloads are GitHub release assets (scripts/release.sh)
 VARIANTS = ("light", "enriched")
 # (file, description) offered for download, per variant
 DOWNLOADS = [
@@ -60,6 +60,23 @@ def _size(n: int) -> str:
     return f"{n / 1e6:.1f} MB" if n >= 1e6 else f"{n / 1e3:.0f} kB"
 
 
+def release_asset_name(variant: str, name: str) -> str:
+    """Release assets share one namespace, so files are prefixed with the variant."""
+    return name if name.startswith("hra-hpo-kg") else f"hra-hpo-kg-{variant}-{name}"
+
+
+def release_assets(version: str) -> list[tuple[Path, str]]:
+    """(file, asset name) of every download too large for GitHub Pages."""
+    assets = []
+    for variant in VARIANTS:
+        for pattern, _ in DOWNLOADS:
+            name = pattern.format(variant=variant)
+            path = DIST_DIR / version / variant / name
+            if path.exists() and path.stat().st_size >= PAGES_MAX_FILE:
+                assets.append((path, release_asset_name(variant, name)))
+    return assets
+
+
 def build_downloads(version: str) -> dict[str, list[dict[str, Any]]]:
     files: dict[str, list[dict[str, Any]]] = {}
     for variant in VARIANTS:
@@ -80,7 +97,7 @@ def build_downloads(version: str) -> dict[str, list[dict[str, Any]]]:
                 shutil.copy2(path, dst / name)
             elif (dst / name).exists():
                 (dst / name).unlink()
-            release_name = f"hra-hpo-kg-{variant}-{name}" if not name.startswith("hra-hpo-kg") else name
+            release_name = release_asset_name(variant, name)
             files[variant].append({
                 "name": name, "description": description, "size": size, "on_pages": on_pages,
                 "href": f"downloads/{version}/{variant}/{name}" if on_pages else
@@ -227,4 +244,4 @@ def build_site() -> None:
     build_hra_do(version)
     large = [f["name"] for fs in downloads.values() for f in fs if not f["on_pages"]]
     if large:
-        log.warning("too large for GitHub Pages, publish as release assets (scripts/release.sh): %s", large)
+        log.info("%d downloads are GitHub release assets (upload with scripts/release.sh)", len(large))

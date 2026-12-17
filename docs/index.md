@@ -26,12 +26,12 @@ Source versions: biolink `v4.6.0`, cl `2026-11-13`, ds-graphs `v2025`, hgnc `202
 
 | File | Format | Size |
 |---|---|---|
-| [hra-hpo-kg-light.kgx.tar.gz](downloads/v1.0/light/hra-hpo-kg-light.kgx.tar.gz) | KGX TSV (nodes.tsv, edges.tsv, metadata.json) | 21.0 MB |
-| [graph.ttl.gz](downloads/v1.0/light/graph.ttl.gz) | RDF, plain triples (no edge properties) | 3.8 MB |
-| [graph.rdf12.ttl.gz](downloads/v1.0/light/graph.rdf12.ttl.gz) | RDF 1.2 Turtle (edge properties on reifiers of triple terms) | 26.7 MB |
-| [graph.reified.ttl.gz](downloads/v1.0/light/graph.reified.ttl.gz) | RDF with rdf:Statement reification (Blazegraph, QLever, any RDF 1.1 store) | 26.8 MB |
+| [hra-hpo-kg-light.kgx.tar.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-light.kgx.tar.gz) | KGX TSV (nodes.tsv, edges.tsv, metadata.json) (release asset) | 21.0 MB |
+| [graph.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-light-graph.ttl.gz) | RDF, plain triples (no edge properties) (release asset) | 3.8 MB |
+| [graph.rdf12.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-light-graph.rdf12.ttl.gz) | RDF 1.2 Turtle (edge properties on reifiers of triple terms) (release asset) | 26.7 MB |
+| [graph.reified.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-light-graph.reified.ttl.gz) | RDF with rdf:Statement reification (Blazegraph, QLever, any RDF 1.1 store) (release asset) | 26.8 MB |
 | [nodes.jsonl.gz](downloads/v1.0/light/nodes.jsonl.gz) | KGX JSON Lines, nodes | 571 kB |
-| [edges.jsonl.gz](downloads/v1.0/light/edges.jsonl.gz) | KGX JSON Lines, edges | 22.8 MB |
+| [edges.jsonl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-light-edges.jsonl.gz) | KGX JSON Lines, edges (release asset) | 22.8 MB |
 | [metadata.json](downloads/v1.0/light/metadata.json) | Sources, versions and counts | 7 kB |
 | [validation.json](downloads/v1.0/light/validation.json) | Validation report | 1 kB |
 
@@ -39,12 +39,12 @@ Source versions: biolink `v4.6.0`, cl `2026-11-13`, ds-graphs `v2025`, hgnc `202
 
 | File | Format | Size |
 |---|---|---|
-| [hra-hpo-kg-enriched.kgx.tar.gz](downloads/v1.0/enriched/hra-hpo-kg-enriched.kgx.tar.gz) | KGX TSV (nodes.tsv, edges.tsv, metadata.json) | 27.3 MB |
-| [graph.ttl.gz](downloads/v1.0/enriched/graph.ttl.gz) | RDF, plain triples (no edge properties) | 7.0 MB |
-| [graph.rdf12.ttl.gz](downloads/v1.0/enriched/graph.rdf12.ttl.gz) | RDF 1.2 Turtle (edge properties on reifiers of triple terms) | 33.9 MB |
-| [graph.reified.ttl.gz](downloads/v1.0/enriched/graph.reified.ttl.gz) | RDF with rdf:Statement reification (Blazegraph, QLever, any RDF 1.1 store) | 34.1 MB |
-| [nodes.jsonl.gz](downloads/v1.0/enriched/nodes.jsonl.gz) | KGX JSON Lines, nodes | 3.4 MB |
-| [edges.jsonl.gz](downloads/v1.0/enriched/edges.jsonl.gz) | KGX JSON Lines, edges | 26.6 MB |
+| [hra-hpo-kg-enriched.kgx.tar.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched.kgx.tar.gz) | KGX TSV (nodes.tsv, edges.tsv, metadata.json) (release asset) | 27.3 MB |
+| [graph.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-graph.ttl.gz) | RDF, plain triples (no edge properties) (release asset) | 7.0 MB |
+| [graph.rdf12.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-graph.rdf12.ttl.gz) | RDF 1.2 Turtle (edge properties on reifiers of triple terms) (release asset) | 33.9 MB |
+| [graph.reified.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-graph.reified.ttl.gz) | RDF with rdf:Statement reification (Blazegraph, QLever, any RDF 1.1 store) (release asset) | 34.1 MB |
+| [nodes.jsonl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-nodes.jsonl.gz) | KGX JSON Lines, nodes (release asset) | 3.4 MB |
+| [edges.jsonl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-edges.jsonl.gz) | KGX JSON Lines, edges (release asset) | 26.6 MB |
 | [metadata.json](downloads/v1.0/enriched/metadata.json) | Sources, versions and counts | 12 kB |
 | [validation.json](downloads/v1.0/enriched/validation.json) | Validation report | 2 kB |
 
