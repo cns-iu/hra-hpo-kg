@@ -11,6 +11,13 @@ The same expansions are used in KGX, RDF and SPARQL, and the IRIs match those of
 
 ![Overview](assets/kg-overview.png)
 
+The same example as Biolink nodes and edges. Node headers are Biolink categories. Bold labels are Biolink
+predicates, and grey text gives the original relation and key edge properties. Green edges are created by this
+work and purple edges come from the HPO annotations; both are in the light graph. Dashed edges are in the
+enriched graph only.
+
+![The overview figure as Biolink nodes and edges](assets/kg-kgx-model.svg)
+
 ## Nodes
 
 | Category | Ids | What |

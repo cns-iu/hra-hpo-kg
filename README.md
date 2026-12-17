@@ -18,6 +18,14 @@ Human Reference Atlas* (Altay et al., in preparation). The graph follows the
   OMIM, ORPHA and DECIPHER ids are kept as xrefs. The annotations also link genes to diseases.
 - Each HPO gene (NCBI Gene) is linked by `biolink:same_as` to the HGNC gene the HRA uses as a cell type biomarker.
 
+## The figure as a knowledge graph
+
+The same example as stored in the KG, with Biolink categories (node headers), Biolink predicates (bold) and the
+original relations and edge properties (grey). Green edges are created by this work, purple edges come from the
+HPO annotations (both in the light graph), and dashed edges are imported for the enriched graph.
+
+![The overview figure as Biolink nodes and edges](docs/assets/kg-kgx-model.svg)
+
 ## Two graphs
 
 | | contents | use |

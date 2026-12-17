@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930"><title>HRA-HPO KG: the overview figure as Biolink nodes and edges</title><rect width="1600" height="930" fill="#fff"/><defs><marker id="end-mapping" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6aab95"/></marker><marker id="start-mapping" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#6aab95"/></marker><marker id="end-annotation" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5b4f96"/></marker><marker id="start-annotation" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#5b4f96"/></marker><marker id="end-enriched" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#444444"/></marker><marker id="start-enriched" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#444444"/></marker></defs><rect x="20" y="50" width="350" height="390" rx="14" fill="#f1f0f8"/>
+<text x="38" y="80" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#5b4f96" text-anchor="start">Human Phenotype Ontology</text>
+<rect x="20" y="460" width="350" height="335" rx="14" fill="#f2f2f2"/>
+<text x="38" y="780" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#555" text-anchor="start">HPO annotations</text>
+<rect x="600" y="50" width="980" height="745" rx="14" fill="#eef3ef"/>
+<text x="618" y="80" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Human Reference Atlas</text>
+<text x="485" y="34" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">this work</text>
+<text x="485" y="52" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">light-graph edges</text>
+<rect x="40" y="100" width="310" height="115" rx="7" fill="#fff" stroke="#5b4f96" stroke-width="1.8"/>
+<text x="51" y="119" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#5b4f96" text-anchor="start">biolink:PhenotypicFeature</text>
+<text x="51" y="141" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">Abnormality of endocrine</text>
+<text x="51" y="158" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">pancreas physiology</text>
+<text x="51" y="176" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">HP:0012093</text>
+<rect x="40" y="300" width="310" height="115" rx="7" fill="#fff" stroke="#5b4f96" stroke-width="1.8"/>
+<text x="51" y="319" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#5b4f96" text-anchor="start">biolink:PhenotypicFeature</text>
+<text x="51" y="341" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">Reduced pancreatic beta cells</text>
+<text x="51" y="359" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">HP:0006274</text>
+<text x="51" y="373" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">in both graphs (id, category, name); enriched adds</text>
+<text x="51" y="386" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">description, synonym, xref</text>
+<rect x="40" y="540" width="165" height="150" rx="7" fill="#fff" stroke="#555555" stroke-width="1.8"/>
+<text x="51" y="559" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#555555" text-anchor="start">biolink:Disease</text>
+<text x="51" y="581" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">permanent</text>
+<text x="51" y="598" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">neonatal diabetes</text>
+<text x="51" y="615" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">mellitus</text>
+<text x="51" y="633" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">MONDO:0100164</text>
+<text x="51" y="647" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">xref: ORPHA:99885</text>
+<rect x="230" y="540" width="120" height="150" rx="7" fill="#fff" stroke="#555555" stroke-width="1.8"/>
+<text x="241" y="559" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#555555" text-anchor="start">biolink:Gene</text>
+<text x="241" y="581" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">INS</text>
+<text x="241" y="599" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">NCBIGene:3630</text>
+<text x="241" y="613" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">xref: HGNC:6081</text>
+<rect x="640" y="100" width="220" height="120" rx="7" fill="#fff" stroke="#3a6fb5" stroke-width="1.8"/>
+<text x="651" y="119" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3a6fb5" text-anchor="start">biolink:AnatomicalEntity</text>
+<text x="651" y="141" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">endocrine pancreas</text>
+<text x="651" y="159" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">UBERON:0000016</text>
+<text x="651" y="173" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">in_hra: true</text>
+<text x="651" y="186" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">hra_asctb_type: AS</text>
+<rect x="980" y="100" width="220" height="120" rx="7" fill="#fff" stroke="#3a6fb5" stroke-width="1.8"/>
+<text x="991" y="119" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#3a6fb5" text-anchor="start">biolink:AnatomicalEntity</text>
+<text x="991" y="141" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">pancreas</text>
+<text x="991" y="159" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">UBERON:0001264</text>
+<text x="991" y="173" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">in_hra: true</text>
+<text x="991" y="186" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">hra_asctb_type: AS</text>
+<rect x="1320" y="100" width="240" height="120" rx="7" fill="#fff" stroke="#555555" stroke-width="1.8"/>
+<text x="1331" y="119" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#555555" text-anchor="start">biolink:Dataset</text>
+<text x="1331" y="141" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">3D organ: pancreas</text>
+<text x="1331" y="159" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">HRA:ref-organ/pancreas-female/</text>
+<text x="1331" y="173" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">  v1.3#primary</text>
+<text x="1331" y="187" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">hra_type: 3d-reference-organ · sex: Female</text>
+<rect x="640" y="300" width="220" height="115" rx="7" fill="#fff" stroke="#b5306e" stroke-width="1.8"/>
+<text x="651" y="319" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#b5306e" text-anchor="start">biolink:Cell</text>
+<text x="651" y="341" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">type B pancreatic</text>
+<text x="651" y="358" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">cell</text>
+<text x="651" y="376" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">CL:0000169</text>
+<text x="651" y="390" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">in_hra: true · hra_asctb_type: CT</text>
+<rect x="1320" y="300" width="240" height="115" rx="7" fill="#fff" stroke="#555555" stroke-width="1.8"/>
+<text x="1331" y="319" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#555555" text-anchor="start">biolink:Dataset</text>
+<text x="1331" y="341" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">2D FTU: endocrine pancreas</text>
+<text x="1331" y="359" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">HRA:2d-ftu/pancreas-endocrine-</text>
+<text x="1331" y="373" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">  pancreas#primary</text>
+<text x="1331" y="387" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">hra_type: 2d-ftu-illustration</text>
+<rect x="640" y="540" width="220" height="120" rx="7" fill="#fff" stroke="#8a7a24" stroke-width="1.8"/>
+<text x="651" y="559" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#8a7a24" text-anchor="start">biolink:Gene</text>
+<text x="651" y="581" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">INS</text>
+<text x="651" y="599" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">HGNC:6081</text>
+<text x="651" y="613" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">in_hra: true · xref: NCBIGene:3630</text>
+<text x="651" y="626" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">(HRA biomarker, gene + protein)</text>
+<rect x="980" y="540" width="220" height="120" rx="7" fill="#fff" stroke="#555555" stroke-width="1.8"/>
+<text x="991" y="559" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#555555" text-anchor="start">biolink:Dataset</text>
+<text x="991" y="581" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">Tabula Sapiens TSP9</text>
+<text x="991" y="598" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">exocrine pancreas</text>
+<text x="991" y="616" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">cellxgene …#TSP9$exocrine</text>
+<text x="991" y="630" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">  pancreas</text>
+<text x="991" y="644" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">hra_type: experimental-dataset</text>
+<rect x="1320" y="540" width="240" height="120" rx="7" fill="#fff" stroke="#555555" stroke-width="1.8"/>
+<text x="1331" y="559" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#555555" text-anchor="start">biolink:MaterialSample</text>
+<text x="1331" y="581" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">tissue block TSP9_Pancreas</text>
+<text x="1331" y="599" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">doi.org/10.1126/science.abl4896</text>
+<text x="1331" y="613" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="normal" fill="#555" text-anchor="start">  #TSP9_Pancreas</text>
+<text x="1331" y="627" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#7a7a7a" text-anchor="start">hra_type: tissue-block</text>
+<path d="M 350 157 L 640 157" fill="none" stroke="#6aab95" stroke-width="4" marker-end="url(#end-mapping)"/>
+<text x="495" y="136" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2f7a62" text-anchor="middle">related_to</text>
+<text x="495" y="149" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">RO:0000052 characteristic of</text>
+<text x="495" y="175" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2f7a62" text-anchor="middle"></text>
+<text x="495" y="188" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">link: direct · in_hra: true</text>
+<path d="M 350 345 L 640 345" fill="none" stroke="#6aab95" stroke-width="4" marker-end="url(#end-mapping)"/>
+<text x="495" y="324" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2f7a62" text-anchor="middle">related_to</text>
+<text x="495" y="337" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">RO:0000052 characteristic of</text>
+<text x="495" y="363" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2f7a62" text-anchor="middle"></text>
+<text x="495" y="376" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">infores:hpo-uberon-cl-mappings</text>
+<text x="495" y="389" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">semapv:UnspecifiedMatching</text>
+<path d="M 350 395 L 400 395 L 400 455 L 1440 455 L 1440 415" fill="none" stroke="#6aab95" stroke-width="4" marker-end="url(#end-mapping)"/>
+<text x="420" y="446" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2f7a62" text-anchor="start">related_to</text>
+<text x="492" y="446" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">hpokg:shown_in_ftu</text>
+<text x="1430" y="446" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="end">level: inside_ftu · via_term: CL:0000169</text>
+<path d="M 350 405 L 385 405 L 385 472 L 1572 472 L 1572 160 L 1560 160" fill="none" stroke="#6aab95" stroke-width="4" marker-end="url(#end-mapping)"/>
+<text x="420" y="490" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2f7a62" text-anchor="start">related_to</text>
+<text x="492" y="490" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">hpokg:shown_in_ref_organ</text>
+<text x="1560" y="490" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="end">organ: pancreas · branch_root: HP:0001732 (+ male model)</text>
+<path d="M 350 600 L 640 600" fill="none" stroke="#6aab95" stroke-width="4" marker-end="url(#end-mapping)"/>
+<text x="495" y="573" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#2f7a62" text-anchor="middle">same_as</text>
+<text x="495" y="586" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">skos:exactMatch · infores:hgnc</text>
+<text x="495" y="625" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">NCBIGene → HGNC</text>
+<path d="M 120 540 L 120 415" fill="none" stroke="#5b4f96" stroke-width="1.8" marker-end="url(#end-annotation)"/>
+<path d="M 290 540 L 290 415" fill="none" stroke="#5b4f96" stroke-width="1.8" marker-end="url(#end-annotation)"/>
+<text x="205" y="470" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#4a3f80" text-anchor="middle">has_phenotype</text>
+<text x="205" y="483" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">RO:0002200</text>
+<text x="205" y="496" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">infores:hpo-annotations</text>
+<text x="127" y="530" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="normal" fill="#777" text-anchor="start">original_subject: ORPHA:99885</text>
+<path d="M 290 690 L 290 715 L 120 715 L 120 690" fill="none" stroke="#5b4f96" stroke-width="1.8" marker-end="url(#end-annotation)"/>
+<text x="205" y="733" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#4a3f80" text-anchor="middle">gene_associated_with_condition</text>
+<text x="205" y="746" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">RO:0003302 · infores:orphanet</text>
+<path d="M 195 300 L 195 215" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="205" y="250" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="start">subclass_of</text>
+<text x="205" y="263" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">rdfs:subClassOf · infores:hpo</text>
+<text x="205" y="276" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">2 hops, via HP:0006476</text>
+<path d="M 860 160 L 980 160" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="920" y="150" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="middle">part_of</text>
+<text x="920" y="178" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">BFO:0000050</text>
+<text x="920" y="191" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">entailed: true</text>
+<path d="M 1320 160 L 1200 160" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="1260" y="150" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="middle">related_to</text>
+<text x="1260" y="178" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">ccf:</text>
+<text x="1260" y="191" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">representation_of</text>
+<path d="M 750 300 L 750 220" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="758" y="255" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="start">located_in</text>
+<text x="758" y="268" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">ccf:ccf_located_in</text>
+<text x="758" y="281" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">(also to pancreas)</text>
+<path d="M 1320 345 L 860 345" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="1090" y="335" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="middle">related_to</text>
+<text x="1090" y="360" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">ccf:illustration_node · level: inside_ftu</text>
+<path d="M 750 415 L 750 540" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="758" y="508" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="start">expresses</text>
+<text x="758" y="521" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">ccf:biomarker · biomarker_type: gene, protein</text>
+<path d="M 1090 540 L 1090 395 L 860 395" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="1098" y="508" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="start">has_part</text>
+<text x="1098" y="521" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="start">ccf:has_cell_summary · cell_count: 1289</text>
+<path d="M 1320 600 L 1200 600" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="1260" y="590" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#222" text-anchor="middle">produces</text>
+<text x="1260" y="618" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">ccf:generates_</text>
+<text x="1260" y="631" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">dataset</text>
+<text x="1430" y="690" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">located_in → 5 parts of the pancreas (ccf:collides_with)</text>
+<path d="M 1440 660 L 1440 677" stroke="#444" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="1090" y="720" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">+ anatomical structure → cell type has_part (HRApop atlas-level cell type populations)</text>
+<text x="1090" y="740" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">+ 2D FTU and 3D organ related_to their organ (ccf:ccf_located_in, ccf:representation_of)</text>
+<text x="1090" y="760" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#666" text-anchor="middle">+ disease has_mode_of_inheritance biolink:GeneticInheritance (HP:0000005 branch)</text>
+<path d="M 30 830 L 76 830" fill="none" stroke="#6aab95" stroke-width="4" marker-end="url(#end-mapping)"/>
+<text x="86" y="834" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#333" text-anchor="start">created by this work (light graph): mappings, FTU / organ links, same gene</text>
+<path d="M 560 830 L 606 830" fill="none" stroke="#5b4f96" stroke-width="1.8" marker-end="url(#end-annotation)"/>
+<text x="616" y="834" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#333" text-anchor="start">HPO annotations (light graph): disease / gene → phenotype, gene → disease</text>
+<path d="M 1110 830 L 1156 830" fill="none" stroke="#444444" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#end-enriched)"/>
+<text x="1166" y="834" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#333" text-anchor="start">imported from HPO and the HRA (enriched graph only)</text>
+<text x="30" y="864" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#333" text-anchor="start">Node header: Biolink category · bold edge label: Biolink predicate (biolink: prefix omitted) · grey: original_predicate and key edge properties.</text>
+<text x="30" y="882" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#333" text-anchor="start">Every edge also has primary_knowledge_source, aggregator_knowledge_source (infores:hra-hpo-kg), knowledge_level and agent_type; ids are CURIEs (HRA: = https://purl.humanatlas.io/).</text>
+<text x="30" y="900" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#777" text-anchor="start">Example from the HRA-HPO KG v1.0 (enriched). Names of illustration and HRApop nodes are shortened.</text></svg>
