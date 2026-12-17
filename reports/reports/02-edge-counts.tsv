@@ -22,8 +22,9 @@ biolink:related_to	RO:0002371	infores:hpo-uberon-cl-mappings	40
 biolink:related_to	RO:0002503	infores:hpo-uberon-cl-mappings	245
 biolink:related_to	RO:0003001	infores:hpo-uberon-cl-mappings	2
 biolink:related_to	ccf:ccf_located_in	infores:hra	27
+biolink:related_to	ccf:has_reference_organ	infores:hra	1083
 biolink:related_to	ccf:illustration_node	infores:hra	230
-biolink:related_to	ccf:representation_of	infores:hra	1274
+biolink:related_to	ccf:representation_of	infores:hra	110
 biolink:related_to	hpokg:shown_in_ftu	infores:hra-hpo-kg	1915
 biolink:related_to	hpokg:shown_in_ref_organ	infores:hra-hpo-kg	16613
 biolink:same_as	skos:exactMatch	infores:hgnc	5549

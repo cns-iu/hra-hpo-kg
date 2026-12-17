@@ -94,11 +94,11 @@ Generated from release v1.0. Properties are KGX columns / JSON keys; the RDF IRI
 
 | Property | RDF IRI | Records | Used on | Example |
 |---|---|---|---|---|
-| `agent_type` | `https://w3id.org/biolink/vocab/agent_type` | 768,488 | has_phenotype (606,061), has_part (31,055), related_to (29,639), subclass_of (25,917) | `"manual_agent"` |
-| `aggregator_knowledge_source` | `https://w3id.org/biolink/vocab/aggregator_knowledge_source` | 768,488 | has_phenotype (606,061), has_part (31,055), related_to (29,639), subclass_of (25,917) | `["infores:hra-hpo-kg"]` |
-| `knowledge_level` | `https://w3id.org/biolink/vocab/knowledge_level` | 768,488 | has_phenotype (606,061), has_part (31,055), related_to (29,639), subclass_of (25,917) | `"knowledge_assertion"` |
-| `original_predicate` | `https://w3id.org/biolink/vocab/original_predicate` | 768,488 | has_phenotype (606,061), has_part (31,055), related_to (29,639), subclass_of (25,917) | `"ccf:biomarker"` |
-| `primary_knowledge_source` | `https://w3id.org/biolink/vocab/primary_knowledge_source` | 768,488 | has_phenotype (606,061), has_part (31,055), related_to (29,639), subclass_of (25,917) | `"infores:hra"` |
+| `agent_type` | `https://w3id.org/biolink/vocab/agent_type` | 768,407 | has_phenotype (606,061), has_part (31,055), related_to (29,558), subclass_of (25,917) | `"manual_agent"` |
+| `aggregator_knowledge_source` | `https://w3id.org/biolink/vocab/aggregator_knowledge_source` | 768,407 | has_phenotype (606,061), has_part (31,055), related_to (29,558), subclass_of (25,917) | `["infores:hra-hpo-kg"]` |
+| `knowledge_level` | `https://w3id.org/biolink/vocab/knowledge_level` | 768,407 | has_phenotype (606,061), has_part (31,055), related_to (29,558), subclass_of (25,917) | `"knowledge_assertion"` |
+| `original_predicate` | `https://w3id.org/biolink/vocab/original_predicate` | 768,407 | has_phenotype (606,061), has_part (31,055), related_to (29,558), subclass_of (25,917) | `"ccf:biomarker"` |
+| `primary_knowledge_source` | `https://w3id.org/biolink/vocab/primary_knowledge_source` | 768,407 | has_phenotype (606,061), has_part (31,055), related_to (29,558), subclass_of (25,917) | `"infores:hra"` |
 | `disease_context_qualifier` | `https://w3id.org/biolink/vocab/disease_context_qualifier` | 325,192 | has_phenotype (325,192) | `"MONDO:0009472"` |
 | `publications` | `https://w3id.org/biolink/vocab/publications` | 294,356 | has_phenotype (280,869), has_mode_of_inheritance (8,999), expresses (4,488) | `["https://doi.org/10.1111/imm.12469"]` |
 | `frequency_qualifier` | `https://w3id.org/biolink/vocab/frequency_qualifier` | 293,851 | has_phenotype (293,846), has_mode_of_inheritance (5) | `"HP:0040281"` |
@@ -131,7 +131,7 @@ Generated from release v1.0. Properties are KGX columns / JSON keys; the RDF IRI
 | `anatomical_context_qualifier` | `https://w3id.org/biolink/vocab/anatomical_context_qualifier` | 5,998 | expresses (5,998) | `["UBERON:0006855"]` |
 | `asctb_table` | `https://purl.humanatlas.io/graph/hra-hpo-kg#asctb_table` | 5,998 | expresses (5,998) | `["HRA:asct-b/ureter/v1.1"]` |
 | `biomarker_type` | `https://purl.humanatlas.io/graph/hra-hpo-kg#biomarker_type` | 5,998 | expresses (5,998) | `["gene"]` |
-| `level` | `https://purl.humanatlas.io/graph/hra-hpo-kg#level` | 3,446 | related_to (3,446) | `"organ"` |
+| `level` | `https://purl.humanatlas.io/graph/hra-hpo-kg#level` | 3,365 | related_to (3,365) | `"organ"` |
 | `onset_qualifier` | `https://w3id.org/biolink/vocab/onset_qualifier` | 3,041 | has_phenotype (3,041) | `"HP:0003621"` |
 | `match_string` | `https://w3id.org/sssom/match_string` | 2,718 | related_to (2,718) | `"kidney"` |
 | `object_preprocessing` | `https://w3id.org/sssom/object_preprocessing` | 2,718 | related_to (2,718) | `"semapv:CaseNormalization|semapv:PunctuationElemination|s...` |

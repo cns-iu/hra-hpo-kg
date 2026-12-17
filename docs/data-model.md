@@ -59,7 +59,8 @@ Each edge has these properties:
 | Cell | `located_in` | Anatomy | ccf:ccf_located_in (`primary` for the most specific structure) | `infores:hra` | enriched |
 | Cell | `subclass_of` | Cell | ccf:ccf_ct_isa | `infores:hra` | enriched |
 | Cell | `expresses` | Gene / ChemicalEntity | ccf:biomarker (`biomarker_type` gene, protein, …; ASCT+B table and publications) | `infores:hra` | enriched |
-| Illustration | `related_to` | Anatomy, Cell | ccf:representation_of / ccf:illustration_node | `infores:hra` | enriched |
+| 3D reference organ | `related_to` | Anatomy | ccf:representation_of (the organ; `level` organ); ccf:has_reference_organ (each structure the 3D model includes; `level` ref_organ) | `infores:hra` | enriched |
+| 2D FTU illustration | `related_to` | Anatomy, Cell | ccf:representation_of (the FTU), ccf:ccf_located_in (its organ), ccf:illustration_node (cell types and structures drawn in it); see `level` | `infores:hra` | enriched |
 | Tissue block | `produces` | Dataset | ccf:generates_dataset | `infores:hra` | enriched |
 | Tissue block | `located_in` | Anatomy | ccf:collides_with (3D registration) | `infores:hra` | enriched |
 | Dataset, Anatomy | `has_part` | Cell | ccf:has_cell_summary (`cell_count`, `percentage_of_total`, `cell_annotation_method`, `sex`) | `infores:hra` | enriched |

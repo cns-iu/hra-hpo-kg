@@ -25,7 +25,8 @@ working queries to copy from.
   - Anatomy `part_of` Anatomy, with the closure marked `hpokg:entailed`;
   - Cell `located_in` Anatomy, and Cell `subclass_of` Cell;
   - Cell `biolink:expresses` HGNC (HRA biomarkers);
-  - illustration `related_to` terms;
+  - illustration `related_to` terms (`level`: ftu, organ, inside_ftu for 2D; organ, ref_organ for the structures a
+    3D model includes);
   - tissue block `produces` dataset, and tissue block `located_in` anatomy;
   - dataset or anatomy `has_part` cell, with `hpokg:cell_count` and `hpokg:percentage_of_total`.
 - Edge properties are on reified statements, with the same id in both encodings:

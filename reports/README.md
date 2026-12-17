@@ -11,7 +11,7 @@ See also [paper-reconciliation.md](paper-reconciliation.md) (derived links compa
 | Query | Rows | Graph | Summary |
 |---|---|---|---|
 | [01-node-counts](reports/01-node-counts.tsv) | 9 | enriched | Nodes per Biolink category |
-| [02-edge-counts](reports/02-edge-counts.tsv) | 30 | enriched | Edges per Biolink predicate, original relation and primary knowledge source |
+| [02-edge-counts](reports/02-edge-counts.tsv) | 31 | enriched | Edges per Biolink predicate, original relation and primary knowledge source |
 | [03-edge-types](reports/03-edge-types.tsv) | 27 | enriched | Edges per subject category, predicate and object category (the shape of the graph) |
 | [04-mappings-by-relation](reports/04-mappings-by-relation.tsv) | 24 | enriched | SSSOM mappings per target ontology, HPO relation (predicate_id) and justification (direct / propagated) |
 | [05-mapping-hra-coverage](reports/05-mapping-hra-coverage.tsv) | 6 | enriched | How many mappings, HPO terms and UBERON/CL targets reach the HRA (target is an ASCT+B term or shown in a 2D FTU / 3D organ), by link type |
@@ -50,7 +50,7 @@ Query: [`queries/reports/01-node-counts.rq`](https://github.com/cns-iu/hra-hpo-k
 
 Edges per Biolink predicate, original relation and primary knowledge source
 
-Query: [`queries/reports/02-edge-counts.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/02-edge-counts.rq) · 30 rows · [TSV](reports/02-edge-counts.tsv)
+Query: [`queries/reports/02-edge-counts.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/02-edge-counts.rq) · 31 rows · [TSV](reports/02-edge-counts.tsv)
 
 | predicate | original_predicate | primary_knowledge_source | edges |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Query: [`queries/reports/02-edge-counts.rq`](https://github.com/cns-iu/hra-hpo-k
 | biolink:related_to | RO:0002314 | infores:hpo-uberon-cl-mappings | 2336 |
 | biolink:related_to | hpokg:shown_in_ftu | infores:hra-hpo-kg | 1915 |
 
-_First 15 of 30 rows._
+_First 15 of 31 rows._
 
 ### 03-edge-types
 

@@ -397,17 +397,21 @@ class Builder:
                                      key="primary", props={"level": "organ"}))
         for curie in self._ftus:
             self.illustration_node(curie)
+        # original relation of each term-image-links level (3D: a spatial entity ccf:has_reference_organ the organ
+        # and is a ccf:representation_of the structure it models)
+        originals = {"ftu": "ccf:representation_of", "organ": "ccf:ccf_located_in",
+                     "inside_ftu": "ccf:illustration_node", "ref_organ": "ccf:has_reference_organ"}
         for row in self.inputs.hra("term-image-links"):
-            illustration, term = row["illustration"], row["term"]
+            illustration, term, level = row["illustration"], row["term"], row["level"]
             if illustration not in self._ftus and illustration not in self._ref_organs:
                 continue
+            if level == "ref_organ" and term == self._ref_organs[illustration]["representation_of"]:
+                continue  # the organ itself: already linked above (ccf:representation_of)
             self.illustration_node(illustration)
             self._hra_node(term)
-            original_predicate = "ccf:illustration_node" if row["level"] == "inside_ftu" else (
-                "ccf:ccf_located_in" if row["level"] == "organ" else "ccf:representation_of")
             self.graph.add_edge(Edge(subject=illustration, predicate=predicate, object=term,
-                                     original_predicate=original_predicate, primary_knowledge_source=HRA,
-                                     key=row["level"], props={"level": row["level"]}))
+                                     original_predicate=originals[level], primary_knowledge_source=HRA,
+                                     key=level, props={"level": level}))
 
     def add_hrapop(self) -> None:
         """Aggregated experimental data from HRApop: tissue blocks, datasets and their cell type populations.

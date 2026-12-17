@@ -35,7 +35,7 @@
   },
   "hpo_annotations_version": "2026-12-09",
   "nodes": 53070,
-  "edges": 768488,
+  "edges": 768407,
   "node_categories": {
     "biolink:AnatomicalEntity": 5895,
     "biolink:Cell": 1550,
@@ -58,7 +58,7 @@
     "biolink:located_in": 16670,
     "biolink:part_of": 21805,
     "biolink:produces": 807,
-    "biolink:related_to": 29639,
+    "biolink:related_to": 29558,
     "biolink:same_as": 5549,
     "biolink:subclass_of": 25917
   },
@@ -207,8 +207,8 @@
       "subject_category": "biolink:Dataset",
       "predicate": "biolink:related_to",
       "object_category": "biolink:AnatomicalEntity",
-      "original_predicate": "ccf:representation_of",
-      "count": 1274
+      "original_predicate": "ccf:has_reference_organ",
+      "count": 1083
     },
     {
       "subject_category": "biolink:MaterialSample",
@@ -258,6 +258,13 @@
       "object_category": "biolink:AnatomicalEntity",
       "original_predicate": "RO:0002503",
       "count": 179
+    },
+    {
+      "subject_category": "biolink:Dataset",
+      "predicate": "biolink:related_to",
+      "object_category": "biolink:AnatomicalEntity",
+      "original_predicate": "ccf:representation_of",
+      "count": 110
     },
     {
       "subject_category": "biolink:PhenotypicFeature",

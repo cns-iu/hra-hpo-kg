@@ -9,7 +9,7 @@ biolink:Cell	biolink:expresses	biolink:Gene	5664
 biolink:Cell	biolink:located_in	biolink:AnatomicalEntity	14918
 biolink:Cell	biolink:subclass_of	biolink:Cell	1370
 biolink:Dataset	biolink:has_part	biolink:Cell	14489
-biolink:Dataset	biolink:related_to	biolink:AnatomicalEntity	1325
+biolink:Dataset	biolink:related_to	biolink:AnatomicalEntity	1244
 biolink:Dataset	biolink:related_to	biolink:Cell	206
 biolink:Disease	biolink:has_mode_of_inheritance	biolink:GeneticInheritance	8999
 biolink:Disease	biolink:has_phenotype	biolink:PhenotypicFeature	280869

@@ -2,7 +2,7 @@
   "variant": "enriched",
   "biolink_version": "4.6.0",
   "nodes": 53070,
-  "edges": 768488,
+  "edges": 768407,
   "ok": true,
   "errors": {},
   "warnings": {

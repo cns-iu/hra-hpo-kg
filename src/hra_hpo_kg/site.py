@@ -127,6 +127,12 @@ def write_index(version: str, downloads: dict[str, list[dict[str, Any]]]) -> Non
         "",
         "![HRA-HPO KG overview](assets/kg-overview.png)",  # docs/assets/kg-overview.png (kept in git)
         "",
+        ("The same example as stored in the KG: Biolink categories (node headers), Biolink predicates (bold), and the "
+        "original relations and edge properties (grey). Green edges are created by this work, purple edges come from "
+        "the HPO annotations (both in the light graph), and dashed edges are in the enriched graph only."),
+        "",
+        "![The overview figure as Biolink nodes and edges](assets/kg-kgx-model.svg)",  # scripts/diagrams/kgx_diagram.py
+        "",
         f"## Release {version}",
         "",
         "| | light | enriched |",

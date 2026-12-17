@@ -8,12 +8,16 @@ The HRA-HPO knowledge graph connects the [Human Phenotype Ontology](https://hpo.
 
 ![HRA-HPO KG overview](assets/kg-overview.png)
 
+The same example as stored in the KG: Biolink categories (node headers), Biolink predicates (bold), and the original relations and edge properties (grey). Green edges are created by this work, purple edges come from the HPO annotations (both in the light graph), and dashed edges are in the enriched graph only.
+
+![The overview figure as Biolink nodes and edges](assets/kg-kgx-model.svg)
+
 ## Release v1.0
 
 | | light | enriched |
 |---|---|---|
 | nodes | 40,481 | 53,070 |
-| edges | 664,705 | 768,488 |
+| edges | 664,705 | 768,407 |
 
 - **light**: only the nodes and edges this work creates (phenotype-anatomy/cell type mappings, phenotype links to 2D FTUs and 3D organs, same-gene links and the HPO annotations). It is loaded into the HRA KG as `https://purl.humanatlas.io/graph/hra-hpo-kg` and joined with the HRA's other named graphs at query time.
 - **enriched**: the light graph plus definitions, synonyms and cross-references, the HPO hierarchy, the HRA's ASCT+B relations (part of, located in, cell type markers), 3D reference organs, 2D FTUs and aggregated HRApop experimental data, so it can be used on its own.
@@ -42,7 +46,7 @@ Source versions: biolink `v4.6.0`, cl `2026-11-13`, ds-graphs `v2025`, hgnc `202
 | [hra-hpo-kg-enriched.kgx.tar.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched.kgx.tar.gz) | KGX TSV (nodes.tsv, edges.tsv, metadata.json) (release asset) | 27.3 MB |
 | [graph.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-graph.ttl.gz) | RDF, plain triples (no edge properties) (release asset) | 7.0 MB |
 | [graph.rdf12.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-graph.rdf12.ttl.gz) | RDF 1.2 Turtle (edge properties on reifiers of triple terms) (release asset) | 33.9 MB |
-| [graph.reified.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-graph.reified.ttl.gz) | RDF with rdf:Statement reification (Blazegraph, QLever, any RDF 1.1 store) (release asset) | 34.1 MB |
+| [graph.reified.ttl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-graph.reified.ttl.gz) | RDF with rdf:Statement reification (Blazegraph, QLever, any RDF 1.1 store) (release asset) | 34.0 MB |
 | [nodes.jsonl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-nodes.jsonl.gz) | KGX JSON Lines, nodes (release asset) | 3.4 MB |
 | [edges.jsonl.gz](https://github.com/cns-iu/hra-hpo-kg/releases/download/v1.0/hra-hpo-kg-enriched-edges.jsonl.gz) | KGX JSON Lines, edges (release asset) | 26.6 MB |
 | [metadata.json](downloads/v1.0/enriched/metadata.json) | Sources, versions and counts | 12 kB |
@@ -80,7 +84,7 @@ Source versions: biolink `v4.6.0`, cl `2026-11-13`, ds-graphs `v2025`, hgnc `202
 | biolink:PhenotypicFeature | biolink:related_to | biolink:AnatomicalEntity | BFO:0000050 | 1,883 |
 | biolink:MaterialSample | biolink:located_in | biolink:AnatomicalEntity | ccf:collides_with | 1,742 |
 | biolink:Cell | biolink:subclass_of | biolink:Cell | ccf:ccf_ct_isa | 1,370 |
-| biolink:Dataset | biolink:related_to | biolink:AnatomicalEntity | ccf:representation_of | 1,274 |
+| biolink:Dataset | biolink:related_to | biolink:AnatomicalEntity | ccf:has_reference_organ | 1,083 |
 | biolink:MaterialSample | biolink:produces | biolink:Dataset | ccf:generates_dataset | 807 |
 | biolink:Gene | biolink:contributes_to | biolink:Disease | RO:0003304 | 575 |
 | biolink:PhenotypicFeature | biolink:related_to | biolink:AnatomicalEntity | BFO:0000066 | 448 |
@@ -88,6 +92,7 @@ Source versions: biolink `v4.6.0`, cl `2026-11-13`, ds-graphs `v2025`, hgnc `202
 | biolink:PhenotypicFeature | biolink:related_to | biolink:Cell | RO:0000052 | 288 |
 | biolink:Dataset | biolink:related_to | biolink:Cell | ccf:illustration_node | 206 |
 | biolink:PhenotypicFeature | biolink:related_to | biolink:AnatomicalEntity | RO:0002503 | 179 |
+| biolink:Dataset | biolink:related_to | biolink:AnatomicalEntity | ccf:representation_of | 110 |
 | biolink:PhenotypicFeature | biolink:related_to | biolink:Cell | RO:0002314 | 101 |
 | biolink:PhenotypicFeature | biolink:related_to | biolink:Cell | RO:0002503 | 66 |
 | biolink:GeneticInheritance | biolink:subclass_of | biolink:GeneticInheritance | rdfs:subClassOf | 40 |
