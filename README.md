@@ -6,7 +6,7 @@ Human Reference Atlas* (Altay et al., in preparation). The graph follows the
 [Biolink Model](https://biolink.github.io/biolink-model/) and is distributed as [KGX](https://github.com/biolink/kgx)
 (TSV and JSON Lines), RDF 1.2, and reified RDF (Blazegraph, QLever).
 
-![HRA-HPO KG overview](image.png)
+![HRA-HPO KG overview: nodes and edges](docs/assets/kg-overview.png)
 
 - HPO phenotypes link to the Uberon anatomical structures and Cell Ontology cell types they affect. The links are
   the SSSOM mappings in [P2GX/hpo-uberon-cl-mappings](https://github.com/P2GX/hpo-uberon-cl-mappings).

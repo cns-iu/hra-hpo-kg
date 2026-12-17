@@ -125,7 +125,7 @@ def write_index(version: str, downloads: dict[str, list[dict[str, Any]]]) -> Non
         "gene. The graph uses the [Biolink Model](https://biolink.github.io/biolink-model/) and is distributed as "
         "[KGX](https://github.com/biolink/kgx), RDF 1.2 and reified RDF."),
         "",
-        "![HRA-HPO KG overview](assets/kg-overview.png)",
+        "![HRA-HPO KG overview](assets/kg-overview.png)",  # docs/assets/kg-overview.png (kept in git)
         "",
         f"## Release {version}",
         "",
@@ -233,10 +233,6 @@ def build_hra_do(version: str) -> None:
 
 def build_site() -> None:
     version = kg_version()
-    (DOCS / "assets").mkdir(parents=True, exist_ok=True)
-    figure = ROOT / "image.png"
-    if figure.exists():
-        shutil.copy2(figure, DOCS / "assets" / "kg-overview.png")
     downloads = build_downloads(version)
     write_index(version, downloads)
     write_data_dictionary(version)
