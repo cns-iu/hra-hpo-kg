@@ -69,7 +69,7 @@ uv run hra-hpo-kg check-updates   # which sources have a newer release than data
 | `scripts/40-rdf.sh` | Writes the RDF files. |
 | `scripts/50-validate.sh` | Validates against Biolink: categories, predicates, enums, domain/range and dangling edges. Also runs `pytest`. |
 | `scripts/60-reports.sh` | Runs [queries/reports/](queries/reports/) and [queries/examples/](queries/examples/) and writes [reports/](reports/README.md). |
-| `scripts/70-site.sh` | Builds the GitHub Pages site in [docs/](docs/) and the HRA digital object in `hra-do/`. |
+| `scripts/70-site.sh` | Redraws the KGX model diagram from the enriched graph, then builds the GitHub Pages site in [docs/](docs/) and the HRA digital object in `hra-do/`. |
 
 To use a new release, change its version in `config/sources.yaml` and run `./run.sh` again. Use `latest` to track
 the newest release. Downloads are skipped when the version has not changed. See [docs/building.md](docs/building.md).
