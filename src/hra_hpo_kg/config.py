@@ -28,6 +28,7 @@ MANIFEST = RAW_DIR / "manifest.json"
 # Identifiers of this knowledge graph.
 KG_INFORES = "infores:hra-hpo-kg"
 KG_IRI = "https://purl.humanatlas.io/graph/hra-hpo-kg"
+REPO_URL = "https://github.com/cns-iu/hra-hpo-kg"  # links from generated docs to files outside docs/
 BIOLINK = "https://w3id.org/biolink/vocab/"
 
 

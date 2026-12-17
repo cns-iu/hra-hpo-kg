@@ -23,7 +23,7 @@ from typing import Any
 
 import yaml
 
-from .config import CONFIG_DIR, DIST_DIR, ROOT, kg_version
+from .config import CONFIG_DIR, DIST_DIR, REPO_URL, ROOT, kg_version
 from .report import REPORTS_DIR
 from .writers.kgx import read_jsonl
 from .writers.rdf import property_iri
@@ -101,7 +101,7 @@ def build_downloads(version: str) -> dict[str, list[dict[str, Any]]]:
             files[variant].append({
                 "name": name, "description": description, "size": size, "on_pages": on_pages,
                 "href": f"downloads/{version}/{variant}/{name}" if on_pages else
-                f"https://github.com/cns-iu/hra-hpo-kg/releases/download/{version}/{release_name}",
+                f"{REPO_URL}/releases/download/{version}/{release_name}",
             })
     return files
 

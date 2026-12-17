@@ -24,7 +24,7 @@ from pathlib import Path
 
 import pyoxigraph as ox
 
-from .config import DIST_DIR, KG_IRI, QUERIES_DIR, ROOT, Manifest, kg_version
+from .config import DIST_DIR, KG_IRI, QUERIES_DIR, REPO_URL, ROOT, Manifest, kg_version
 from .hra import GRAPHS, load_store, run_query, write_tsv
 
 log = logging.getLogger(__name__)
@@ -105,7 +105,7 @@ def write_readme(sections: dict[str, list[dict]], versions: dict[str, str]) -> N
         for r in results:
             lines += [f"### {r['name']}", "", r["summary"], "",
                       (f"Query: [`queries/{'reports' if title == 'Reports' else 'examples'}/{r['name']}.rq`]"
-                      f"(../queries/{'reports' if title == 'Reports' else 'examples'}/{r['name']}.rq) · "
+                      f"({REPO_URL}/blob/main/queries/{'reports' if title == 'Reports' else 'examples'}/{r['name']}.rq) · "
                       f"{r['rows']} rows · [TSV]({r['path']})"), ""]
             if r["preview"]:
                 lines += [_md_table(r["columns"], r["preview"]), ""]
@@ -174,7 +174,9 @@ def reconcile_with_paper(manifest: Manifest) -> None:
         (f"This build uses HPO {hp_version}, HRA {manifest.version('hra')} and the mappings "
         f"{manifest.version('sssom')}; the paper used HPO 2026-09-01 (the mappings' HPO release) and HRA v2.6, so "
         "differences in the 3D organ links mostly come from HPO terms added, moved or obsoleted since then."),
-        "Differences are listed in [paper-reconciliation/](paper-reconciliation/).",
+        ("The differing links are listed in "
+        "[2d-ftu-links-differences.tsv](paper-reconciliation/2d-ftu-links-differences.tsv) and "
+        "[3d-organ-links-differences.tsv](paper-reconciliation/3d-organ-links-differences.tsv)."),
         "",
     ]
     lines += compare("2D FTU links", ours_ftu, paper_ftu, "ftu")

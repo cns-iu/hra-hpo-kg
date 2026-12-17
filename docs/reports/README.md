@@ -32,7 +32,7 @@ See also [paper-reconciliation.md](paper-reconciliation.md) (derived links compa
 
 Nodes per Biolink category
 
-Query: [`queries/reports/01-node-counts.rq`](../queries/reports/01-node-counts.rq) · 9 rows · [TSV](reports/01-node-counts.tsv)
+Query: [`queries/reports/01-node-counts.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/01-node-counts.rq) · 9 rows · [TSV](reports/01-node-counts.tsv)
 
 | category | nodes |
 |---|---|
@@ -50,7 +50,7 @@ Query: [`queries/reports/01-node-counts.rq`](../queries/reports/01-node-counts.r
 
 Edges per Biolink predicate, original relation and primary knowledge source
 
-Query: [`queries/reports/02-edge-counts.rq`](../queries/reports/02-edge-counts.rq) · 30 rows · [TSV](reports/02-edge-counts.tsv)
+Query: [`queries/reports/02-edge-counts.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/02-edge-counts.rq) · 30 rows · [TSV](reports/02-edge-counts.tsv)
 
 | predicate | original_predicate | primary_knowledge_source | edges |
 |---|---|---|---|
@@ -76,7 +76,7 @@ _First 15 of 30 rows._
 
 Edges per subject category, predicate and object category (the shape of the graph)
 
-Query: [`queries/reports/03-edge-types.rq`](../queries/reports/03-edge-types.rq) · 27 rows · [TSV](reports/03-edge-types.tsv)
+Query: [`queries/reports/03-edge-types.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/03-edge-types.rq) · 27 rows · [TSV](reports/03-edge-types.tsv)
 
 | subject_category | predicate | object_category | edges |
 |---|---|---|---|
@@ -102,7 +102,7 @@ _First 15 of 27 rows._
 
 SSSOM mappings per target ontology, HPO relation (predicate_id) and justification (direct / propagated)
 
-Query: [`queries/reports/04-mappings-by-relation.rq`](../queries/reports/04-mappings-by-relation.rq) · 24 rows · [TSV](reports/04-mappings-by-relation.tsv)
+Query: [`queries/reports/04-mappings-by-relation.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/04-mappings-by-relation.rq) · 24 rows · [TSV](reports/04-mappings-by-relation.tsv)
 
 | ontology | original_predicate | mapping_justification | mappings | hpo_terms | targets |
 |---|---|---|---|---|---|
@@ -128,7 +128,7 @@ _First 15 of 24 rows._
 
 How many mappings, HPO terms and UBERON/CL targets reach the HRA (target is an ASCT+B term or shown in a 2D FTU / 3D organ), by link type
 
-Query: [`queries/reports/05-mapping-hra-coverage.rq`](../queries/reports/05-mapping-hra-coverage.rq) · 6 rows · [TSV](reports/05-mapping-hra-coverage.tsv)
+Query: [`queries/reports/05-mapping-hra-coverage.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/05-mapping-hra-coverage.rq) · 6 rows · [TSV](reports/05-mapping-hra-coverage.tsv)
 
 | ontology | link | mappings | hpo_terms | targets | targets_in_hra | hpo_terms_reaching_hra |
 |---|---|---|---|---|---|---|
@@ -143,7 +143,7 @@ Query: [`queries/reports/05-mapping-hra-coverage.rq`](../queries/reports/05-mapp
 
 Share of HRA ASCT+B anatomical structures and cell types that at least one HPO phenotype is mapped to
 
-Query: [`queries/reports/06-hra-terms-with-phenotypes.rq`](../queries/reports/06-hra-terms-with-phenotypes.rq) · 2 rows · [TSV](reports/06-hra-terms-with-phenotypes.tsv)
+Query: [`queries/reports/06-hra-terms-with-phenotypes.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/06-hra-terms-with-phenotypes.rq) · 2 rows · [TSV](reports/06-hra-terms-with-phenotypes.tsv)
 
 | asctb_type | hra_terms | with_phenotype | percent |
 |---|---|---|---|
@@ -154,7 +154,7 @@ Query: [`queries/reports/06-hra-terms-with-phenotypes.rq`](../queries/reports/06
 
 HRA anatomical structures and cell types ranked by the number of HPO phenotypes mapped to them
 
-Query: [`queries/reports/07-hra-terms-by-phenotype-count.rq`](../queries/reports/07-hra-terms-by-phenotype-count.rq) · 483 rows · [TSV](reports/07-hra-terms-by-phenotype-count.tsv)
+Query: [`queries/reports/07-hra-terms-by-phenotype-count.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/07-hra-terms-by-phenotype-count.rq) · 483 rows · [TSV](reports/07-hra-terms-by-phenotype-count.tsv)
 
 | term | label | category | phenotypes | direct_phenotypes |
 |---|---|---|---|---|
@@ -180,7 +180,7 @@ _First 15 of 483 rows._
 
 HPO phenotypes per HRA 3D reference organ (via the organ's HPO branch roots), with the annotated diseases
 
-Query: [`queries/reports/08-phenotypes-per-3d-organ.rq`](../queries/reports/08-phenotypes-per-3d-organ.rq) · 35 rows · [TSV](reports/08-phenotypes-per-3d-organ.tsv)
+Query: [`queries/reports/08-phenotypes-per-3d-organ.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/08-phenotypes-per-3d-organ.rq) · 35 rows · [TSV](reports/08-phenotypes-per-3d-organ.tsv)
 
 | organ | phenotypes | branch_roots | root_status | models | diseases |
 |---|---|---|---|---|---|
@@ -206,7 +206,7 @@ _First 15 of 35 rows._
 
 HPO phenotypes per HRA 2D FTU illustration, split into links to the FTU's organ and links to the FTU or a cell type / structure drawn in it
 
-Query: [`queries/reports/09-phenotypes-per-2d-ftu.rq`](../queries/reports/09-phenotypes-per-2d-ftu.rq) · 27 rows · [TSV](reports/09-phenotypes-per-2d-ftu.tsv)
+Query: [`queries/reports/09-phenotypes-per-2d-ftu.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/09-phenotypes-per-2d-ftu.rq) · 27 rows · [TSV](reports/09-phenotypes-per-2d-ftu.tsv)
 
 | ftu | label | phenotypes | organ_level | inside_ftu | linking_terms |
 |---|---|---|---|---|---|
@@ -232,7 +232,7 @@ _First 15 of 27 rows._
 
 Totals of the phenotype to illustration links (paper: 632 HPO terms to 27 FTUs, 179 inside an FTU; 3D organs)
 
-Query: [`queries/reports/10-illustration-link-totals.rq`](../queries/reports/10-illustration-link-totals.rq) · 4 rows · [TSV](reports/10-illustration-link-totals.tsv)
+Query: [`queries/reports/10-illustration-link-totals.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/10-illustration-link-totals.rq) · 4 rows · [TSV](reports/10-illustration-link-totals.tsv)
 
 | link_type | links | hpo_terms | illustrations | ftus_or_organs |
 |---|---|---|---|---|
@@ -245,7 +245,7 @@ Query: [`queries/reports/10-illustration-link-totals.rq`](../queries/reports/10-
 
 Mapping coverage per top-level HPO category (children of Phenotypic abnormality), as in the paper's Figure 4
 
-Query: [`queries/reports/11-hpo-category-coverage.rq`](../queries/reports/11-hpo-category-coverage.rq) · 23 rows · [TSV](reports/11-hpo-category-coverage.tsv)
+Query: [`queries/reports/11-hpo-category-coverage.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/11-hpo-category-coverage.rq) · 23 rows · [TSV](reports/11-hpo-category-coverage.tsv)
 
 | category | label | terms | uberon_linked | cl_linked | uberon_percent | cl_percent |
 |---|---|---|---|---|---|---|
@@ -271,7 +271,7 @@ _First 15 of 23 rows._
 
 How many annotated diseases and genes reach the HRA through their phenotypes (mapped term in HRA, 2D FTU, 3D organ)
 
-Query: [`queries/reports/12-disease-and-gene-reach.rq`](../queries/reports/12-disease-and-gene-reach.rq) · 2 rows · [TSV](reports/12-disease-and-gene-reach.tsv)
+Query: [`queries/reports/12-disease-and-gene-reach.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/12-disease-and-gene-reach.rq) · 2 rows · [TSV](reports/12-disease-and-gene-reach.tsv)
 
 | entity | annotated | with_mapped_phenotype | reaching_hra_term | reaching_2d_ftu | reaching_3d_organ |
 |---|---|---|---|---|---|
@@ -282,7 +282,7 @@ Query: [`queries/reports/12-disease-and-gene-reach.rq`](../queries/reports/12-di
 
 HRA biomarker genes that are also HPO disease genes (NCBIGene same_as HGNC), with their cell types and diseases
 
-Query: [`queries/reports/13-hra-biomarkers-that-are-disease-genes.rq`](../queries/reports/13-hra-biomarkers-that-are-disease-genes.rq) · 780 rows · [TSV](reports/13-hra-biomarkers-that-are-disease-genes.tsv)
+Query: [`queries/reports/13-hra-biomarkers-that-are-disease-genes.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/13-hra-biomarkers-that-are-disease-genes.rq) · 780 rows · [TSV](reports/13-hra-biomarkers-that-are-disease-genes.tsv)
 
 | hgnc | symbol | marker_of_cell_types | diseases | phenotypes |
 |---|---|---|---|---|
@@ -308,7 +308,7 @@ _First 15 of 780 rows._
 
 Disease nodes by identifier namespace (MONDO after normalization; OMIM/ORPHA/DECIPHER where MONDO has no 1:1 exact match)
 
-Query: [`queries/reports/14-disease-normalization.rq`](../queries/reports/14-disease-normalization.rq) · 4 rows · [TSV](reports/14-disease-normalization.tsv)
+Query: [`queries/reports/14-disease-normalization.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/14-disease-normalization.rq) · 4 rows · [TSV](reports/14-disease-normalization.tsv)
 
 | namespace | diseases | with_source_xref |
 |---|---|---|
@@ -321,7 +321,7 @@ Query: [`queries/reports/14-disease-normalization.rq`](../queries/reports/14-dis
 
 HPO disease annotations by aspect (P phenotype, I inheritance, C clinical course, M modifier) and negation (NOT annotations are reified but not asserted)
 
-Query: [`queries/reports/15-annotation-qualifiers.rq`](../queries/reports/15-annotation-qualifiers.rq) · 7 rows · [TSV](reports/15-annotation-qualifiers.tsv)
+Query: [`queries/reports/15-annotation-qualifiers.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/15-annotation-qualifiers.rq) · 7 rows · [TSV](reports/15-annotation-qualifiers.tsv)
 
 | aspect | negated | annotations | diseases | with_frequency | with_onset |
 |---|---|---|---|---|---|
@@ -337,7 +337,7 @@ Query: [`queries/reports/15-annotation-qualifiers.rq`](../queries/reports/15-ann
 
 Cell types that phenotypes are mapped to and the HRApop experimental data about them (datasets and atlas-level anatomical structures)
 
-Query: [`queries/reports/16-hrapop-mapped-cell-types.rq`](../queries/reports/16-hrapop-mapped-cell-types.rq) · 78 rows · [TSV](reports/16-hrapop-mapped-cell-types.tsv)
+Query: [`queries/reports/16-hrapop-mapped-cell-types.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/16-hrapop-mapped-cell-types.rq) · 78 rows · [TSV](reports/16-hrapop-mapped-cell-types.tsv)
 
 | cell_type | label | phenotypes | datasets | anatomical_structures | cells_in_datasets |
 |---|---|---|---|---|---|
@@ -363,7 +363,7 @@ _First 15 of 78 rows._
 
 Mapped HPO terms that are obsolete in the HPO release used for the build (mappings made with an older HPO), with replacements
 
-Query: [`queries/reports/17-obsolete-terms-in-mappings.rq`](../queries/reports/17-obsolete-terms-in-mappings.rq) · 6 rows · [TSV](reports/17-obsolete-terms-in-mappings.tsv)
+Query: [`queries/reports/17-obsolete-terms-in-mappings.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/reports/17-obsolete-terms-in-mappings.rq) · 6 rows · [TSV](reports/17-obsolete-terms-in-mappings.tsv)
 
 | phenotype | label | replaced_by |
 |---|---|---|
@@ -391,7 +391,7 @@ Query: [`queries/reports/17-obsolete-terms-in-mappings.rq`](../queries/reports/1
 
 For cell types that phenotypes are mapped to, their share of cells in HRA anatomical structures (HRApop atlas-level summaries, mean over annotation tools and sexes)
 
-Query: [`queries/examples/cell-type-populations.rq`](../queries/examples/cell-type-populations.rq) · 1273 rows · [TSV](examples/cell-type-populations.tsv)
+Query: [`queries/examples/cell-type-populations.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/cell-type-populations.rq) · 1273 rows · [TSV](examples/cell-type-populations.tsv)
 
 | cell_type | cell_type_label | structure | structure_label | phenotypes | mean_percent_of_cells | summaries |
 |---|---|---|---|---|---|---|
@@ -417,7 +417,7 @@ _First 15 of 1273 rows._
 
 For one disease (permanent neonatal diabetes mellitus, MONDO:0100164), the anatomical structures, cell types, 2D FTUs and 3D organs its phenotypes are linked to
 
-Query: [`queries/examples/disease-anatomy-profile.rq`](../queries/examples/disease-anatomy-profile.rq) · 41 rows · [TSV](examples/disease-anatomy-profile.tsv)
+Query: [`queries/examples/disease-anatomy-profile.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/disease-anatomy-profile.rq) · 41 rows · [TSV](examples/disease-anatomy-profile.tsv)
 
 | phenotype | phenotype_label | link | target | target_label | in_hra |
 |---|---|---|---|---|---|
@@ -443,7 +443,7 @@ _First 15 of 41 rows._
 
 The paper's Figure 2 path: a disease whose gene is an HRA biomarker of a cell type that one of the disease's phenotypes is mapped to (disease -> phenotype -> cell type -> biomarker = same gene as the disease gene)
 
-Query: [`queries/examples/figure-path.rq`](../queries/examples/figure-path.rq) · 105 rows · [TSV](examples/figure-path.tsv)
+Query: [`queries/examples/figure-path.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/figure-path.rq) · 105 rows · [TSV](examples/figure-path.tsv)
 
 | disease | disease_label | phenotype | phenotype_label | cell_type | cell_type_label | gene | symbol |
 |---|---|---|---|---|---|---|---|
@@ -469,7 +469,7 @@ _First 15 of 105 rows._
 
 Genes whose HPO phenotypes are mapped to a cell type in which the HRA lists the same gene as a biomarker (gene -> phenotype -> cell type -> marker = the gene)
 
-Query: [`queries/examples/gene-phenotype-cell-coherence.rq`](../queries/examples/gene-phenotype-cell-coherence.rq) · 43 rows · [TSV](examples/gene-phenotype-cell-coherence.tsv)
+Query: [`queries/examples/gene-phenotype-cell-coherence.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/gene-phenotype-cell-coherence.rq) · 43 rows · [TSV](examples/gene-phenotype-cell-coherence.tsv)
 
 | symbol | cell_type_label | phenotypes | phenotype_labels |
 |---|---|---|---|
@@ -495,7 +495,7 @@ _First 15 of 43 rows._
 
 The kidney nephron 2D FTU (the paper's usage example): the structures and cell types drawn in it that phenotypes are linked to, with the number of phenotypes, annotated diseases and disease genes that are HRA biomarkers of a cell type drawn in the FTU
 
-Query: [`queries/examples/kidney-nephron-ftu.rq`](../queries/examples/kidney-nephron-ftu.rq) · 2 rows · [TSV](examples/kidney-nephron-ftu.tsv)
+Query: [`queries/examples/kidney-nephron-ftu.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/kidney-nephron-ftu.rq) · 2 rows · [TSV](examples/kidney-nephron-ftu.tsv)
 
 | level | term | term_label | phenotypes | diseases | disease_genes_that_are_ftu_markers |
 |---|---|---|---|---|---|
@@ -506,7 +506,7 @@ Query: [`queries/examples/kidney-nephron-ftu.rq`](../queries/examples/kidney-nep
 
 The Figure 2 path on the light graph, taking cell type biomarkers from the HRA collection's own graph (run this at the HRA KG SPARQL endpoint once the light graph is loaded there)
 
-Query: [`queries/examples/light-figure-path-with-hra.rq`](../queries/examples/light-figure-path-with-hra.rq) · 105 rows · [TSV](examples/light-figure-path-with-hra.tsv)
+Query: [`queries/examples/light-figure-path-with-hra.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/light-figure-path-with-hra.rq) · 105 rows · [TSV](examples/light-figure-path-with-hra.tsv)
 
 | disease | phenotype | cell_type | hgnc | gene |
 |---|---|---|---|---|
@@ -532,7 +532,7 @@ _First 15 of 105 rows._
 
 Phenotypes mapped to the kidney or any HRA structure that is part of it, using the light graph and the HRA's part_of closure (collection/hra/redundant)
 
-Query: [`queries/examples/light-phenotypes-within-organ.rq`](../queries/examples/light-phenotypes-within-organ.rq) · 415 rows · [TSV](examples/light-phenotypes-within-organ.tsv)
+Query: [`queries/examples/light-phenotypes-within-organ.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/light-phenotypes-within-organ.rq) · 415 rows · [TSV](examples/light-phenotypes-within-organ.tsv)
 
 | structure | structure_label | phenotypes |
 |---|---|---|
@@ -558,7 +558,7 @@ _First 15 of 415 rows._
 
 Heatmap input: number of HPO phenotypes per 3D reference organ and top-level HPO category
 
-Query: [`queries/examples/organ-by-category-matrix.rq`](../queries/examples/organ-by-category-matrix.rq) · 209 rows · [TSV](examples/organ-by-category-matrix.tsv)
+Query: [`queries/examples/organ-by-category-matrix.rq`](https://github.com/cns-iu/hra-hpo-kg/blob/main/queries/examples/organ-by-category-matrix.rq) · 209 rows · [TSV](examples/organ-by-category-matrix.tsv)
 
 | organ | category_label | phenotypes |
 |---|---|---|

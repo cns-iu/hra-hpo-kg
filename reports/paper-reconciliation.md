@@ -2,7 +2,7 @@
 
 Compares the links this build derives with the tables published with the HRA-HPO paper ([aybugealtay/HRA_HPO_paper](https://github.com/aybugealtay/HRA_HPO_paper), 2026-12-17+9e5daa3ec6).
 This build uses HPO v2026-12-09, HRA v2.6 and the mappings 2026-11-19+12b0997fdc; the paper used HPO 2026-09-01 (the mappings' HPO release) and HRA v2.6, so differences in the 3D organ links mostly come from HPO terms added, moved or obsoleted since then.
-Differences are listed in [paper-reconciliation/](paper-reconciliation/).
+The differing links are listed in [2d-ftu-links-differences.tsv](paper-reconciliation/2d-ftu-links-differences.tsv) and [3d-organ-links-differences.tsv](paper-reconciliation/3d-organ-links-differences.tsv).
 
 ## 2D FTU links
 
