@@ -30,7 +30,17 @@ scripts/neo4j-load.sh --help                            # all options (version, 
 Run it from a clone of this repository. It needs Docker, `uv` (for `uvx`) and `curl`, but not a build: without
 `dist/`, it downloads the release. By default
 the container is `hra-hpo-kg-neo4j`, with user `neo4j` and password `hra-hpo-kg`. To use a Neo4j server you already
-run, pass `--existing-server` and set `NEO4J_URI` and `NEO4J_IMPORT_DIR`.
+run, pass `--existing-server` and set `NEO4J_URI` (and `NEO4J_PASSWORD`). Also set `NEO4J_IMPORT_DIR` to the
+server's import folder. The server needs APOC with `apoc.import.file.enabled=true`. This mode runs `cypher-shell`
+from your `PATH`. cypher-shell 5 needs Java 17 or later. Without Java, a wrapper script named `cypher-shell` works:
+
+```bash
+#!/usr/bin/env bash
+exec docker run --rm -i --network host neo4j:5 cypher-shell "$@"
+```
+
+Before it deletes or loads anything, the script checks that the server can read a file it writes to
+`NEO4J_IMPORT_DIR`.
 
 The steps below do the same by hand.
 

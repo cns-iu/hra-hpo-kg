@@ -10,8 +10,9 @@
 #   --from local|release       dist/<version>/<variant>/*.jsonl or the GitHub release assets
 #                              (default: local if built, else release)
 #   --reset                    delete everything in the database first (otherwise a non-empty database is an error)
-#   --existing-server          use a running Neo4j instead of a Docker container; needs cypher-shell on PATH and
-#                              NEO4J_IMPORT_DIR = that server's import folder, with apoc.import.file.enabled=true
+#   --existing-server          use a running Neo4j 5.26+ with APOC instead of a Docker container; needs NEO4J_URI,
+#                              NEO4J_IMPORT_DIR = that server's import folder (apoc.import.file.enabled=true) and
+#                              cypher-shell on PATH (Java 17+; or a wrapper that runs it from the neo4j:5 image)
 #
 # Environment: NEO4J_URI (bolt://localhost:7687), NEO4J_USER (neo4j), NEO4J_PASSWORD (hra-hpo-kg),
 #   NEO4J_CONTAINER (hra-hpo-kg-neo4j), NEO4J_HTTP_PORT (7474), NEO4J_BOLT_PORT (7687),
@@ -77,18 +78,18 @@ else
   [ -n "${NEO4J_IMPORT_DIR:-}" ] || { echo "--existing-server needs NEO4J_IMPORT_DIR" >&2; exit 2; }
 fi
 log "waiting for Neo4j at $URI"
-for _ in $(seq 90); do cypher "RETURN 1" >/dev/null 2>&1 && break; sleep 2; done
+for _ in $(seq 90); do
+  if out=$(cypher "RETURN 1" 2>&1); then break; fi
+  case "$out" in
+    *[Uu]nauthorized*|*[Aa]uthentication*|*credentials*) echo "Neo4j refused the login: $out" >&2; exit 1 ;;
+  esac
+  sleep 2
+done
 cypher "RETURN 1" >/dev/null
 cypher "RETURN apoc.version()" >/dev/null 2>&1 || { echo "APOC is not installed on this server" >&2; exit 1; }
 
-nodes=$(cypher "MATCH (n) RETURN count(n)" | tail -1)
-if [ "$nodes" != 0 ]; then
-  if $RESET; then
-    log "deleting $nodes nodes"
-    cypher "MATCH (n) CALL (n) { DETACH DELETE n } IN TRANSACTIONS OF 10000 ROWS" >/dev/null
-  else
-    echo "the database has $nodes nodes; use --reset to delete them first" >&2; exit 1
-  fi
+if [ "$(cypher "MATCH (n) RETURN count(n)" | tail -1)" != 0 ] && ! $RESET; then
+  echo "the database is not empty; use --reset to delete its contents first" >&2; exit 1
 fi
 
 # 2. Files (JSON Lines: they keep numbers and booleans typed, TSV does not)
@@ -105,6 +106,24 @@ for f in nodes edges; do
     curl -fsSL "$url" | gunzip > "$IMPORT_DIR/$f.jsonl"
   fi
 done
+
+# the server must read the files we put in IMPORT_DIR: check with a fresh token
+token=$(date +%s%N)
+echo "{\"token\": \"$token\"}" > "$IMPORT_DIR/hra-hpo-kg-import-check.json"
+seen=$(cypher "CALL apoc.load.json('file:///hra-hpo-kg-import-check.json') YIELD value RETURN value.token" 2>&1 \
+  | tail -1 | tr -d '"') || true
+rm -f "$IMPORT_DIR/hra-hpo-kg-import-check.json"
+if [ "$seen" != "$token" ]; then
+  echo "Neo4j does not read files from $IMPORT_DIR (set NEO4J_IMPORT_DIR to the server's import folder," >&2
+  echo "and enable apoc.import.file.enabled): $seen" >&2
+  exit 1
+fi
+
+nodes=$(cypher "MATCH (n) RETURN count(n)" | tail -1)
+if [ "$nodes" != 0 ]; then  # only with --reset (checked above)
+  log "deleting $nodes nodes"
+  cypher "MATCH (n) CALL (n) { DETACH DELETE n } IN TRANSACTIONS OF 10000 ROWS" >/dev/null
+fi
 
 # 3. Nodes with KGX (also creates a uniqueness constraint on id per category label, incl. biolink:NamedThing)
 log "loading nodes with kgx $KGX_VERSION"
