@@ -50,10 +50,15 @@ source. Set a version (release tag, date or commit) to pin it, or `latest` to fo
 4. Check that validation passed (`dist/<version>/*/validation.json`).
 5. Diff `reports/` against the previous release (`git diff reports/`).
 6. Read `reports/paper-reconciliation.md`.
-7. Commit `reports/`, `docs/` and the config, and push. GitHub Pages serves `docs/` from `main`. The graph
+7. Load the build into Neo4j with `scripts/neo4j-load.sh --reset`. This needs Docker. The script fails if the node
+   or edge counts in Neo4j differ from the KGX files. Run the Cypher queries in [Neo4j](neo4j.md), and update the
+   counts and sample results on that page if they changed.
+8. Commit `reports/`, `docs/` and the config, and push. GitHub Pages serves `docs/` from `main`. The graph
    files are assets of the GitHub release named after `kg_version`. Upload them with `scripts/release.sh`, which
    creates the release or updates its assets.
-8. HRA KG: copy `hra-do/graph/hra-hpo-kg/<version>` into `hra-kg/digital-objects/graph/hra-hpo-kg/`. Then follow
+9. Check the published files: `scripts/neo4j-load.sh --from release --reset` downloads the release assets and loads
+   them. Then stop the server with `docker rm -f hra-hpo-kg-neo4j`.
+10. HRA KG: copy `hra-do/graph/hra-hpo-kg/<version>` into `hra-kg/digital-objects/graph/hra-hpo-kg/`. Then follow
    the hra-kg release workflow, which loads the DO into the HRA KG as
    `https://purl.humanatlas.io/graph/hra-hpo-kg`.
 

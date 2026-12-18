@@ -40,9 +40,14 @@ shows what changed.
    - `reports/reports/17-obsolete-terms-in-mappings.tsv`: mapped HP terms that are obsolete in the new HPO.
      Report them upstream to P2GX/hpo-uberon-cl-mappings.
    - Compare node and edge counts with the previous release (`git diff reports/reports/0[12]-*.tsv`).
+   - Neo4j: `scripts/neo4j-load.sh --reset` (Docker). It fails if the Neo4j counts differ from the KGX files. Run
+     the Cypher queries in `docs/neo4j.md`, and update the counts and sample results there if they changed. If
+     Neo4j already runs on port 7474 or 7687, set `NEO4J_HTTP_PORT` and `NEO4J_BOLT_PORT`. Remove the container
+     afterwards (`docker rm -f hra-hpo-kg-neo4j`).
 3. Log the bullets in the user's work log.
 4. **Ask the user before** doing any of these:
    - committing, pushing, or creating a GitHub release (large RDF files go up as release assets);
+     after the upload, check the assets with `scripts/neo4j-load.sh --from release --reset`;
    - copying `hra-do/graph/hra-hpo-kg/<version>` into `../hra-kg/digital-objects/graph/`;
    - deploying anything.
 
