@@ -4,9 +4,16 @@ title: Neo4j
 
 # Loading the HRA-HPO KG into Neo4j
 
-The KGX files load into [Neo4j](https://neo4j.com/) with the
-[KGX CLI](https://kgx.readthedocs.io/en/latest/reference/cli/kgx_cli.html#kgx-neo4j-upload). These steps were tested
-with KGX 2.8.0 and Neo4j 5.26 (Community) on the enriched graph v1.0. Loading takes about 3 minutes.
+The KGX files load into [Neo4j](https://neo4j.com/) in two steps. The
+[KGX CLI](https://kgx.readthedocs.io/en/latest/reference/cli/kgx_cli.html#kgx-neo4j-upload) loads the nodes. An
+[APOC](https://neo4j.com/docs/apoc/current/) query then creates one relationship per KGX edge. These steps were
+tested with KGX 2.8.0 and Neo4j 5.26 (Community) on the enriched graph v1.0. Loading takes about 1 minute.
+
+The edges need APOC because `kgx neo4j-upload` merges parallel edges. The KG often has several edges with the same
+subject, predicate and object that differ in their properties. For example, one edge per disease for the same
+gene–phenotype pair, or one edge per annotation tool for the same dataset and cell type. `kgx neo4j-upload` keeps
+only one relationship for each of them. The APOC query creates every edge, so no qualifier is lost. See
+[why not kgx for the edges](#why-not-kgx-neo4j-upload-for-the-edges-too).
 
 In Neo4j:
 
@@ -20,8 +27,8 @@ Labels and types contain a colon, so put them in backticks in Cypher: ``(:`bioli
 
 ## 1. Start Neo4j
 
-Any Neo4j 5 server works. With Docker, run the following command. APOC and the `import` folder are needed only for
-[step 3b](#3b-keep-every-edge).
+You need Neo4j 5.26 or later with the APOC plugin. APOC must be allowed to read files from the `import` folder. With
+Docker, run:
 
 ```bash
 mkdir -p neo4j-import
@@ -36,8 +43,8 @@ Neo4j Browser is then at <http://localhost:7474>, with user `neo4j` and password
 
 ## 2. Download the KGX JSON Lines
 
-Use JSON Lines rather than KGX TSV. From TSV, every number and boolean arrives in Neo4j as a string: `in_hra` is
-`"true"` and `cell_count` is `"45.83"`. JSON Lines keeps the types, so `WHERE r.in_hra` and `sum(r.cell_count)` work.
+Use JSON Lines rather than KGX TSV. JSON Lines keeps numbers and booleans typed, so `WHERE r.in_hra` and
+`sum(r.cell_count)` work. From TSV, they become strings: `in_hra` is `"true"` and `cell_count` is `"45.83"`.
 
 ```bash
 V=v1.0
@@ -50,44 +57,25 @@ done
 If you built the graph locally, the files are in `dist/<version>/enriched/` (and `light/`). See [Downloads](index.md)
 for all files.
 
-## 3. Load with `kgx neo4j-upload`
+## 3. Load the nodes with `kgx neo4j-upload`
 
 KGX is a Python package. `uvx` runs it without installing it into a project. `pip install kgx` also works.
 
 ```bash
 uvx --from kgx kgx neo4j-upload --input-format jsonl \
   --uri bolt://localhost:7687 --username neo4j --password hra-hpo-kg \
-  neo4j-import/nodes.jsonl neo4j-import/edges.jsonl
+  neo4j-import/nodes.jsonl
 ```
 
-KGX creates a uniqueness constraint on `id` for each category label. Those constraints also serve as indexes for
-lookups such as ``(:`biolink:Gene` {id: 'HGNC:6081'})``.
+KGX creates a uniqueness constraint on `id` for each category label, including `biolink:NamedThing`. The next step
+uses these constraints as indexes, and so do lookups such as ``(:`biolink:Gene` {id: 'HGNC:6081'})``.
 
-**Parallel edges are merged.** `kgx neo4j-upload` writes each edge with
-``MERGE (s)-[r:`<predicate>`]->(o) SET r += edge``. When the KG has several edges with the same subject, predicate
-and object, Neo4j keeps one relationship, and that relationship has the properties of the last edge. The enriched
-v1.0 graph has 768,407 edges but 679,744 relationships after this step. Every connection is still there, but some
-edge properties are lost:
+## 4. Load the edges with APOC
 
-| Edges | Merged edges lost | What differs between them |
-|---|---:|---|
-| Gene `has_phenotype` PhenotypicFeature | 57,178 | `disease_context_qualifier`, `frequency_qualifier`, counts |
-| Disease `has_phenotype` PhenotypicFeature | 19,489 | `publications`, `original_subject` (OMIM/ORPHA/DECIPHER), `frequency_qualifier`, `has_evidence` |
-| AnatomicalEntity / Dataset `has_part` Cell (HRApop) | 11,922 | `cell_annotation_method`, `sex`, `cell_count`, `percentage_of_total` |
-| other | 74 | `original_predicate`, `original_object`, `via_term` |
-
-That is fine for questions about paths and reachability. If you need those qualifiers, use step 3b instead.
-
-## 3b. Keep every edge
-
-This variant loads the nodes with KGX and then creates one relationship per KGX edge with APOC. It needs the APOC
-plugin and the `import` folder from step 1. Start from an empty database (see [Start over](#start-over)), then run:
+APOC's `CREATE` makes one relationship for each line of `edges.jsonl`. `kgx neo4j-upload` uses `MERGE`, which would
+fold parallel edges into one. See [below](#why-not-kgx-neo4j-upload-for-the-edges-too).
 
 ```bash
-uvx --from kgx kgx neo4j-upload --input-format jsonl \
-  --uri bolt://localhost:7687 --username neo4j --password hra-hpo-kg \
-  neo4j-import/nodes.jsonl
-
 docker exec -i hra-hpo-kg-neo4j cypher-shell -u neo4j -p hra-hpo-kg <<'EOF'
 CALL apoc.periodic.iterate(
   'CALL apoc.load.json("file:///edges.jsonl") YIELD value RETURN value',
@@ -98,26 +86,49 @@ YIELD total, failedBatches RETURN total, failedBatches;
 EOF
 ```
 
-This step takes about 40 seconds and creates all 768,407 relationships. The dynamic relationship type
-`$(value.predicate)` needs Neo4j 5.26 or later.
+This step takes about 40 seconds and creates 768,407 relationships, one for each KGX edge, with all of the edge's
+properties. The dynamic relationship type `$(value.predicate)` needs Neo4j 5.26 or later.
 
-## 4. Check the load
+### Why not `kgx neo4j-upload` for the edges too?
+
+`kgx neo4j-upload` can load the edges file as well. It needs no APOC, but it takes about 3 minutes and merges
+parallel edges. It writes each edge with ``MERGE (s)-[r:`<predicate>`]->(o) SET r += edge``. When the KG has several
+edges with the same subject, predicate and object, Neo4j keeps one relationship, and that relationship has the
+properties of the last edge. For the enriched v1.0 graph, that leaves 679,744 of the 768,407 edges. Every
+connection is still there, but these properties are lost:
+
+| Edges | Merged edges lost | What differs between them |
+|---|---:|---|
+| Gene `has_phenotype` PhenotypicFeature | 57,178 | `disease_context_qualifier`, `frequency_qualifier`, counts |
+| Disease `has_phenotype` PhenotypicFeature | 19,489 | `publications`, `original_subject` (OMIM/ORPHA/DECIPHER), `frequency_qualifier`, `has_evidence` |
+| AnatomicalEntity / Dataset `has_part` Cell (HRApop) | 11,922 | `cell_annotation_method`, `sex`, `cell_count`, `percentage_of_total` |
+| other | 74 | `original_predicate`, `original_object`, `via_term` |
+
+If you only ask about paths and reachability, and you have no APOC, this command replaces steps 3 and 4:
+
+```bash
+uvx --from kgx kgx neo4j-upload --input-format jsonl \
+  --uri bolt://localhost:7687 --username neo4j --password hra-hpo-kg \
+  neo4j-import/nodes.jsonl neo4j-import/edges.jsonl
+```
+
+## 5. Check the load
 
 ```cypher
 MATCH (n) RETURN count(n);                      // 53,070 nodes (enriched v1.0)
-MATCH ()-[r]->() RETURN count(r);               // 768,407 (step 3b) or 679,744 (step 3)
+MATCH ()-[r]->() RETURN count(r);               // 768,407 relationships (679,744 with kgx for the edges)
 MATCH ()-[r]->() RETURN type(r) AS predicate, count(*) AS edges ORDER BY edges DESC;
 ```
 
-The counts by predicate match [02 edge counts](reports/README.md) when you used step 3b. The node and edge counts for
-each release are also in `metadata.json`.
+The counts by predicate match [02 edge counts](reports/README.md). The node and edge counts for each release are also
+in `metadata.json`.
 
-## 5. Query
+## 6. Query
 
 The [data model](data-model.md) explains which predicate and `original_predicate` each kind of edge uses. As in
 SPARQL, filter on `primary_knowledge_source`, `original_predicate`, `level` or `in_hra` to choose a kind of link.
-All the queries below were run on the enriched v1.0 graph loaded with step 3b. Run them in Neo4j Browser, or with
-`cypher-shell -u neo4j -p hra-hpo-kg` (inside the container: `docker exec -it hra-hpo-kg-neo4j cypher-shell ...`).
+All the queries below were run on the enriched v1.0 graph loaded with steps 3 and 4. Run them in Neo4j Browser, or
+with `cypher-shell -u neo4j -p hra-hpo-kg` (inside the container: `docker exec -it hra-hpo-kg-neo4j cypher-shell ...`).
 
 ### The figure's path
 
@@ -170,8 +181,8 @@ The result is 135 phenotypes mapped to 10 kidney structures.
 
 ### Experimental data for a phenotype's cell types
 
-This query lists HRApop datasets and their cell counts per annotation tool. It needs step 3b, because with step 3 only
-one tool per dataset and cell type remains.
+This query lists HRApop datasets and their cell counts per annotation tool. If you loaded the edges with
+`kgx neo4j-upload`, only one tool per dataset and cell type remains.
 
 ```cypher
 MATCH (p:`biolink:PhenotypicFeature` {id: 'HP:0006274'})-[:`biolink:related_to`]->(ct:`biolink:Cell`)
@@ -190,7 +201,8 @@ ORDER BY cells DESC;
 
 ### Gene-phenotype annotations and their diseases
 
-HPO's `genes_to_phenotype` has one row per gene, phenotype and disease. This query needs step 3b.
+HPO's `genes_to_phenotype` has one row per gene, phenotype and disease. If you loaded the edges with
+`kgx neo4j-upload`, only one disease remains.
 
 ```cypher
 MATCH (g:`biolink:Gene` {id: 'NCBIGene:3630'})-[r:`biolink:has_phenotype`]->(p {id: 'HP:0003074'})
