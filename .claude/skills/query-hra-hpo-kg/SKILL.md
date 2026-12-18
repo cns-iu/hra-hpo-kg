@@ -54,9 +54,10 @@ working queries to copy from.
 - QLever: `qlever index` and `qlever start` on a copy of `graph.reified.ttl`. Don't use a symlink: the docker
   container cannot see the target. Stop the server when you are done.
 - Neo4j / Cypher: `scripts/neo4j-load.sh` (`--help`; `--reset` to replace the database's contents). See
-  `docs/neo4j.md`. It loads the nodes with `kgx neo4j-upload`, then the edges with APOC `CREATE`. APOC is needed because `kgx neo4j-upload` MERGEs edges on (subject, predicate, object): parallel edges
-  collapse into one relationship and lose qualifiers such as `disease_context_qualifier` and the per-tool cell
-  counts. Load JSON Lines, not TSV: from TSV, numbers and booleans become strings.
+  `docs/neo4j.md`. It loads the nodes with `kgx neo4j-upload`, then the edges with APOC `CREATE`. APOC is
+  needed because `kgx neo4j-upload` MERGEs edges on (subject, predicate, object): parallel edges collapse into one
+  relationship and lose qualifiers such as `disease_context_qualifier` and the per-tool cell counts. Load JSON
+  Lines, not TSV: from TSV, numbers and booleans become strings.
 
 ## Adding a query
 
