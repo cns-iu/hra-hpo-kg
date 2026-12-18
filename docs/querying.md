@@ -59,6 +59,8 @@ Qleverfile with `INPUT_FILES = graph.reified.ttl` and `FORMAT = ttl`, then run `
 **Blazegraph**: load `graph.reified.ttl`, for example with
 `blazegraph-runner load --journal=hra-hpo-kg.jnl --graph=https://purl.humanatlas.io/graph/hra-hpo-kg graph.reified.ttl`.
 
+**Neo4j** (Cypher, not SPARQL): load the KGX JSON Lines with `kgx neo4j-upload`. See [Neo4j](neo4j.md).
+
 ## Light graph in the HRA KG
 
 The light graph is published in the HRA KG as `https://purl.humanatlas.io/graph/hra-hpo-kg`. You can join it with

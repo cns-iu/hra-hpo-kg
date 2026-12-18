@@ -166,6 +166,7 @@ def write_index(version: str, downloads: dict[str, list[dict[str, Any]]]) -> Non
         ("- [Reports](reports/README.md): the contours of the data, example queries and a reconciliation with the "
         "HRA-HPO paper"),
         "- [Querying](querying.md): SPARQL locally (pyoxigraph, QLever, Blazegraph) and at the HRA KG endpoint",
+        "- [Neo4j](neo4j.md): loading the KGX files into Neo4j with the KGX CLI, and Cypher queries",
         "- [Building](building.md): rebuilding for new HRA, HPO, MONDO and mapping releases",
         "",
         "## Edge types (enriched)",

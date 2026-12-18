@@ -77,6 +77,7 @@ the newest release. Downloads are skipped when the version has not changed. See 
 ## Query
 
 See [docs/querying.md](docs/querying.md): pyoxigraph, QLever, Blazegraph, the HRA KG endpoint, and example queries.
+See [docs/neo4j.md](docs/neo4j.md) to load the KGX files into Neo4j with the KGX CLI and query them with Cypher.
 
 ## Layout
 

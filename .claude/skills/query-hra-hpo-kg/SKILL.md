@@ -53,6 +53,9 @@ working queries to copy from.
   `GRAPH <https://purl.humanatlas.io/collection/hra> {…}`.
 - QLever: `qlever index` and `qlever start` on a copy of `graph.reified.ttl`. Don't use a symlink: the docker
   container cannot see the target. Stop the server when you are done.
+- Neo4j / Cypher: follow `docs/neo4j.md`. `kgx neo4j-upload` merges parallel edges (same subject, predicate and
+  object), which loses qualifiers such as `disease_context_qualifier` and the per-tool cell counts. Use its step 3b
+  (APOC `CREATE`) when you need them. Load JSON Lines, not TSV: from TSV, numbers and booleans become strings.
 
 ## Adding a query
 
