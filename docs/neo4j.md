@@ -156,7 +156,10 @@ in `metadata.json`.
 
 The [data model](data-model.md) explains which predicate and `original_predicate` each kind of edge uses. As in
 SPARQL, filter on `primary_knowledge_source`, `original_predicate`, `level` or `in_hra` to choose a kind of link.
-All the queries below were run on the enriched v1.0 graph loaded with steps 3 and 4. Run them in Neo4j Browser, or
+All the queries below were run on the enriched v1.0 graph loaded with steps 3 and 4.
+[`scripts/neo4j-doc-queries.py`](https://github.com/cns-iu/hra-hpo-kg/blob/main/scripts/neo4j-doc-queries.py) runs
+every Cypher block on this page. It checks each result against the table or `//` count shown with the query
+(`uv run scripts/neo4j-doc-queries.py`; `--show` prints the current results to update the page). Run them in Neo4j Browser, or
 with `cypher-shell -u neo4j -p hra-hpo-kg` (inside the container: `docker exec -it hra-hpo-kg-neo4j cypher-shell ...`).
 
 ### The figure's path
@@ -171,7 +174,7 @@ MATCH (d:`biolink:Disease`)-[:`biolink:has_phenotype`]->(p:`biolink:PhenotypicFe
       -[:`biolink:gene_associated_with_condition`|`biolink:causes`]->(d)
 WHERE m.primary_knowledge_source = 'infores:hpo-uberon-cl-mappings' AND m.in_hra
 RETURN DISTINCT d.name AS disease, p.name AS phenotype, ct.name AS cell_type, hgnc.symbol AS gene
-ORDER BY disease LIMIT 10;
+ORDER BY disease, phenotype, cell_type, gene LIMIT 10;
 ```
 
 | disease | phenotype | cell_type | gene |
@@ -189,11 +192,19 @@ MATCH (d:`biolink:Disease` {id: 'MONDO:0100164'})-[:`biolink:has_phenotype`]->(p
       -[r:`biolink:related_to`]->(ill)
 WHERE r.original_predicate IN ['hpokg:shown_in_ref_organ', 'hpokg:shown_in_ftu']
 RETURN r.original_predicate AS link, ill.name AS illustration, count(DISTINCT p) AS phenotypes
-ORDER BY phenotypes DESC;
+ORDER BY phenotypes DESC, illustration;
 ```
 
-For permanent neonatal diabetes mellitus, the top results are the female and male pancreas, the endocrine pancreas
-FTU and the eyes. Organs reached by one phenotype follow: mouth, heart and kidneys.
+For permanent neonatal diabetes mellitus, the top results are the pancreas, its endocrine FTU and the eyes. Organs
+reached by one phenotype follow: mouth, heart and kidneys.
+
+| link | illustration | phenotypes |
+|---|---|---:|
+| hpokg:shown_in_ftu | An illustration of pancreas endocrine pancreas | 2 |
+| hpokg:shown_in_ref_organ | Spatial entity of female left eye | 2 |
+| hpokg:shown_in_ref_organ | Spatial entity of female pancreas | 2 |
+| hpokg:shown_in_ref_organ | Spatial entity of male pancreas | 2 |
+| … | | |
 
 ### Phenotypes within an organ
 
@@ -206,7 +217,9 @@ WHERE m.primary_knowledge_source = 'infores:hpo-uberon-cl-mappings'
 RETURN count(DISTINCT p) AS phenotypes, count(DISTINCT as) AS structures;
 ```
 
-The result is 135 phenotypes mapped to 10 kidney structures.
+| phenotypes | structures |
+|---:|---:|
+| 135 | 10 |
 
 ### Experimental data for a phenotype's cell types
 
@@ -218,7 +231,7 @@ MATCH (p:`biolink:PhenotypicFeature` {id: 'HP:0006274'})-[:`biolink:related_to`]
       <-[h:`biolink:has_part`]-(ds:`biolink:Dataset`)
 RETURN ct.name AS cell_type, h.cell_annotation_method AS tool, count(ds) AS datasets,
        sum(h.cell_count) AS cells
-ORDER BY cells DESC;
+ORDER BY cells DESC, tool;
 ```
 
 | cell_type | tool | datasets | cells |
@@ -236,10 +249,19 @@ HPO's `genes_to_phenotype` has one row per gene, phenotype and disease. If you l
 ```cypher
 MATCH (g:`biolink:Gene` {id: 'NCBIGene:3630'})-[r:`biolink:has_phenotype`]->(p {id: 'HP:0003074'})
 MATCH (d:`biolink:Disease` {id: r.disease_context_qualifier})
-RETURN g.symbol AS gene, p.name AS phenotype, d.name AS disease, r.frequency_qualifier AS frequency;
+RETURN g.symbol AS gene, p.name AS phenotype, d.name AS disease, r.frequency_qualifier AS frequency
+ORDER BY disease;
 ```
 
-This returns INS and hyperglycemia in 5 diseases.
+INS is annotated with hyperglycemia in 5 diseases:
+
+| gene | phenotype | disease | frequency |
+|---|---|---|---|
+| INS | Hyperglycemia | diabetes mellitus, permanent neonatal 4 | |
+| INS | Hyperglycemia | hyperproinsulinemia | HP:0040283 |
+| INS | Hyperglycemia | maturity-onset diabetes of the young | HP:0040282 |
+| INS | Hyperglycemia | maturity-onset diabetes of the young type 10 | |
+| INS | Hyperglycemia | permanent neonatal diabetes mellitus | HP:0040281 |
 
 ## The light graph
 
