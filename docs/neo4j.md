@@ -15,6 +15,25 @@ gene–phenotype pair, or one edge per annotation tool for the same dataset and 
 only one relationship for each of them. The APOC query creates every edge, so no qualifier is lost. See
 [why not kgx for the edges](#why-not-kgx-neo4j-upload-for-the-edges-too).
 
+## Quick start
+
+[`scripts/neo4j-load.sh`](https://github.com/cns-iu/hra-hpo-kg/blob/main/scripts/neo4j-load.sh) runs steps 1 to 5
+below. It starts Neo4j with APOC in Docker, gets the JSON Lines files, loads the nodes with KGX and the edges with
+APOC, and checks the counts against the files:
+
+```bash
+scripts/neo4j-load.sh                                   # enriched graph; local dist/ files if built, else the release
+scripts/neo4j-load.sh --variant light --reset           # replace the database's contents with the light graph
+scripts/neo4j-load.sh --help                            # all options (version, existing server, ports, password)
+```
+
+Run it from a clone of this repository. It needs Docker, `uv` (for `uvx`) and `curl`, but not a build: without
+`dist/`, it downloads the release. By default
+the container is `hra-hpo-kg-neo4j`, with user `neo4j` and password `hra-hpo-kg`. To use a Neo4j server you already
+run, pass `--existing-server` and set `NEO4J_URI` and `NEO4J_IMPORT_DIR`.
+
+The steps below do the same by hand.
+
 In Neo4j:
 
 - every node has the label `biolink:NamedThing` plus the label of its Biolink category, such as
